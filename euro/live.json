@@ -2,11 +2,11 @@
   "bundle": "live",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-11-29T18:03:08.447Z",
+  "builtAt": "2026-11-29T23:23:16.485Z",
   "resources": {
     "analysis-facts": {
-      "builtAt": "2026-11-29T18:03:08.447Z",
-      "inputHash": "6964e7f6e22a33e9",
+      "builtAt": "2026-11-29T23:23:16.485Z",
+      "inputHash": "63da200fa7007862",
       "effectiveVintage": "2026-08",
       "factCount": 413,
       "sources": {
@@ -25,11 +25,11 @@
           "note": "stale after 10 days (FRESHNESS.prices)"
         },
         "brent": {
-          "observedAt": "2026-11-27T19:29:56.000Z",
+          "observedAt": "2026-11-29T23:06:50.000Z",
           "cadence": "daily",
           "maxAgeHours": 96,
           "basis": "observedAt on the provider's clock (sessionDate when the provider gives no instant); null when the quote is unavailable",
-          "note": "stale after 4 days (FRESHNESS.brent); quoteStatus last-available-close, provider Yahoo Finance (BZF27.NYM)"
+          "note": "stale after 4 days (FRESHNESS.brent); quoteStatus current, provider Yahoo Finance (BZF27.NYM)"
         }
       },
       "facts": {
@@ -611,25 +611,25 @@
           "MT"
         ],
         "count.diesel_price.reporting": 27,
-        "brent.quote_status": "last-available-close",
-        "brent.quote_type": "settled",
+        "brent.quote_status": "current",
+        "brent.quote_type": "intraday",
         "brent.provider": "Yahoo Finance (BZF27.NYM)",
-        "brent.session_date": "2026-11-27",
-        "brent.session_date_label": "27 November 2026",
-        "brent.observed_at": "2026-11-27T19:29:56.000Z",
-        "brent.price_usd": 94.55,
-        "brent.price_eur": 86.17,
+        "brent.session_date": "2026-11-29",
+        "brent.session_date_label": "29 November 2026",
+        "brent.observed_at": "2026-11-29T23:06:50.000Z",
+        "brent.price_usd": 95.44,
+        "brent.price_eur": 87.23,
         "brent.fx_status": "observed",
-        "brent.change_usd": -0.06,
-        "brent.change_pct": -0.06,
-        "trend.brent_verb": "fell"
+        "brent.change_usd": 0.89,
+        "brent.change_pct": 0.94,
+        "trend.brent_verb": "rose"
       }
     }
   },
   "publication": {
-    "id": "6964e7f6e22a33e9@2026-11-29T18:03:08.447Z",
-    "builtAt": "2026-11-29T18:03:08.447Z",
-    "inputHash": "6964e7f6e22a33e9",
+    "id": "63da200fa7007862@2026-11-29T23:23:16.485Z",
+    "builtAt": "2026-11-29T23:23:16.485Z",
+    "inputHash": "63da200fa7007862",
     "bundles": [
       "live",
       "snapshot",
