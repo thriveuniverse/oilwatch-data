@@ -1,7 +1,7 @@
 {
   "bundle": "live",
   "revalidate": 900,
-  "builtAt": "2026-11-29T14:06:23.772Z",
+  "builtAt": "2026-11-29T17:29:18.198Z",
   "resources": {
     "bunker": {
       "lastUpdated": "2026-11-29T14:05:07.053Z",
@@ -1453,7 +1453,7 @@
       ]
     },
     "analysis-facts": {
-      "builtAt": "2026-11-29T14:06:23.783Z",
+      "builtAt": "2026-11-29T17:29:18.217Z",
       "inputHash": "2e86905577cb8a62",
       "effectiveVintage": "2026-09",
       "factCount": 41,
