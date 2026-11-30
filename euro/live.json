@@ -2,11 +2,11 @@
   "bundle": "live",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-11-29T23:23:16.485Z",
+  "builtAt": "2026-11-30T16:52:47.090Z",
   "resources": {
     "analysis-facts": {
-      "builtAt": "2026-11-29T23:23:16.485Z",
-      "inputHash": "63da200fa7007862",
+      "builtAt": "2026-11-30T16:52:47.090Z",
+      "inputHash": "3f71fbd189988f4b",
       "effectiveVintage": "2026-08",
       "factCount": 413,
       "sources": {
@@ -25,7 +25,7 @@
           "note": "stale after 10 days (FRESHNESS.prices)"
         },
         "brent": {
-          "observedAt": "2026-11-29T23:06:50.000Z",
+          "observedAt": "2026-11-30T16:38:09.000Z",
           "cadence": "daily",
           "maxAgeHours": 96,
           "basis": "observedAt on the provider's clock (sessionDate when the provider gives no instant); null when the quote is unavailable",
@@ -614,22 +614,22 @@
         "brent.quote_status": "current",
         "brent.quote_type": "intraday",
         "brent.provider": "Yahoo Finance (BZF27.NYM)",
-        "brent.session_date": "2026-11-29",
-        "brent.session_date_label": "29 November 2026",
-        "brent.observed_at": "2026-11-29T23:06:50.000Z",
-        "brent.price_usd": 95.44,
-        "brent.price_eur": 87.23,
+        "brent.session_date": "2026-11-30",
+        "brent.session_date_label": "30 November 2026",
+        "brent.observed_at": "2026-11-30T16:38:09.000Z",
+        "brent.price_usd": 95.81,
+        "brent.price_eur": 88.15,
         "brent.fx_status": "observed",
-        "brent.change_usd": 0.89,
-        "brent.change_pct": 0.94,
+        "brent.change_usd": 1.26,
+        "brent.change_pct": 1.33,
         "trend.brent_verb": "rose"
       }
     }
   },
   "publication": {
-    "id": "63da200fa7007862@2026-11-29T23:23:16.485Z",
-    "builtAt": "2026-11-29T23:23:16.485Z",
-    "inputHash": "63da200fa7007862",
+    "id": "3f71fbd189988f4b@2026-11-30T16:52:47.090Z",
+    "builtAt": "2026-11-30T16:52:47.090Z",
+    "inputHash": "3f71fbd189988f4b",
     "bundles": [
       "live",
       "snapshot",
