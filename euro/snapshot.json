@@ -2,31 +2,31 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-11-30T16:52:47.090Z",
+  "builtAt": "2026-11-30T22:48:14.197Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-11-30T16:48:11.456Z",
-      "dataPeriod": "2026-08",
-      "countriesReporting": 27,
+      "lastUpdated": "2026-11-30T22:44:13.603Z",
+      "dataPeriod": "2026-09",
+      "countriesReporting": 22,
       "countriesTotal": 27,
       "dataSource": "Eurostat: 27 monthly, 0 annual fallback",
       "countries": [
         {
           "countryCode": "HR",
           "countryName": "Croatia",
-          "datePeriod": "2026-08",
+          "datePeriod": "2026-09",
           "fuels": [
             {
               "fuelType": "petrol",
-              "stockKilotonnes": 80.6,
-              "consumptionKilotonnes": 77.8,
-              "daysOfSupply": 31.1,
+              "stockKilotonnes": 85.8,
+              "consumptionKilotonnes": 60.6,
+              "daysOfSupply": 42.5,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -38,15 +38,15 @@
             },
             {
               "fuelType": "diesel",
-              "stockKilotonnes": 294.6,
-              "consumptionKilotonnes": 235,
-              "daysOfSupply": 37.6,
+              "stockKilotonnes": 310.4,
+              "consumptionKilotonnes": 199,
+              "daysOfSupply": 46.8,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -58,15 +58,15 @@
             },
             {
               "fuelType": "jet_fuel",
-              "stockKilotonnes": 18.3,
-              "consumptionKilotonnes": 36.3,
-              "daysOfSupply": 15.1,
+              "stockKilotonnes": 11.8,
+              "consumptionKilotonnes": 31.9,
+              "daysOfSupply": 11.1,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -77,232 +77,25 @@
               }
             }
           ],
-          "averageDays": 27.9,
-          "overallStatus": "critical"
-        },
-        {
-          "countryCode": "RO",
-          "countryName": "Romania",
-          "datePeriod": "2026-08",
-          "fuels": [
-            {
-              "fuelType": "petrol",
-              "stockKilotonnes": 103,
-              "consumptionKilotonnes": 160,
-              "daysOfSupply": 19.3,
-              "mandatoryMinimumDays": 90,
-              "status": "critical",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            },
-            {
-              "fuelType": "diesel",
-              "stockKilotonnes": 547,
-              "consumptionKilotonnes": 578,
-              "daysOfSupply": 28.4,
-              "mandatoryMinimumDays": 90,
-              "status": "critical",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            },
-            {
-              "fuelType": "jet_fuel",
-              "stockKilotonnes": 27,
-              "consumptionKilotonnes": 15,
-              "daysOfSupply": 54,
-              "mandatoryMinimumDays": 90,
-              "status": "critical",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            }
-          ],
-          "averageDays": 33.9,
-          "overallStatus": "critical"
-        },
-        {
-          "countryCode": "PL",
-          "countryName": "Poland",
-          "datePeriod": "2026-08",
-          "fuels": [
-            {
-              "fuelType": "petrol",
-              "stockKilotonnes": 895.311,
-              "consumptionKilotonnes": 622.459,
-              "daysOfSupply": 43.2,
-              "mandatoryMinimumDays": 90,
-              "status": "critical",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            },
-            {
-              "fuelType": "diesel",
-              "stockKilotonnes": 3496.807,
-              "consumptionKilotonnes": 1600.81,
-              "daysOfSupply": 65.5,
-              "mandatoryMinimumDays": 90,
-              "status": "critical",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            },
-            {
-              "fuelType": "jet_fuel",
-              "stockKilotonnes": 71.666,
-              "consumptionKilotonnes": 168.411,
-              "daysOfSupply": 12.8,
-              "mandatoryMinimumDays": 90,
-              "status": "critical",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            }
-          ],
-          "averageDays": 40.5,
-          "overallStatus": "critical"
-        },
-        {
-          "countryCode": "LV",
-          "countryName": "Latvia",
-          "datePeriod": "2026-08",
-          "fuels": [
-            {
-              "fuelType": "petrol",
-              "stockKilotonnes": 5.958,
-              "consumptionKilotonnes": 17.85,
-              "daysOfSupply": 10,
-              "mandatoryMinimumDays": 90,
-              "status": "critical",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            },
-            {
-              "fuelType": "diesel",
-              "stockKilotonnes": 308.296,
-              "consumptionKilotonnes": 105.618,
-              "daysOfSupply": 87.6,
-              "mandatoryMinimumDays": 90,
-              "status": "watch",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            },
-            {
-              "fuelType": "jet_fuel",
-              "stockKilotonnes": 11.954,
-              "consumptionKilotonnes": 12.448,
-              "daysOfSupply": 28.8,
-              "mandatoryMinimumDays": 90,
-              "status": "critical",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            }
-          ],
-          "averageDays": 42.1,
+          "averageDays": 33.5,
           "overallStatus": "critical"
         },
         {
           "countryCode": "LU",
           "countryName": "Luxembourg",
-          "datePeriod": "2026-08",
+          "datePeriod": "2026-09",
           "fuels": [
             {
               "fuelType": "petrol",
-              "stockKilotonnes": 53.619,
-              "consumptionKilotonnes": 42.431,
-              "daysOfSupply": 37.9,
+              "stockKilotonnes": 53.182,
+              "consumptionKilotonnes": 42.324,
+              "daysOfSupply": 37.7,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -314,15 +107,15 @@
             },
             {
               "fuelType": "diesel",
-              "stockKilotonnes": 192.559,
-              "consumptionKilotonnes": 86.205,
-              "daysOfSupply": 67,
+              "stockKilotonnes": 192.893,
+              "consumptionKilotonnes": 100.716,
+              "daysOfSupply": 57.5,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -334,15 +127,15 @@
             },
             {
               "fuelType": "jet_fuel",
-              "stockKilotonnes": 67.005,
-              "consumptionKilotonnes": 58.025,
-              "daysOfSupply": 34.6,
+              "stockKilotonnes": 66.685,
+              "consumptionKilotonnes": 55.338,
+              "daysOfSupply": 36.2,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -353,25 +146,25 @@
               }
             }
           ],
-          "averageDays": 46.5,
+          "averageDays": 43.8,
           "overallStatus": "critical"
         },
         {
-          "countryCode": "LT",
-          "countryName": "Lithuania",
-          "datePeriod": "2026-08",
+          "countryCode": "LV",
+          "countryName": "Latvia",
+          "datePeriod": "2026-09",
           "fuels": [
             {
               "fuelType": "petrol",
-              "stockKilotonnes": 39.4,
-              "consumptionKilotonnes": 37.5,
-              "daysOfSupply": 31.5,
+              "stockKilotonnes": 5.227,
+              "consumptionKilotonnes": 14.441,
+              "daysOfSupply": 10.9,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -383,15 +176,15 @@
             },
             {
               "fuelType": "diesel",
-              "stockKilotonnes": 365.7,
-              "consumptionKilotonnes": 156.4,
-              "daysOfSupply": 70.1,
+              "stockKilotonnes": 323.197,
+              "consumptionKilotonnes": 93.598,
+              "daysOfSupply": 103.6,
               "mandatoryMinimumDays": 90,
-              "status": "critical",
+              "status": "safe",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -403,85 +196,15 @@
             },
             {
               "fuelType": "jet_fuel",
-              "stockKilotonnes": 0,
-              "consumptionKilotonnes": 10.9,
-              "daysOfSupply": null,
-              "mandatoryMinimumDays": 90,
-              "status": "unassessed",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "reported-zero",
-                "consumptionObservation": "observed",
-                "coverWithheld": "reported-zero-unresolved"
-              }
-            }
-          ],
-          "averageDays": 50.8,
-          "overallStatus": "critical"
-        },
-        {
-          "countryCode": "GR",
-          "countryName": "Greece",
-          "datePeriod": "2026-08",
-          "fuels": [
-            {
-              "fuelType": "petrol",
-              "stockKilotonnes": 395.432,
-              "consumptionKilotonnes": 227.591,
-              "daysOfSupply": 52.1,
+              "stockKilotonnes": 10.545,
+              "consumptionKilotonnes": 12.109,
+              "daysOfSupply": 26.1,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            },
-            {
-              "fuelType": "diesel",
-              "stockKilotonnes": 787.361,
-              "consumptionKilotonnes": 345.394,
-              "daysOfSupply": 68.4,
-              "mandatoryMinimumDays": 90,
-              "status": "critical",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            },
-            {
-              "fuelType": "jet_fuel",
-              "stockKilotonnes": 312.814,
-              "consumptionKilotonnes": 288.319,
-              "daysOfSupply": 32.5,
-              "mandatoryMinimumDays": 90,
-              "status": "critical",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -492,163 +215,25 @@
               }
             }
           ],
-          "averageDays": 51,
-          "overallStatus": "critical"
-        },
-        {
-          "countryCode": "PT",
-          "countryName": "Portugal",
-          "datePeriod": "2026-08",
-          "fuels": [
-            {
-              "fuelType": "petrol",
-              "stockKilotonnes": 240.885,
-              "consumptionKilotonnes": 136.821,
-              "daysOfSupply": 52.8,
-              "mandatoryMinimumDays": 90,
-              "status": "critical",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            },
-            {
-              "fuelType": "diesel",
-              "stockKilotonnes": 1154.48,
-              "consumptionKilotonnes": 373.053,
-              "daysOfSupply": 92.8,
-              "mandatoryMinimumDays": 90,
-              "status": "watch",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            },
-            {
-              "fuelType": "jet_fuel",
-              "stockKilotonnes": 110.499,
-              "consumptionKilotonnes": 191.151,
-              "daysOfSupply": 17.3,
-              "mandatoryMinimumDays": 90,
-              "status": "critical",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            }
-          ],
-          "averageDays": 54.3,
-          "overallStatus": "critical"
-        },
-        {
-          "countryCode": "SK",
-          "countryName": "Slovakia",
-          "datePeriod": "2026-08",
-          "fuels": [
-            {
-              "fuelType": "petrol",
-              "stockKilotonnes": 187.193,
-              "consumptionKilotonnes": 66.465,
-              "daysOfSupply": 84.5,
-              "mandatoryMinimumDays": 90,
-              "status": "warning",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            },
-            {
-              "fuelType": "diesel",
-              "stockKilotonnes": 253.232,
-              "consumptionKilotonnes": 170.33,
-              "daysOfSupply": 44.6,
-              "mandatoryMinimumDays": 90,
-              "status": "critical",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            },
-            {
-              "fuelType": "jet_fuel",
-              "stockKilotonnes": 19.078,
-              "consumptionKilotonnes": 16.932,
-              "daysOfSupply": 33.8,
-              "mandatoryMinimumDays": 90,
-              "status": "critical",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            }
-          ],
-          "averageDays": 54.3,
+          "averageDays": 46.9,
           "overallStatus": "critical"
         },
         {
           "countryCode": "IT",
           "countryName": "Italy",
-          "datePeriod": "2026-08",
+          "datePeriod": "2026-09",
           "fuels": [
             {
               "fuelType": "petrol",
-              "stockKilotonnes": 1461.387,
-              "consumptionKilotonnes": 828.583,
-              "daysOfSupply": 52.9,
+              "stockKilotonnes": 1439.862,
+              "consumptionKilotonnes": 815.444,
+              "daysOfSupply": 53,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -660,15 +245,15 @@
             },
             {
               "fuelType": "diesel",
-              "stockKilotonnes": 4231.997,
-              "consumptionKilotonnes": 1893.406,
-              "daysOfSupply": 67.1,
+              "stockKilotonnes": 4359.302,
+              "consumptionKilotonnes": 1955.023,
+              "daysOfSupply": 66.9,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -680,15 +265,15 @@
             },
             {
               "fuelType": "jet_fuel",
-              "stockKilotonnes": 812.582,
-              "consumptionKilotonnes": 542.807,
-              "daysOfSupply": 44.9,
+              "stockKilotonnes": 772.488,
+              "consumptionKilotonnes": 508.004,
+              "daysOfSupply": 45.6,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -699,25 +284,25 @@
               }
             }
           ],
-          "averageDays": 55,
+          "averageDays": 55.2,
           "overallStatus": "critical"
         },
         {
-          "countryCode": "BG",
-          "countryName": "Bulgaria",
-          "datePeriod": "2026-08",
+          "countryCode": "PT",
+          "countryName": "Portugal",
+          "datePeriod": "2026-09",
           "fuels": [
             {
               "fuelType": "petrol",
-              "stockKilotonnes": 137.774,
-              "consumptionKilotonnes": 62.961,
-              "daysOfSupply": 65.6,
+              "stockKilotonnes": 277.086,
+              "consumptionKilotonnes": 120.877,
+              "daysOfSupply": 68.8,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -729,15 +314,15 @@
             },
             {
               "fuelType": "diesel",
-              "stockKilotonnes": 608.397,
-              "consumptionKilotonnes": 252.415,
-              "daysOfSupply": 72.3,
+              "stockKilotonnes": 1088.823,
+              "consumptionKilotonnes": 399.585,
+              "daysOfSupply": 81.7,
               "mandatoryMinimumDays": 90,
-              "status": "critical",
+              "status": "warning",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -749,15 +334,15 @@
             },
             {
               "fuelType": "jet_fuel",
-              "stockKilotonnes": 29.566,
-              "consumptionKilotonnes": 30.457,
-              "daysOfSupply": 29.1,
+              "stockKilotonnes": 118.562,
+              "consumptionKilotonnes": 184.851,
+              "daysOfSupply": 19.2,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -768,94 +353,25 @@
               }
             }
           ],
-          "averageDays": 55.7,
-          "overallStatus": "critical"
-        },
-        {
-          "countryCode": "CZ",
-          "countryName": "Czechia",
-          "datePeriod": "2026-08",
-          "fuels": [
-            {
-              "fuelType": "petrol",
-              "stockKilotonnes": 396,
-              "consumptionKilotonnes": 182,
-              "daysOfSupply": 65.3,
-              "mandatoryMinimumDays": 90,
-              "status": "critical",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            },
-            {
-              "fuelType": "diesel",
-              "stockKilotonnes": 948,
-              "consumptionKilotonnes": 470,
-              "daysOfSupply": 60.5,
-              "mandatoryMinimumDays": 90,
-              "status": "critical",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            },
-            {
-              "fuelType": "jet_fuel",
-              "stockKilotonnes": 75,
-              "consumptionKilotonnes": 54,
-              "daysOfSupply": 41.7,
-              "mandatoryMinimumDays": 90,
-              "status": "critical",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            }
-          ],
-          "averageDays": 55.8,
+          "averageDays": 56.6,
           "overallStatus": "critical"
         },
         {
           "countryCode": "AT",
           "countryName": "Austria",
-          "datePeriod": "2026-08",
+          "datePeriod": "2026-09",
           "fuels": [
             {
               "fuelType": "petrol",
-              "stockKilotonnes": 281.494,
-              "consumptionKilotonnes": 172.209,
-              "daysOfSupply": 49,
+              "stockKilotonnes": 298.781,
+              "consumptionKilotonnes": 154.612,
+              "daysOfSupply": 58,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -867,15 +383,15 @@
             },
             {
               "fuelType": "diesel",
-              "stockKilotonnes": 1064.875,
-              "consumptionKilotonnes": 457.573,
-              "daysOfSupply": 69.8,
+              "stockKilotonnes": 1058.781,
+              "consumptionKilotonnes": 525.501,
+              "daysOfSupply": 60.4,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -887,15 +403,15 @@
             },
             {
               "fuelType": "jet_fuel",
-              "stockKilotonnes": 168.445,
-              "consumptionKilotonnes": 89.029,
-              "daysOfSupply": 56.8,
+              "stockKilotonnes": 149.219,
+              "consumptionKilotonnes": 85.862,
+              "daysOfSupply": 52.1,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -906,25 +422,94 @@
               }
             }
           ],
-          "averageDays": 58.5,
+          "averageDays": 56.8,
+          "overallStatus": "critical"
+        },
+        {
+          "countryCode": "CZ",
+          "countryName": "Czechia",
+          "datePeriod": "2026-09",
+          "fuels": [
+            {
+              "fuelType": "petrol",
+              "stockKilotonnes": 413,
+              "consumptionKilotonnes": 169,
+              "daysOfSupply": 73.3,
+              "mandatoryMinimumDays": 90,
+              "status": "critical",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-09",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "observed",
+                "consumptionObservation": "observed"
+              }
+            },
+            {
+              "fuelType": "diesel",
+              "stockKilotonnes": 940,
+              "consumptionKilotonnes": 479,
+              "daysOfSupply": 58.9,
+              "mandatoryMinimumDays": 90,
+              "status": "critical",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-09",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "observed",
+                "consumptionObservation": "observed"
+              }
+            },
+            {
+              "fuelType": "jet_fuel",
+              "stockKilotonnes": 72,
+              "consumptionKilotonnes": 51,
+              "daysOfSupply": 42.4,
+              "mandatoryMinimumDays": 90,
+              "status": "critical",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-09",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "observed",
+                "consumptionObservation": "observed"
+              }
+            }
+          ],
+          "averageDays": 58.2,
           "overallStatus": "critical"
         },
         {
           "countryCode": "ES",
           "countryName": "Spain",
-          "datePeriod": "2026-08",
+          "datePeriod": "2026-09",
           "fuels": [
             {
               "fuelType": "petrol",
-              "stockKilotonnes": 1502.976,
-              "consumptionKilotonnes": 713.352,
-              "daysOfSupply": 63.2,
+              "stockKilotonnes": 1522.132,
+              "consumptionKilotonnes": 634.612,
+              "daysOfSupply": 72,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -936,15 +521,15 @@
             },
             {
               "fuelType": "diesel",
-              "stockKilotonnes": 5415.013,
-              "consumptionKilotonnes": 2014.141,
-              "daysOfSupply": 80.7,
+              "stockKilotonnes": 5352.895,
+              "consumptionKilotonnes": 2308.777,
+              "daysOfSupply": 69.6,
               "mandatoryMinimumDays": 90,
-              "status": "warning",
+              "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -956,15 +541,15 @@
             },
             {
               "fuelType": "jet_fuel",
-              "stockKilotonnes": 881.55,
-              "consumptionKilotonnes": 799.013,
-              "daysOfSupply": 33.1,
+              "stockKilotonnes": 827.129,
+              "consumptionKilotonnes": 752.115,
+              "daysOfSupply": 33,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -975,25 +560,25 @@
               }
             }
           ],
-          "averageDays": 59,
+          "averageDays": 58.2,
           "overallStatus": "critical"
         },
         {
-          "countryCode": "MT",
-          "countryName": "Malta",
-          "datePeriod": "2026-08",
+          "countryCode": "GR",
+          "countryName": "Greece",
+          "datePeriod": "2026-09",
           "fuels": [
             {
               "fuelType": "petrol",
-              "stockKilotonnes": 18.113,
-              "consumptionKilotonnes": 9.645,
-              "daysOfSupply": 56.3,
+              "stockKilotonnes": 469.238,
+              "consumptionKilotonnes": 196.859,
+              "daysOfSupply": 71.5,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1005,15 +590,15 @@
             },
             {
               "fuelType": "diesel",
-              "stockKilotonnes": 74.228,
-              "consumptionKilotonnes": 21.816,
-              "daysOfSupply": 102.1,
+              "stockKilotonnes": 845.621,
+              "consumptionKilotonnes": 337.978,
+              "daysOfSupply": 75.1,
               "mandatoryMinimumDays": 90,
-              "status": "safe",
+              "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1025,15 +610,15 @@
             },
             {
               "fuelType": "jet_fuel",
-              "stockKilotonnes": 21.183,
-              "consumptionKilotonnes": 20.615,
-              "daysOfSupply": 30.8,
+              "stockKilotonnes": 319.827,
+              "consumptionKilotonnes": 245.951,
+              "daysOfSupply": 39,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1044,25 +629,94 @@
               }
             }
           ],
-          "averageDays": 63.1,
+          "averageDays": 61.9,
+          "overallStatus": "critical"
+        },
+        {
+          "countryCode": "BG",
+          "countryName": "Bulgaria",
+          "datePeriod": "2026-09",
+          "fuels": [
+            {
+              "fuelType": "petrol",
+              "stockKilotonnes": 155.926,
+              "consumptionKilotonnes": 59.15,
+              "daysOfSupply": 79.1,
+              "mandatoryMinimumDays": 90,
+              "status": "warning",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-09",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "observed",
+                "consumptionObservation": "observed"
+              }
+            },
+            {
+              "fuelType": "diesel",
+              "stockKilotonnes": 631.878,
+              "consumptionKilotonnes": 247.306,
+              "daysOfSupply": 76.7,
+              "mandatoryMinimumDays": 90,
+              "status": "warning",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-09",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "observed",
+                "consumptionObservation": "observed"
+              }
+            },
+            {
+              "fuelType": "jet_fuel",
+              "stockKilotonnes": 29.579,
+              "consumptionKilotonnes": 27.354,
+              "daysOfSupply": 32.4,
+              "mandatoryMinimumDays": 90,
+              "status": "critical",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-09",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "observed",
+                "consumptionObservation": "observed"
+              }
+            }
+          ],
+          "averageDays": 62.7,
           "overallStatus": "critical"
         },
         {
           "countryCode": "HU",
           "countryName": "Hungary",
-          "datePeriod": "2026-08",
+          "datePeriod": "2026-09",
           "fuels": [
             {
               "fuelType": "petrol",
-              "stockKilotonnes": 433.4,
-              "consumptionKilotonnes": 138.2,
-              "daysOfSupply": 94.1,
+              "stockKilotonnes": 430.2,
+              "consumptionKilotonnes": 131.6,
+              "daysOfSupply": 98.1,
               "mandatoryMinimumDays": 90,
               "status": "watch",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1074,15 +728,15 @@
             },
             {
               "fuelType": "diesel",
-              "stockKilotonnes": 624.9,
-              "consumptionKilotonnes": 303.1,
-              "daysOfSupply": 61.9,
+              "stockKilotonnes": 649.2,
+              "consumptionKilotonnes": 341,
+              "daysOfSupply": 57.1,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1094,15 +748,15 @@
             },
             {
               "fuelType": "jet_fuel",
-              "stockKilotonnes": 55.5,
-              "consumptionKilotonnes": 44.6,
-              "daysOfSupply": 37.3,
+              "stockKilotonnes": 55.3,
+              "consumptionKilotonnes": 44.2,
+              "daysOfSupply": 37.5,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1113,25 +767,25 @@
               }
             }
           ],
-          "averageDays": 64.4,
+          "averageDays": 64.2,
           "overallStatus": "critical"
         },
         {
-          "countryCode": "DE",
-          "countryName": "Germany",
-          "datePeriod": "2026-08",
+          "countryCode": "SK",
+          "countryName": "Slovakia",
+          "datePeriod": "2026-09",
           "fuels": [
             {
               "fuelType": "petrol",
-              "stockKilotonnes": 2715.526,
-              "consumptionKilotonnes": 1443.293,
-              "daysOfSupply": 56.4,
+              "stockKilotonnes": 207.362,
+              "consumptionKilotonnes": 61.401,
+              "daysOfSupply": 101.3,
               "mandatoryMinimumDays": 90,
-              "status": "critical",
+              "status": "safe",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1143,15 +797,15 @@
             },
             {
               "fuelType": "diesel",
-              "stockKilotonnes": 10369.182,
-              "consumptionKilotonnes": 2752.519,
-              "daysOfSupply": 113,
+              "stockKilotonnes": 252.774,
+              "consumptionKilotonnes": 193.715,
+              "daysOfSupply": 39.1,
               "mandatoryMinimumDays": 90,
-              "status": "safe",
+              "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1163,15 +817,15 @@
             },
             {
               "fuelType": "jet_fuel",
-              "stockKilotonnes": 1286.401,
-              "consumptionKilotonnes": 877.794,
-              "daysOfSupply": 44,
+              "stockKilotonnes": 18.886,
+              "consumptionKilotonnes": 10.224,
+              "daysOfSupply": 55.4,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1182,25 +836,25 @@
               }
             }
           ],
-          "averageDays": 71.1,
+          "averageDays": 65.3,
           "overallStatus": "critical"
         },
         {
           "countryCode": "FR",
           "countryName": "France",
-          "datePeriod": "2026-08",
+          "datePeriod": "2026-09",
           "fuels": [
             {
               "fuelType": "petrol",
-              "stockKilotonnes": 2214,
-              "consumptionKilotonnes": 1052,
-              "daysOfSupply": 63.1,
+              "stockKilotonnes": 2332,
+              "consumptionKilotonnes": 1038,
+              "daysOfSupply": 67.4,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1212,15 +866,15 @@
             },
             {
               "fuelType": "diesel",
-              "stockKilotonnes": 8712,
-              "consumptionKilotonnes": 2382,
-              "daysOfSupply": 109.7,
+              "stockKilotonnes": 8349,
+              "consumptionKilotonnes": 2884,
+              "daysOfSupply": 86.8,
               "mandatoryMinimumDays": 90,
-              "status": "safe",
+              "status": "watch",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1232,15 +886,15 @@
             },
             {
               "fuelType": "jet_fuel",
-              "stockKilotonnes": 1408,
-              "consumptionKilotonnes": 758,
-              "daysOfSupply": 55.7,
+              "stockKilotonnes": 1385,
+              "consumptionKilotonnes": 708,
+              "daysOfSupply": 58.7,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1251,94 +905,25 @@
               }
             }
           ],
-          "averageDays": 76.2,
-          "overallStatus": "critical"
-        },
-        {
-          "countryCode": "SE",
-          "countryName": "Sweden",
-          "datePeriod": "2026-08",
-          "fuels": [
-            {
-              "fuelType": "petrol",
-              "stockKilotonnes": 469.048,
-              "consumptionKilotonnes": 191.811,
-              "daysOfSupply": 73.4,
-              "mandatoryMinimumDays": 90,
-              "status": "critical",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            },
-            {
-              "fuelType": "diesel",
-              "stockKilotonnes": 1177.906,
-              "consumptionKilotonnes": 430.952,
-              "daysOfSupply": 82,
-              "mandatoryMinimumDays": 90,
-              "status": "warning",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            },
-            {
-              "fuelType": "jet_fuel",
-              "stockKilotonnes": 243.783,
-              "consumptionKilotonnes": 71.376,
-              "daysOfSupply": 102.5,
-              "mandatoryMinimumDays": 90,
-              "status": "safe",
-              "provenance": {
-                "stockPeriod": "2026-08",
-                "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
-                "consumptionBasis": "monthly",
-                "carriedForward": false,
-                "reportedAtDataPeriod": null,
-                "capped": false,
-                "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
-              }
-            }
-          ],
-          "averageDays": 86,
+          "averageDays": 71,
           "overallStatus": "critical"
         },
         {
           "countryCode": "BE",
           "countryName": "Belgium",
-          "datePeriod": "2026-08",
+          "datePeriod": "2026-09",
           "fuels": [
             {
               "fuelType": "petrol",
-              "stockKilotonnes": 372.7,
-              "consumptionKilotonnes": 243.3,
-              "daysOfSupply": 46,
+              "stockKilotonnes": 439.9,
+              "consumptionKilotonnes": 255.4,
+              "daysOfSupply": 51.7,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1350,15 +935,15 @@
             },
             {
               "fuelType": "diesel",
-              "stockKilotonnes": 2154.3,
-              "consumptionKilotonnes": 519.5,
-              "daysOfSupply": 124.4,
+              "stockKilotonnes": 2092.6,
+              "consumptionKilotonnes": 650.6,
+              "daysOfSupply": 96.5,
               "mandatoryMinimumDays": 90,
-              "status": "safe",
+              "status": "watch",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1370,15 +955,15 @@
             },
             {
               "fuelType": "jet_fuel",
-              "stockKilotonnes": 547.9,
-              "consumptionKilotonnes": 176.9,
-              "daysOfSupply": 92.9,
+              "stockKilotonnes": 479.2,
+              "consumptionKilotonnes": 170.8,
+              "daysOfSupply": 84.2,
               "mandatoryMinimumDays": 90,
-              "status": "watch",
+              "status": "warning",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1389,25 +974,94 @@
               }
             }
           ],
-          "averageDays": 87.8,
+          "averageDays": 77.5,
+          "overallStatus": "critical"
+        },
+        {
+          "countryCode": "MT",
+          "countryName": "Malta",
+          "datePeriod": "2026-09",
+          "fuels": [
+            {
+              "fuelType": "petrol",
+              "stockKilotonnes": 9.727,
+              "consumptionKilotonnes": 8.439,
+              "daysOfSupply": 34.6,
+              "mandatoryMinimumDays": 90,
+              "status": "critical",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-09",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "observed",
+                "consumptionObservation": "observed"
+              }
+            },
+            {
+              "fuelType": "diesel",
+              "stockKilotonnes": 93.712,
+              "consumptionKilotonnes": 18.795,
+              "daysOfSupply": 149.6,
+              "mandatoryMinimumDays": 90,
+              "status": "safe",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-09",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "observed",
+                "consumptionObservation": "observed"
+              }
+            },
+            {
+              "fuelType": "jet_fuel",
+              "stockKilotonnes": 34.858,
+              "consumptionKilotonnes": 18.795,
+              "daysOfSupply": 55.6,
+              "mandatoryMinimumDays": 90,
+              "status": "critical",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-09",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "observed",
+                "consumptionObservation": "observed"
+              }
+            }
+          ],
+          "averageDays": 79.9,
           "overallStatus": "critical"
         },
         {
           "countryCode": "CY",
           "countryName": "Cyprus",
-          "datePeriod": "2026-08",
+          "datePeriod": "2026-09",
           "fuels": [
             {
               "fuelType": "petrol",
-              "stockKilotonnes": 125.257,
-              "consumptionKilotonnes": 29.792,
-              "daysOfSupply": 126.1,
+              "stockKilotonnes": 123.068,
+              "consumptionKilotonnes": 32.781,
+              "daysOfSupply": 112.6,
               "mandatoryMinimumDays": 90,
               "status": "safe",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1419,15 +1073,15 @@
             },
             {
               "fuelType": "diesel",
-              "stockKilotonnes": 203.52,
-              "consumptionKilotonnes": 63.662,
-              "daysOfSupply": 95.9,
+              "stockKilotonnes": 189.249,
+              "consumptionKilotonnes": 63.949,
+              "daysOfSupply": 88.8,
               "mandatoryMinimumDays": 90,
               "status": "watch",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1439,15 +1093,15 @@
             },
             {
               "fuelType": "jet_fuel",
-              "stockKilotonnes": 68.181,
-              "consumptionKilotonnes": 38.775,
-              "daysOfSupply": 52.8,
+              "stockKilotonnes": 68.853,
+              "consumptionKilotonnes": 39.514,
+              "daysOfSupply": 52.3,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1458,25 +1112,25 @@
               }
             }
           ],
-          "averageDays": 91.6,
+          "averageDays": 84.6,
           "overallStatus": "critical"
         },
         {
-          "countryCode": "DK",
-          "countryName": "Denmark",
-          "datePeriod": "2026-08",
+          "countryCode": "SE",
+          "countryName": "Sweden",
+          "datePeriod": "2026-09",
           "fuels": [
             {
               "fuelType": "petrol",
-              "stockKilotonnes": 348.859,
-              "consumptionKilotonnes": 89.318,
-              "daysOfSupply": 117.2,
+              "stockKilotonnes": 500.198,
+              "consumptionKilotonnes": 178.148,
+              "daysOfSupply": 84.2,
               "mandatoryMinimumDays": 90,
-              "status": "safe",
+              "status": "warning",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1488,15 +1142,15 @@
             },
             {
               "fuelType": "diesel",
-              "stockKilotonnes": 878.16,
-              "consumptionKilotonnes": 248.773,
-              "daysOfSupply": 105.9,
+              "stockKilotonnes": 1133.34,
+              "consumptionKilotonnes": 452.426,
+              "daysOfSupply": 75.2,
               "mandatoryMinimumDays": 90,
-              "status": "safe",
+              "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1508,15 +1162,15 @@
             },
             {
               "fuelType": "jet_fuel",
-              "stockKilotonnes": 198.523,
-              "consumptionKilotonnes": 103.382,
-              "daysOfSupply": 57.6,
+              "stockKilotonnes": 215.654,
+              "consumptionKilotonnes": 65.814,
+              "daysOfSupply": 98.3,
               "mandatoryMinimumDays": 90,
-              "status": "critical",
+              "status": "watch",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1527,25 +1181,25 @@
               }
             }
           ],
-          "averageDays": 93.6,
+          "averageDays": 85.9,
           "overallStatus": "critical"
         },
         {
           "countryCode": "IE",
           "countryName": "Ireland",
-          "datePeriod": "2026-08",
+          "datePeriod": "2026-09",
           "fuels": [
             {
               "fuelType": "petrol",
-              "stockKilotonnes": 241.185,
-              "consumptionKilotonnes": 75.403,
-              "daysOfSupply": 96,
+              "stockKilotonnes": 167.961,
+              "consumptionKilotonnes": 74.87,
+              "daysOfSupply": 67.3,
               "mandatoryMinimumDays": 90,
-              "status": "watch",
+              "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1557,15 +1211,15 @@
             },
             {
               "fuelType": "diesel",
-              "stockKilotonnes": 1079.961,
-              "consumptionKilotonnes": 306.053,
-              "daysOfSupply": 105.9,
+              "stockKilotonnes": 1126.632,
+              "consumptionKilotonnes": 326.017,
+              "daysOfSupply": 103.7,
               "mandatoryMinimumDays": 90,
               "status": "safe",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1577,15 +1231,15 @@
             },
             {
               "fuelType": "jet_fuel",
-              "stockKilotonnes": 376.622,
-              "consumptionKilotonnes": 122.889,
-              "daysOfSupply": 91.9,
+              "stockKilotonnes": 400.58,
+              "consumptionKilotonnes": 111.547,
+              "daysOfSupply": 107.7,
               "mandatoryMinimumDays": 90,
-              "status": "watch",
+              "status": "safe",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1596,25 +1250,25 @@
               }
             }
           ],
-          "averageDays": 97.9,
-          "overallStatus": "watch"
+          "averageDays": 92.9,
+          "overallStatus": "critical"
         },
         {
           "countryCode": "NL",
           "countryName": "Netherlands",
-          "datePeriod": "2026-08",
+          "datePeriod": "2026-09",
           "fuels": [
             {
               "fuelType": "petrol",
-              "stockKilotonnes": 858.954,
-              "consumptionKilotonnes": 323.394,
-              "daysOfSupply": 79.7,
+              "stockKilotonnes": 838.62,
+              "consumptionKilotonnes": 346.77,
+              "daysOfSupply": 72.6,
               "mandatoryMinimumDays": 90,
-              "status": "warning",
+              "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1626,15 +1280,15 @@
             },
             {
               "fuelType": "diesel",
-              "stockKilotonnes": 2471.515,
-              "consumptionKilotonnes": 362.799,
-              "daysOfSupply": 204.4,
+              "stockKilotonnes": 2570.814,
+              "consumptionKilotonnes": 418.882,
+              "daysOfSupply": 184.1,
               "mandatoryMinimumDays": 90,
               "status": "safe",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1646,15 +1300,15 @@
             },
             {
               "fuelType": "jet_fuel",
-              "stockKilotonnes": 477.541,
-              "consumptionKilotonnes": 334.404,
-              "daysOfSupply": 42.8,
+              "stockKilotonnes": 452.598,
+              "consumptionKilotonnes": 326.47,
+              "daysOfSupply": 41.6,
               "mandatoryMinimumDays": 90,
               "status": "critical",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1665,25 +1319,25 @@
               }
             }
           ],
-          "averageDays": 109,
+          "averageDays": 99.4,
           "overallStatus": "critical"
         },
         {
-          "countryCode": "EE",
-          "countryName": "Estonia",
-          "datePeriod": "2026-08",
+          "countryCode": "DK",
+          "countryName": "Denmark",
+          "datePeriod": "2026-09",
           "fuels": [
             {
               "fuelType": "petrol",
-              "stockKilotonnes": 82,
-              "consumptionKilotonnes": 20,
-              "daysOfSupply": 123,
+              "stockKilotonnes": 357.485,
+              "consumptionKilotonnes": 87.554,
+              "daysOfSupply": 122.5,
               "mandatoryMinimumDays": 90,
               "status": "safe",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1695,15 +1349,15 @@
             },
             {
               "fuelType": "diesel",
-              "stockKilotonnes": 269,
-              "consumptionKilotonnes": 75,
-              "daysOfSupply": 107.6,
+              "stockKilotonnes": 887.465,
+              "consumptionKilotonnes": 240.411,
+              "daysOfSupply": 110.7,
               "mandatoryMinimumDays": 90,
               "status": "safe",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
-                "consumptionPeriod": "2026-08",
+                "consumptionPeriod": "2026-09",
                 "consumptionBasis": "monthly",
                 "carriedForward": false,
                 "reportedAtDataPeriod": null,
@@ -1715,13 +1369,239 @@
             },
             {
               "fuelType": "jet_fuel",
-              "stockKilotonnes": 24,
+              "stockKilotonnes": 183.399,
+              "consumptionKilotonnes": 79.462,
+              "daysOfSupply": 69.2,
+              "mandatoryMinimumDays": 90,
+              "status": "critical",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-09",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "observed",
+                "consumptionObservation": "observed"
+              }
+            }
+          ],
+          "averageDays": 100.8,
+          "overallStatus": "critical"
+        },
+        {
+          "countryCode": "FI",
+          "countryName": "Finland",
+          "datePeriod": "2026-09",
+          "fuels": [
+            {
+              "fuelType": "petrol",
+              "stockKilotonnes": 370,
+              "consumptionKilotonnes": 101,
+              "daysOfSupply": 109.9,
+              "mandatoryMinimumDays": 90,
+              "status": "safe",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-09",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "observed",
+                "consumptionObservation": "observed"
+              }
+            },
+            {
+              "fuelType": "diesel",
+              "stockKilotonnes": 2021,
+              "consumptionKilotonnes": 271,
+              "daysOfSupply": 223.7,
+              "mandatoryMinimumDays": 90,
+              "status": "safe",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-09",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "observed",
+                "consumptionObservation": "observed"
+              }
+            },
+            {
+              "fuelType": "jet_fuel",
+              "stockKilotonnes": 86,
+              "consumptionKilotonnes": 69,
+              "daysOfSupply": 37.4,
+              "mandatoryMinimumDays": 90,
+              "status": "critical",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-09",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "observed",
+                "consumptionObservation": "observed"
+              }
+            }
+          ],
+          "averageDays": 123.7,
+          "overallStatus": "critical"
+        },
+        {
+          "countryCode": "SI",
+          "countryName": "Slovenia",
+          "datePeriod": "2026-09",
+          "fuels": [
+            {
+              "fuelType": "petrol",
+              "stockKilotonnes": 158,
+              "consumptionKilotonnes": 43,
+              "daysOfSupply": 110.2,
+              "mandatoryMinimumDays": 90,
+              "status": "safe",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-09",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "observed",
+                "consumptionObservation": "observed"
+              }
+            },
+            {
+              "fuelType": "diesel",
+              "stockKilotonnes": 470,
+              "consumptionKilotonnes": 146,
+              "daysOfSupply": 96.6,
+              "mandatoryMinimumDays": 90,
+              "status": "watch",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-09",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "observed",
+                "consumptionObservation": "observed"
+              }
+            },
+            {
+              "fuelType": "jet_fuel",
+              "stockKilotonnes": 51,
+              "consumptionKilotonnes": 4,
+              "daysOfSupply": 365,
+              "mandatoryMinimumDays": 90,
+              "status": "safe",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-09",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": true,
+                "uncappedDays": 382.5,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "observed",
+                "consumptionObservation": "observed"
+              }
+            }
+          ],
+          "averageDays": 190.6,
+          "overallStatus": "watch"
+        },
+        {
+          "countryCode": "EE",
+          "countryName": "Estonia",
+          "datePeriod": "2026-09",
+          "fuels": [
+            {
+              "fuelType": "petrol",
+              "stockKilotonnes": null,
+              "consumptionKilotonnes": 20,
+              "daysOfSupply": null,
+              "mandatoryMinimumDays": 90,
+              "status": "unassessed",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-08",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "not-reported",
+                "consumptionObservation": "earlier-month",
+                "coverWithheld": "stock-not-reported",
+                "context": {
+                  "stockPeriod": "2026-08",
+                  "stockKilotonnes": 82,
+                  "consumptionPeriod": "2026-08",
+                  "consumptionKilotonnes": 20,
+                  "daysOfSupply": 123,
+                  "monthsBefore": 1
+                }
+              }
+            },
+            {
+              "fuelType": "diesel",
+              "stockKilotonnes": null,
+              "consumptionKilotonnes": 75,
+              "daysOfSupply": null,
+              "mandatoryMinimumDays": 90,
+              "status": "unassessed",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-08",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "not-reported",
+                "consumptionObservation": "earlier-month",
+                "coverWithheld": "stock-not-reported",
+                "context": {
+                  "stockPeriod": "2026-08",
+                  "stockKilotonnes": 269,
+                  "consumptionPeriod": "2026-08",
+                  "consumptionKilotonnes": 75,
+                  "daysOfSupply": 107.6,
+                  "monthsBefore": 1
+                }
+              }
+            },
+            {
+              "fuelType": "jet_fuel",
+              "stockKilotonnes": null,
               "consumptionKilotonnes": 0,
               "daysOfSupply": null,
               "mandatoryMinimumDays": 90,
               "status": "unassessed",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
                 "consumptionPeriod": "2026-08",
                 "consumptionBasis": "monthly",
@@ -1729,29 +1609,37 @@
                 "reportedAtDataPeriod": null,
                 "capped": false,
                 "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
+                "observation": "not-reported",
                 "consumptionObservation": "reported-zero",
-                "coverWithheld": "consumption-reported-zero"
+                "coverWithheld": "stock-not-reported",
+                "context": {
+                  "stockPeriod": "2026-08",
+                  "stockKilotonnes": 24,
+                  "consumptionPeriod": "2026-08",
+                  "consumptionKilotonnes": 0,
+                  "daysOfSupply": null,
+                  "monthsBefore": 1
+                }
               }
             }
           ],
-          "averageDays": 115.3,
-          "overallStatus": "safe"
+          "averageDays": null,
+          "overallStatus": "unassessed"
         },
         {
-          "countryCode": "SI",
-          "countryName": "Slovenia",
-          "datePeriod": "2026-08",
+          "countryCode": "DE",
+          "countryName": "Germany",
+          "datePeriod": "2026-09",
           "fuels": [
             {
               "fuelType": "petrol",
-              "stockKilotonnes": 164,
-              "consumptionKilotonnes": 49,
-              "daysOfSupply": 100.4,
+              "stockKilotonnes": null,
+              "consumptionKilotonnes": 1443.293,
+              "daysOfSupply": null,
               "mandatoryMinimumDays": 90,
-              "status": "safe",
+              "status": "unassessed",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
                 "consumptionPeriod": "2026-08",
                 "consumptionBasis": "monthly",
@@ -1759,19 +1647,28 @@
                 "reportedAtDataPeriod": null,
                 "capped": false,
                 "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
+                "observation": "not-reported",
+                "consumptionObservation": "earlier-month",
+                "coverWithheld": "stock-not-reported",
+                "context": {
+                  "stockPeriod": "2026-08",
+                  "stockKilotonnes": 2715.526,
+                  "consumptionPeriod": "2026-08",
+                  "consumptionKilotonnes": 1443.293,
+                  "daysOfSupply": 56.4,
+                  "monthsBefore": 1
+                }
               }
             },
             {
               "fuelType": "diesel",
-              "stockKilotonnes": 475,
-              "consumptionKilotonnes": 130,
-              "daysOfSupply": 109.6,
+              "stockKilotonnes": null,
+              "consumptionKilotonnes": 2752.519,
+              "daysOfSupply": null,
               "mandatoryMinimumDays": 90,
-              "status": "safe",
+              "status": "unassessed",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
                 "consumptionPeriod": "2026-08",
                 "consumptionBasis": "monthly",
@@ -1779,19 +1676,28 @@
                 "reportedAtDataPeriod": null,
                 "capped": false,
                 "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
+                "observation": "not-reported",
+                "consumptionObservation": "earlier-month",
+                "coverWithheld": "stock-not-reported",
+                "context": {
+                  "stockPeriod": "2026-08",
+                  "stockKilotonnes": 10369.182,
+                  "consumptionPeriod": "2026-08",
+                  "consumptionKilotonnes": 2752.519,
+                  "daysOfSupply": 113,
+                  "monthsBefore": 1
+                }
               }
             },
             {
               "fuelType": "jet_fuel",
-              "stockKilotonnes": 26,
-              "consumptionKilotonnes": 5,
-              "daysOfSupply": 156,
+              "stockKilotonnes": null,
+              "consumptionKilotonnes": 877.794,
+              "daysOfSupply": null,
               "mandatoryMinimumDays": 90,
-              "status": "safe",
+              "status": "unassessed",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
                 "consumptionPeriod": "2026-08",
                 "consumptionBasis": "monthly",
@@ -1799,28 +1705,37 @@
                 "reportedAtDataPeriod": null,
                 "capped": false,
                 "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
+                "observation": "not-reported",
+                "consumptionObservation": "earlier-month",
+                "coverWithheld": "stock-not-reported",
+                "context": {
+                  "stockPeriod": "2026-08",
+                  "stockKilotonnes": 1286.401,
+                  "consumptionPeriod": "2026-08",
+                  "consumptionKilotonnes": 877.794,
+                  "daysOfSupply": 44,
+                  "monthsBefore": 1
+                }
               }
             }
           ],
-          "averageDays": 122,
-          "overallStatus": "safe"
+          "averageDays": null,
+          "overallStatus": "unassessed"
         },
         {
-          "countryCode": "FI",
-          "countryName": "Finland",
-          "datePeriod": "2026-08",
+          "countryCode": "LT",
+          "countryName": "Lithuania",
+          "datePeriod": "2026-09",
           "fuels": [
             {
               "fuelType": "petrol",
-              "stockKilotonnes": 429,
-              "consumptionKilotonnes": 114,
-              "daysOfSupply": 112.9,
+              "stockKilotonnes": null,
+              "consumptionKilotonnes": 37.5,
+              "daysOfSupply": null,
               "mandatoryMinimumDays": 90,
-              "status": "safe",
+              "status": "unassessed",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
                 "consumptionPeriod": "2026-08",
                 "consumptionBasis": "monthly",
@@ -1828,19 +1743,28 @@
                 "reportedAtDataPeriod": null,
                 "capped": false,
                 "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
+                "observation": "not-reported",
+                "consumptionObservation": "earlier-month",
+                "coverWithheld": "stock-not-reported",
+                "context": {
+                  "stockPeriod": "2026-08",
+                  "stockKilotonnes": 39.4,
+                  "consumptionPeriod": "2026-08",
+                  "consumptionKilotonnes": 37.5,
+                  "daysOfSupply": 31.5,
+                  "monthsBefore": 1
+                }
               }
             },
             {
               "fuelType": "diesel",
-              "stockKilotonnes": 2267,
-              "consumptionKilotonnes": 259,
-              "daysOfSupply": 262.6,
+              "stockKilotonnes": null,
+              "consumptionKilotonnes": 156.4,
+              "daysOfSupply": null,
               "mandatoryMinimumDays": 90,
-              "status": "safe",
+              "status": "unassessed",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
                 "consumptionPeriod": "2026-08",
                 "consumptionBasis": "monthly",
@@ -1848,19 +1772,28 @@
                 "reportedAtDataPeriod": null,
                 "capped": false,
                 "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
+                "observation": "not-reported",
+                "consumptionObservation": "earlier-month",
+                "coverWithheld": "stock-not-reported",
+                "context": {
+                  "stockPeriod": "2026-08",
+                  "stockKilotonnes": 365.7,
+                  "consumptionPeriod": "2026-08",
+                  "consumptionKilotonnes": 156.4,
+                  "daysOfSupply": 70.1,
+                  "monthsBefore": 1
+                }
               }
             },
             {
               "fuelType": "jet_fuel",
-              "stockKilotonnes": 98,
-              "consumptionKilotonnes": 72,
-              "daysOfSupply": 40.8,
+              "stockKilotonnes": null,
+              "consumptionKilotonnes": 10.9,
+              "daysOfSupply": null,
               "mandatoryMinimumDays": 90,
-              "status": "critical",
+              "status": "unassessed",
               "provenance": {
-                "stockPeriod": "2026-08",
+                "stockPeriod": "2026-09",
                 "stockSeries": "monthly",
                 "consumptionPeriod": "2026-08",
                 "consumptionBasis": "monthly",
@@ -1868,26 +1801,219 @@
                 "reportedAtDataPeriod": null,
                 "capped": false,
                 "policyVersion": "zero-policy-2026-09",
-                "observation": "observed",
-                "consumptionObservation": "observed"
+                "observation": "not-reported",
+                "consumptionObservation": "earlier-month",
+                "coverWithheld": "stock-not-reported"
               }
             }
           ],
-          "averageDays": 138.8,
-          "overallStatus": "critical"
+          "averageDays": null,
+          "overallStatus": "unassessed"
+        },
+        {
+          "countryCode": "PL",
+          "countryName": "Poland",
+          "datePeriod": "2026-09",
+          "fuels": [
+            {
+              "fuelType": "petrol",
+              "stockKilotonnes": null,
+              "consumptionKilotonnes": 622.459,
+              "daysOfSupply": null,
+              "mandatoryMinimumDays": 90,
+              "status": "unassessed",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-08",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "not-reported",
+                "consumptionObservation": "earlier-month",
+                "coverWithheld": "stock-not-reported",
+                "context": {
+                  "stockPeriod": "2026-08",
+                  "stockKilotonnes": 895.311,
+                  "consumptionPeriod": "2026-08",
+                  "consumptionKilotonnes": 622.459,
+                  "daysOfSupply": 43.2,
+                  "monthsBefore": 1
+                }
+              }
+            },
+            {
+              "fuelType": "diesel",
+              "stockKilotonnes": null,
+              "consumptionKilotonnes": 1600.81,
+              "daysOfSupply": null,
+              "mandatoryMinimumDays": 90,
+              "status": "unassessed",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-08",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "not-reported",
+                "consumptionObservation": "earlier-month",
+                "coverWithheld": "stock-not-reported",
+                "context": {
+                  "stockPeriod": "2026-08",
+                  "stockKilotonnes": 3496.807,
+                  "consumptionPeriod": "2026-08",
+                  "consumptionKilotonnes": 1600.81,
+                  "daysOfSupply": 65.5,
+                  "monthsBefore": 1
+                }
+              }
+            },
+            {
+              "fuelType": "jet_fuel",
+              "stockKilotonnes": null,
+              "consumptionKilotonnes": 168.411,
+              "daysOfSupply": null,
+              "mandatoryMinimumDays": 90,
+              "status": "unassessed",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-08",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "not-reported",
+                "consumptionObservation": "earlier-month",
+                "coverWithheld": "stock-not-reported",
+                "context": {
+                  "stockPeriod": "2026-08",
+                  "stockKilotonnes": 71.666,
+                  "consumptionPeriod": "2026-08",
+                  "consumptionKilotonnes": 168.411,
+                  "daysOfSupply": 12.8,
+                  "monthsBefore": 1
+                }
+              }
+            }
+          ],
+          "averageDays": null,
+          "overallStatus": "unassessed"
+        },
+        {
+          "countryCode": "RO",
+          "countryName": "Romania",
+          "datePeriod": "2026-09",
+          "fuels": [
+            {
+              "fuelType": "petrol",
+              "stockKilotonnes": null,
+              "consumptionKilotonnes": 160,
+              "daysOfSupply": null,
+              "mandatoryMinimumDays": 90,
+              "status": "unassessed",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-08",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "not-reported",
+                "consumptionObservation": "earlier-month",
+                "coverWithheld": "stock-not-reported",
+                "context": {
+                  "stockPeriod": "2026-08",
+                  "stockKilotonnes": 103,
+                  "consumptionPeriod": "2026-08",
+                  "consumptionKilotonnes": 160,
+                  "daysOfSupply": 19.3,
+                  "monthsBefore": 1
+                }
+              }
+            },
+            {
+              "fuelType": "diesel",
+              "stockKilotonnes": null,
+              "consumptionKilotonnes": 578,
+              "daysOfSupply": null,
+              "mandatoryMinimumDays": 90,
+              "status": "unassessed",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-08",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "not-reported",
+                "consumptionObservation": "earlier-month",
+                "coverWithheld": "stock-not-reported",
+                "context": {
+                  "stockPeriod": "2026-08",
+                  "stockKilotonnes": 547,
+                  "consumptionPeriod": "2026-08",
+                  "consumptionKilotonnes": 578,
+                  "daysOfSupply": 28.4,
+                  "monthsBefore": 1
+                }
+              }
+            },
+            {
+              "fuelType": "jet_fuel",
+              "stockKilotonnes": null,
+              "consumptionKilotonnes": 15,
+              "daysOfSupply": null,
+              "mandatoryMinimumDays": 90,
+              "status": "unassessed",
+              "provenance": {
+                "stockPeriod": "2026-09",
+                "stockSeries": "monthly",
+                "consumptionPeriod": "2026-08",
+                "consumptionBasis": "monthly",
+                "carriedForward": false,
+                "reportedAtDataPeriod": null,
+                "capped": false,
+                "policyVersion": "zero-policy-2026-09",
+                "observation": "not-reported",
+                "consumptionObservation": "earlier-month",
+                "coverWithheld": "stock-not-reported",
+                "context": {
+                  "stockPeriod": "2026-08",
+                  "stockKilotonnes": 27,
+                  "consumptionPeriod": "2026-08",
+                  "consumptionKilotonnes": 15,
+                  "daysOfSupply": 54,
+                  "monthsBefore": 1
+                }
+              }
+            }
+          ],
+          "averageDays": null,
+          "overallStatus": "unassessed"
         }
       ],
       "euAverage": {
-        "petrolDays": 66.8,
-        "dieselDays": 92.5,
-        "jetFuelDays": 49.6,
+        "petrolDays": 72.7,
+        "dieselDays": 91.3,
+        "jetFuelDays": 63.6,
         "overallStatus": "critical",
         "provenance": {
           "method": "unweighted-country-mean",
           "countriesIncluded": {
-            "petrol": 27,
-            "diesel": 27,
-            "jet_fuel": 25
+            "petrol": 22,
+            "diesel": 22,
+            "jet_fuel": 22
           },
           "carriedForward": {
             "petrol": 0,
@@ -1902,19 +2028,22 @@
           "capped": {
             "petrol": 0,
             "diesel": 0,
-            "jet_fuel": 0
+            "jet_fuel": 1
           },
           "notAssessable": {
-            "petrol": 0,
-            "diesel": 0,
-            "jet_fuel": 2
+            "petrol": 5,
+            "diesel": 5,
+            "jet_fuel": 5
           },
           "withheldBy": {
-            "petrol": {},
-            "diesel": {},
+            "petrol": {
+              "stock-not-reported": 5
+            },
+            "diesel": {
+              "stock-not-reported": 5
+            },
             "jet_fuel": {
-              "consumption-reported-zero": 1,
-              "reported-zero-unresolved": 1
+              "stock-not-reported": 5
             }
           },
           "policyVersion": "zero-policy-2026-09"
@@ -1922,7 +2051,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-11-30T16:48:17.548Z",
+      "lastUpdated": "2026-11-30T22:44:18.967Z",
       "bulletinDate": "2026-11-23",
       "bulletinDateSource": "excel-serial",
       "dataSource": "EC Weekly Oil Bulletin (2026-11-23)",
@@ -2150,21 +2279,21 @@
       }
     },
     "brent": {
-      "lastUpdated": "2026-11-30T16:48:18.749Z",
-      "fetchedAt": "2026-11-30T16:48:18.749Z",
-      "observedAt": "2026-11-30T16:38:09.000Z",
+      "lastUpdated": "2026-11-30T22:44:19.947Z",
+      "fetchedAt": "2026-11-30T22:44:19.947Z",
+      "observedAt": "2026-11-30T19:25:32.000Z",
       "sessionDate": "2026-11-30",
       "quoteType": "intraday",
       "quoteStatus": "current",
       "provider": "Yahoo Finance (BZF27.NYM)",
-      "priceUsd": 95.81,
-      "priceEur": 88.15,
-      "eurUsd": 1.087,
+      "priceUsd": 95.82,
+      "priceEur": 88.02,
+      "eurUsd": 1.0886,
       "fxStatus": "observed",
       "fxSource": "Yahoo Finance (EURUSD=X)",
-      "fxObservedAt": "2026-11-30T16:48:00.000Z",
-      "changeUsd": 1.26,
-      "changePct": 1.33,
+      "fxObservedAt": "2026-11-30T22:44:03.000Z",
+      "changeUsd": 1.27,
+      "changePct": 1.34,
       "changeAgainst": "2026-11-27",
       "rolledFrom": null,
       "dataSource": "Yahoo Finance (BZF27.NYM)",
@@ -2172,14 +2301,14 @@
       "contractLabel": "January 2027",
       "contractExpiry": "2026-11-30",
       "rejectedQuotes": [
-        "continuous BZ=F quoted $88.85 against BZF27.NYM $95.81 (7.3% apart) — BZ=F has rolled into February 2027; the named contract was published"
+        "continuous BZ=F quoted $88.03 against BZF27.NYM $95.82 (8.1% apart) — BZ=F has rolled into February 2027; the named contract was published"
       ]
     }
   },
   "publication": {
-    "id": "3f71fbd189988f4b@2026-11-30T16:52:47.090Z",
-    "builtAt": "2026-11-30T16:52:47.090Z",
-    "inputHash": "3f71fbd189988f4b",
+    "id": "7f4e71546180c7bb@2026-11-30T22:48:14.197Z",
+    "builtAt": "2026-11-30T22:48:14.197Z",
+    "inputHash": "7f4e71546180c7bb",
     "bundles": [
       "live",
       "snapshot",
