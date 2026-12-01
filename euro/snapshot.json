@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-11-30T22:48:14.197Z",
+  "builtAt": "2026-12-01T07:59:50.008Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-11-30T22:44:13.603Z",
+      "lastUpdated": "2026-12-01T07:54:18.316Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 22,
       "countriesTotal": 27,
@@ -2051,7 +2051,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-11-30T22:44:18.967Z",
+      "lastUpdated": "2026-12-01T07:54:23.463Z",
       "bulletinDate": "2026-11-23",
       "bulletinDateSource": "excel-serial",
       "dataSource": "EC Weekly Oil Bulletin (2026-11-23)",
@@ -2279,36 +2279,37 @@
       }
     },
     "brent": {
-      "lastUpdated": "2026-11-30T22:44:19.947Z",
-      "fetchedAt": "2026-11-30T22:44:19.947Z",
-      "observedAt": "2026-11-30T19:25:32.000Z",
-      "sessionDate": "2026-11-30",
+      "lastUpdated": "2026-12-01T07:54:24.735Z",
+      "fetchedAt": "2026-12-01T07:54:24.735Z",
+      "observedAt": "2026-12-01T07:43:15.000Z",
+      "sessionDate": "2026-12-01",
       "quoteType": "intraday",
       "quoteStatus": "current",
-      "provider": "Yahoo Finance (BZF27.NYM)",
-      "priceUsd": 95.82,
-      "priceEur": 88.02,
-      "eurUsd": 1.0886,
+      "provider": "Yahoo Finance (BZG27.NYM)",
+      "priceUsd": 91.99,
+      "priceEur": 84.31,
+      "eurUsd": 1.0911,
       "fxStatus": "observed",
       "fxSource": "Yahoo Finance (EURUSD=X)",
-      "fxObservedAt": "2026-11-30T22:44:03.000Z",
-      "changeUsd": 1.27,
-      "changePct": 1.34,
-      "changeAgainst": "2026-11-27",
-      "rolledFrom": null,
-      "dataSource": "Yahoo Finance (BZF27.NYM)",
-      "contract": "BZF27.NYM",
-      "contractLabel": "January 2027",
-      "contractExpiry": "2026-11-30",
+      "fxObservedAt": "2026-12-01T00:00:00.000Z",
+      "changeUsd": 0,
+      "changePct": 0,
+      "changeAgainst": null,
+      "rolledFrom": "BZF27.NYM",
+      "dataSource": "Yahoo Finance (BZG27.NYM)",
+      "contract": "BZG27.NYM",
+      "contractLabel": "February 2027",
+      "contractExpiry": "2026-12-31",
       "rejectedQuotes": [
-        "continuous BZ=F quoted $88.03 against BZF27.NYM $95.82 (8.1% apart) — BZ=F has rolled into February 2027; the named contract was published"
+        "continuous BZ=F quoted $89.43 against BZG27.NYM $91.99 (2.8% apart) — BZ=F has rolled into March 2027; the named contract was published",
+        "front month rolled BZF27.NYM → BZG27.NYM; no day-change published, because the 2026-11-30 settle is a different contract and the gap between them is the spread, not a move"
       ]
     }
   },
   "publication": {
-    "id": "7f4e71546180c7bb@2026-11-30T22:48:14.197Z",
-    "builtAt": "2026-11-30T22:48:14.197Z",
-    "inputHash": "7f4e71546180c7bb",
+    "id": "ba070e0881675082@2026-12-01T07:59:50.008Z",
+    "builtAt": "2026-12-01T07:59:50.008Z",
+    "inputHash": "ba070e0881675082",
     "bundles": [
       "live",
       "snapshot",
