@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-01T07:59:50.008Z",
+  "builtAt": "2026-12-01T23:47:04.685Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-12-01T07:54:18.316Z",
+      "lastUpdated": "2026-12-01T23:43:33.202Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 22,
       "countriesTotal": 27,
@@ -2051,7 +2051,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-01T07:54:23.463Z",
+      "lastUpdated": "2026-12-01T23:43:37.385Z",
       "bulletinDate": "2026-11-23",
       "bulletinDateSource": "excel-serial",
       "dataSource": "EC Weekly Oil Bulletin (2026-11-23)",
@@ -2279,16 +2279,16 @@
       }
     },
     "brent": {
-      "lastUpdated": "2026-12-01T07:54:24.735Z",
-      "fetchedAt": "2026-12-01T07:54:24.735Z",
-      "observedAt": "2026-12-01T07:43:15.000Z",
+      "lastUpdated": "2026-12-01T23:43:38.782Z",
+      "fetchedAt": "2026-12-01T23:43:38.782Z",
+      "observedAt": "2026-12-01T23:33:24.000Z",
       "sessionDate": "2026-12-01",
       "quoteType": "intraday",
       "quoteStatus": "current",
       "provider": "Yahoo Finance (BZG27.NYM)",
-      "priceUsd": 91.99,
-      "priceEur": 84.31,
-      "eurUsd": 1.0911,
+      "priceUsd": 94.45,
+      "priceEur": 86.95,
+      "eurUsd": 1.0862,
       "fxStatus": "observed",
       "fxSource": "Yahoo Finance (EURUSD=X)",
       "fxObservedAt": "2026-12-01T00:00:00.000Z",
@@ -2301,15 +2301,16 @@
       "contractLabel": "February 2027",
       "contractExpiry": "2026-12-31",
       "rejectedQuotes": [
-        "continuous BZ=F quoted $89.43 against BZG27.NYM $91.99 (2.8% apart) — BZ=F has rolled into March 2027; the named contract was published",
+        "continuous BZ=F quoted $91.75 against BZG27.NYM $94.45 (2.9% apart) — BZ=F has rolled into March 2027; the named contract was published",
+        "4.4% move on Yahoo Finance (BZG27.NYM) confirmed by WTI",
         "front month rolled BZF27.NYM → BZG27.NYM; no day-change published, because the 2026-11-30 settle is a different contract and the gap between them is the spread, not a move"
       ]
     }
   },
   "publication": {
-    "id": "ba070e0881675082@2026-12-01T07:59:50.008Z",
-    "builtAt": "2026-12-01T07:59:50.008Z",
-    "inputHash": "ba070e0881675082",
+    "id": "fb0ccb2843d2b81c@2026-12-01T23:47:04.685Z",
+    "builtAt": "2026-12-01T23:47:04.685Z",
+    "inputHash": "fb0ccb2843d2b81c",
     "bundles": [
       "live",
       "snapshot",
