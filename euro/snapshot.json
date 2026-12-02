@@ -2,7 +2,7 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-02T07:09:12.716Z",
+  "builtAt": "2026-12-02T08:24:04.024Z",
   "resources": {
     "stocks": {
       "lastUpdated": "2026-12-02T07:04:54.616Z",
@@ -2306,13 +2306,14 @@
     }
   },
   "publication": {
-    "id": "d946a7243a19659d@2026-12-02T07:09:12.716Z",
-    "builtAt": "2026-12-02T07:09:12.716Z",
+    "id": "d946a7243a19659d@2026-12-02T08:24:04.024Z",
+    "builtAt": "2026-12-02T08:24:04.024Z",
     "inputHash": "d946a7243a19659d",
     "bundles": [
       "live",
       "snapshot",
-      "history"
+      "history",
+      "analysis"
     ]
   }
 }
