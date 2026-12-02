@@ -2,11 +2,11 @@
   "bundle": "live",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-01T23:47:04.685Z",
+  "builtAt": "2026-12-02T07:09:12.716Z",
   "resources": {
     "analysis-facts": {
-      "builtAt": "2026-12-01T23:47:04.685Z",
-      "inputHash": "fb0ccb2843d2b81c",
+      "builtAt": "2026-12-02T07:09:12.716Z",
+      "inputHash": "d946a7243a19659d",
       "effectiveVintage": "2026-09",
       "factCount": 413,
       "sources": {
@@ -25,7 +25,7 @@
           "note": "stale after 10 days (FRESHNESS.prices)"
         },
         "brent": {
-          "observedAt": "2026-12-01T23:33:24.000Z",
+          "observedAt": "2026-12-02T06:54:33.000Z",
           "cadence": "daily",
           "maxAgeHours": 96,
           "basis": "observedAt on the provider's clock (sessionDate when the provider gives no instant); null when the quote is unavailable",
@@ -609,22 +609,22 @@
         "brent.quote_status": "current",
         "brent.quote_type": "intraday",
         "brent.provider": "Yahoo Finance (BZG27.NYM)",
-        "brent.session_date": "2026-12-01",
-        "brent.session_date_label": "1 December 2026",
-        "brent.observed_at": "2026-12-01T23:33:24.000Z",
-        "brent.price_usd": 94.45,
-        "brent.price_eur": 86.95,
+        "brent.session_date": "2026-12-02",
+        "brent.session_date_label": "2 December 2026",
+        "brent.observed_at": "2026-12-02T06:54:33.000Z",
+        "brent.price_usd": 95.57,
+        "brent.price_eur": 87.95,
         "brent.fx_status": "observed",
-        "brent.change_usd": 0,
-        "brent.change_pct": 0,
-        "trend.brent_verb": "was unchanged"
+        "brent.change_usd": 0.78,
+        "brent.change_pct": 0.82,
+        "trend.brent_verb": "rose"
       }
     }
   },
   "publication": {
-    "id": "fb0ccb2843d2b81c@2026-12-01T23:47:04.685Z",
-    "builtAt": "2026-12-01T23:47:04.685Z",
-    "inputHash": "fb0ccb2843d2b81c",
+    "id": "d946a7243a19659d@2026-12-02T07:09:12.716Z",
+    "builtAt": "2026-12-02T07:09:12.716Z",
+    "inputHash": "d946a7243a19659d",
     "bundles": [
       "live",
       "snapshot",
