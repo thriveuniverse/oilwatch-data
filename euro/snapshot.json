@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-02T10:51:40.961Z",
+  "builtAt": "2026-12-02T14:42:06.312Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-12-02T10:48:27.977Z",
+      "lastUpdated": "2026-12-02T14:37:33.480Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 22,
       "countriesTotal": 27,
@@ -2051,7 +2051,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-02T10:48:31.668Z",
+      "lastUpdated": "2026-12-02T14:37:39.760Z",
       "bulletinDate": "2026-11-23",
       "bulletinDateSource": "excel-serial",
       "dataSource": "EC Weekly Oil Bulletin (2026-11-23)",
@@ -2279,34 +2279,36 @@
       }
     },
     "brent": {
-      "lastUpdated": "2026-12-02T10:48:32.666Z",
-      "fetchedAt": "2026-12-02T10:48:32.666Z",
-      "observedAt": "2026-12-02T10:38:13.000Z",
+      "lastUpdated": "2026-12-02T14:37:41.091Z",
+      "fetchedAt": "2026-12-02T14:37:41.091Z",
+      "observedAt": "2026-12-02T14:27:39.000Z",
       "sessionDate": "2026-12-02",
       "quoteType": "intraday",
       "quoteStatus": "current",
       "provider": "Yahoo Finance (BZG27.NYM)",
-      "priceUsd": 96.14,
-      "priceEur": 88.52,
-      "eurUsd": 1.0861,
+      "priceUsd": 95.78,
+      "priceEur": 88.19,
+      "eurUsd": 1.086,
       "fxStatus": "observed",
       "fxSource": "Yahoo Finance (EURUSD=X)",
       "fxObservedAt": "2026-12-02T00:00:00.000Z",
-      "changeUsd": 1.35,
-      "changePct": 1.42,
+      "changeUsd": 0.99,
+      "changePct": 1.04,
       "changeAgainst": "2026-12-01",
       "rolledFrom": null,
       "dataSource": "Yahoo Finance (BZG27.NYM)",
       "contract": "BZG27.NYM",
       "contractLabel": "February 2027",
       "contractExpiry": "2026-12-31",
-      "rejectedQuotes": []
+      "rejectedQuotes": [
+        "continuous BZ=F quoted $93.14 against BZG27.NYM $95.78 (2.8% apart) — BZ=F has rolled into March 2027; the named contract was published"
+      ]
     }
   },
   "publication": {
-    "id": "ffd4f3ecaf1dbff0@2026-12-02T10:51:40.961Z",
-    "builtAt": "2026-12-02T10:51:40.961Z",
-    "inputHash": "ffd4f3ecaf1dbff0",
+    "id": "32be3512241803aa@2026-12-02T14:42:06.312Z",
+    "builtAt": "2026-12-02T14:42:06.312Z",
+    "inputHash": "32be3512241803aa",
     "bundles": [
       "live",
       "snapshot",
