@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-03T11:51:00.703Z",
+  "builtAt": "2026-12-03T19:06:51.181Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-12-03T11:47:14.731Z",
+      "lastUpdated": "2026-12-03T19:02:42.071Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 22,
       "countriesTotal": 27,
@@ -2051,7 +2051,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-03T11:47:20.098Z",
+      "lastUpdated": "2026-12-03T19:02:46.987Z",
       "bulletinDate": "2026-11-30",
       "bulletinDateSource": "excel-serial",
       "dataSource": "EC Weekly Oil Bulletin (2026-11-30)",
@@ -2279,16 +2279,16 @@
       }
     },
     "brent": {
-      "lastUpdated": "2026-12-03T11:47:21.460Z",
-      "fetchedAt": "2026-12-03T11:47:21.460Z",
-      "observedAt": "2026-12-03T11:37:05.000Z",
+      "lastUpdated": "2026-12-03T19:02:48.249Z",
+      "fetchedAt": "2026-12-03T19:02:48.249Z",
+      "observedAt": "2026-12-03T18:52:11.000Z",
       "sessionDate": "2026-12-03",
       "quoteType": "intraday",
       "quoteStatus": "current",
       "provider": "Yahoo Finance (BZG27.NYM)",
       "priceUsd": 93.52,
-      "priceEur": 86.31,
-      "eurUsd": 1.0835,
+      "priceEur": 86.43,
+      "eurUsd": 1.082,
       "fxStatus": "observed",
       "fxSource": "Yahoo Finance (EURUSD=X)",
       "fxObservedAt": "2026-12-03T00:00:00.000Z",
@@ -2301,13 +2301,13 @@
       "contractLabel": "February 2027",
       "contractExpiry": "2026-12-31",
       "rejectedQuotes": [
-        "continuous BZ=F quoted $90.90 against BZG27.NYM $93.52 (2.8% apart) — BZ=F has rolled into March 2027; the named contract was published"
+        "continuous BZ=F quoted $90.87 against BZG27.NYM $93.52 (2.8% apart) — BZ=F has rolled into March 2027; the named contract was published"
       ]
     }
   },
   "publication": {
-    "id": "89ecc1ffab84ba86@2026-12-03T11:51:00.703Z",
-    "builtAt": "2026-12-03T11:51:00.703Z",
+    "id": "89ecc1ffab84ba86@2026-12-03T19:06:51.181Z",
+    "builtAt": "2026-12-03T19:06:51.181Z",
     "inputHash": "89ecc1ffab84ba86",
     "bundles": [
       "live",
