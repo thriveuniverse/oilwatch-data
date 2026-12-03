@@ -1,10 +1,10 @@
 {
   "bundle": "market-history-live",
   "revalidate": 3600,
-  "builtAt": "2026-12-03T11:44:33.541Z",
+  "builtAt": "2026-12-03T19:05:17.532Z",
   "resources": {
     "bunker-history": {
-      "lastUpdated": "2026-12-03T11:43:29.903Z",
+      "lastUpdated": "2026-12-03T19:03:49.879Z",
       "entries": [
         {
           "date": "2026-04-17",
@@ -3624,7 +3624,7 @@
         },
         {
           "date": "2026-12-03",
-          "brentBasis": 93.48,
+          "brentBasis": 93.52,
           "rotterdam": {
             "vlsfo": 618,
             "mgo": 738
