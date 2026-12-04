@@ -2,11 +2,11 @@
   "bundle": "live",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-04T09:01:10.835Z",
+  "builtAt": "2026-12-04T18:14:27.973Z",
   "resources": {
     "analysis-facts": {
-      "builtAt": "2026-12-04T09:01:10.835Z",
-      "inputHash": "9a4192823139f20e",
+      "builtAt": "2026-12-04T18:14:27.973Z",
+      "inputHash": "f81d558d83150dd6",
       "effectiveVintage": "2026-09",
       "factCount": 413,
       "sources": {
@@ -25,7 +25,7 @@
           "note": "stale after 10 days (FRESHNESS.prices)"
         },
         "brent": {
-          "observedAt": "2026-12-04T08:47:04.000Z",
+          "observedAt": "2026-12-04T18:00:24.000Z",
           "cadence": "daily",
           "maxAgeHours": 96,
           "basis": "observedAt on the provider's clock (sessionDate when the provider gives no instant); null when the quote is unavailable",
@@ -611,20 +611,20 @@
         "brent.provider": "Yahoo Finance (BZG27.NYM)",
         "brent.session_date": "2026-12-04",
         "brent.session_date_label": "4 December 2026",
-        "brent.observed_at": "2026-12-04T08:47:04.000Z",
-        "brent.price_usd": 91.63,
-        "brent.price_eur": 84.79,
+        "brent.observed_at": "2026-12-04T18:00:24.000Z",
+        "brent.price_usd": 91.13,
+        "brent.price_eur": 84.14,
         "brent.fx_status": "observed",
-        "brent.change_usd": -1.31,
-        "brent.change_pct": -1.41,
+        "brent.change_usd": -1.81,
+        "brent.change_pct": -1.95,
         "trend.brent_verb": "fell"
       }
     }
   },
   "publication": {
-    "id": "9a4192823139f20e@2026-12-04T09:01:10.835Z",
-    "builtAt": "2026-12-04T09:01:10.835Z",
-    "inputHash": "9a4192823139f20e",
+    "id": "f81d558d83150dd6@2026-12-04T18:14:27.973Z",
+    "builtAt": "2026-12-04T18:14:27.973Z",
+    "inputHash": "f81d558d83150dd6",
     "bundles": [
       "live",
       "snapshot",

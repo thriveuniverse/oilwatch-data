@@ -2,10 +2,10 @@
   "bundle": "history",
   "prefix": "euro",
   "revalidate": 86400,
-  "builtAt": "2026-12-04T09:01:10.835Z",
+  "builtAt": "2026-12-04T18:14:27.973Z",
   "resources": {
     "history": {
-      "lastUpdated": "2026-12-04T08:57:08.575Z",
+      "lastUpdated": "2026-12-04T18:10:23.668Z",
       "periods": [
         "2025-05",
         "2025-06",
@@ -3211,7 +3211,7 @@
       ]
     },
     "brent-history": {
-      "lastUpdated": "2026-12-04T08:57:12.975Z",
+      "lastUpdated": "2026-12-04T18:10:29.265Z",
       "entries": [
         {
           "date": "2025-07-03",
@@ -5090,9 +5090,9 @@
     }
   },
   "publication": {
-    "id": "9a4192823139f20e@2026-12-04T09:01:10.835Z",
-    "builtAt": "2026-12-04T09:01:10.835Z",
-    "inputHash": "9a4192823139f20e",
+    "id": "f81d558d83150dd6@2026-12-04T18:14:27.973Z",
+    "builtAt": "2026-12-04T18:14:27.973Z",
+    "inputHash": "f81d558d83150dd6",
     "bundles": [
       "live",
       "snapshot",

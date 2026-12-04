@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-04T09:01:10.835Z",
+  "builtAt": "2026-12-04T18:14:27.973Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-12-04T08:57:06.747Z",
+      "lastUpdated": "2026-12-04T18:10:21.348Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 22,
       "countriesTotal": 27,
@@ -2051,7 +2051,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-04T08:57:11.719Z",
+      "lastUpdated": "2026-12-04T18:10:27.818Z",
       "bulletinDate": "2026-11-30",
       "bulletinDateSource": "excel-serial",
       "dataSource": "EC Weekly Oil Bulletin (2026-11-30)",
@@ -2279,21 +2279,21 @@
       }
     },
     "brent": {
-      "lastUpdated": "2026-12-04T08:57:12.973Z",
-      "fetchedAt": "2026-12-04T08:57:12.973Z",
-      "observedAt": "2026-12-04T08:47:04.000Z",
+      "lastUpdated": "2026-12-04T18:10:29.264Z",
+      "fetchedAt": "2026-12-04T18:10:29.264Z",
+      "observedAt": "2026-12-04T18:00:24.000Z",
       "sessionDate": "2026-12-04",
       "quoteType": "intraday",
       "quoteStatus": "current",
       "provider": "Yahoo Finance (BZG27.NYM)",
-      "priceUsd": 91.63,
-      "priceEur": 84.79,
-      "eurUsd": 1.0807,
+      "priceUsd": 91.13,
+      "priceEur": 84.14,
+      "eurUsd": 1.0831,
       "fxStatus": "observed",
       "fxSource": "Yahoo Finance (EURUSD=X)",
       "fxObservedAt": "2026-12-04T00:00:00.000Z",
-      "changeUsd": -1.31,
-      "changePct": -1.41,
+      "changeUsd": -1.81,
+      "changePct": -1.95,
       "changeAgainst": "2026-12-03",
       "rolledFrom": null,
       "dataSource": "Yahoo Finance (BZG27.NYM)",
@@ -2304,9 +2304,9 @@
     }
   },
   "publication": {
-    "id": "9a4192823139f20e@2026-12-04T09:01:10.835Z",
-    "builtAt": "2026-12-04T09:01:10.835Z",
-    "inputHash": "9a4192823139f20e",
+    "id": "f81d558d83150dd6@2026-12-04T18:14:27.973Z",
+    "builtAt": "2026-12-04T18:14:27.973Z",
+    "inputHash": "f81d558d83150dd6",
     "bundles": [
       "live",
       "snapshot",
