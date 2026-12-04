@@ -1,16 +1,11 @@
 {
   "bundle": "history",
   "revalidate": 86400,
-  "builtAt": "2026-12-03T19:05:17.535Z",
+  "builtAt": "2026-12-04T05:52:30.487Z",
   "resources": {
     "brent-history": {
-      "lastUpdated": "2026-12-03T19:03:44.073Z",
+      "lastUpdated": "2026-12-04T05:51:02.847Z",
       "entries": [
-        {
-          "date": "2025-07-02",
-          "priceUsd": 69.11,
-          "priceEur": 58.57
-        },
         {
           "date": "2025-07-03",
           "priceUsd": 68.8,
@@ -1875,6 +1870,12 @@
           "priceUsd": 95.33,
           "priceEur": 88.12,
           "contract": "BZG27.NYM"
+        },
+        {
+          "date": "2026-12-03",
+          "priceUsd": 92.94,
+          "priceEur": 85.96,
+          "contract": "BZG27.NYM"
         }
       ]
     },
@@ -1884,7 +1885,7 @@
       "sourceUrl": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=D",
       "unit": "USD per barrel",
       "frequency": "daily",
-      "lastUpdated": "2026-12-03T19:03:45.340Z",
+      "lastUpdated": "2026-12-04T05:51:04.047Z",
       "firstDate": "1987-05-20",
       "lastDate": "2026-12-01",
       "count": 9142,
