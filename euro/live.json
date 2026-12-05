@@ -2,11 +2,11 @@
   "bundle": "live",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-05T00:14:02.401Z",
+  "builtAt": "2026-12-05T14:16:35.339Z",
   "resources": {
     "analysis-facts": {
-      "builtAt": "2026-12-05T00:14:02.401Z",
-      "inputHash": "30eabc3e2de6112d",
+      "builtAt": "2026-12-05T14:16:35.339Z",
+      "inputHash": "9a4192823139f20e",
       "effectiveVintage": "2026-09",
       "factCount": 413,
       "sources": {
@@ -607,24 +607,24 @@
         ],
         "count.diesel_price.reporting": 27,
         "brent.quote_status": "current",
-        "brent.quote_type": "intraday",
+        "brent.quote_type": "settled",
         "brent.provider": "Yahoo Finance (BZG27.NYM)",
         "brent.session_date": "2026-12-04",
         "brent.session_date_label": "4 December 2026",
         "brent.observed_at": "2026-12-04T21:59:30.000Z",
-        "brent.price_usd": 91.44,
-        "brent.price_eur": 84.56,
+        "brent.price_usd": 91.63,
+        "brent.price_eur": 84.74,
         "brent.fx_status": "observed",
-        "brent.change_usd": -1.5,
-        "brent.change_pct": -1.61,
+        "brent.change_usd": -1.31,
+        "brent.change_pct": -1.41,
         "trend.brent_verb": "fell"
       }
     }
   },
   "publication": {
-    "id": "30eabc3e2de6112d@2026-12-05T00:14:02.401Z",
-    "builtAt": "2026-12-05T00:14:02.401Z",
-    "inputHash": "30eabc3e2de6112d",
+    "id": "9a4192823139f20e@2026-12-05T14:16:35.339Z",
+    "builtAt": "2026-12-05T14:16:35.339Z",
+    "inputHash": "9a4192823139f20e",
     "bundles": [
       "live",
       "snapshot",
