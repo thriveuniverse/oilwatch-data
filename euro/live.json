@@ -2,10 +2,10 @@
   "bundle": "live",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-05T18:16:10.266Z",
+  "builtAt": "2026-12-05T23:30:00.874Z",
   "resources": {
     "analysis-facts": {
-      "builtAt": "2026-12-05T18:16:10.266Z",
+      "builtAt": "2026-12-05T23:30:00.874Z",
       "inputHash": "9a4192823139f20e",
       "effectiveVintage": "2026-09",
       "factCount": 413,
@@ -29,7 +29,7 @@
           "cadence": "daily",
           "maxAgeHours": 96,
           "basis": "observedAt on the provider's clock (sessionDate when the provider gives no instant); null when the quote is unavailable",
-          "note": "stale after 4 days (FRESHNESS.brent); quoteStatus current, provider Yahoo Finance (BZG27.NYM)"
+          "note": "stale after 4 days (FRESHNESS.brent); quoteStatus last-available-close, provider Yahoo Finance (BZG27.NYM)"
         }
       },
       "facts": {
@@ -606,7 +606,7 @@
           "MT"
         ],
         "count.diesel_price.reporting": 27,
-        "brent.quote_status": "current",
+        "brent.quote_status": "last-available-close",
         "brent.quote_type": "settled",
         "brent.provider": "Yahoo Finance (BZG27.NYM)",
         "brent.session_date": "2026-12-04",
@@ -622,8 +622,8 @@
     }
   },
   "publication": {
-    "id": "9a4192823139f20e@2026-12-05T18:16:10.266Z",
-    "builtAt": "2026-12-05T18:16:10.266Z",
+    "id": "9a4192823139f20e@2026-12-05T23:30:00.874Z",
+    "builtAt": "2026-12-05T23:30:00.874Z",
     "inputHash": "9a4192823139f20e",
     "bundles": [
       "live",
