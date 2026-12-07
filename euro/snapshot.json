@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-06T23:41:23.934Z",
+  "builtAt": "2026-12-07T16:56:55.898Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-12-06T23:38:21.345Z",
+      "lastUpdated": "2026-12-07T16:52:38.285Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 22,
       "countriesTotal": 27,
@@ -2051,7 +2051,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-06T23:38:26.179Z",
+      "lastUpdated": "2026-12-07T16:52:44.141Z",
       "bulletinDate": "2026-11-30",
       "bulletinDateSource": "excel-serial",
       "dataSource": "EC Weekly Oil Bulletin (2026-11-30)",
@@ -2279,21 +2279,21 @@
       }
     },
     "brent": {
-      "lastUpdated": "2026-12-06T23:38:26.929Z",
-      "fetchedAt": "2026-12-06T23:38:26.929Z",
-      "observedAt": "2026-12-06T23:28:15.000Z",
-      "sessionDate": "2026-12-06",
+      "lastUpdated": "2026-12-07T16:52:45.488Z",
+      "fetchedAt": "2026-12-07T16:52:45.488Z",
+      "observedAt": "2026-12-07T16:42:43.000Z",
+      "sessionDate": "2026-12-07",
       "quoteType": "intraday",
       "quoteStatus": "current",
       "provider": "Yahoo Finance (BZG27.NYM)",
-      "priceUsd": 91.51,
-      "priceEur": 84.54,
-      "eurUsd": 1.0825,
+      "priceUsd": 90.62,
+      "priceEur": 83.37,
+      "eurUsd": 1.087,
       "fxStatus": "observed",
       "fxSource": "Yahoo Finance (EURUSD=X)",
-      "fxObservedAt": "2026-12-06T23:38:07.000Z",
-      "changeUsd": -0.12,
-      "changePct": -0.13,
+      "fxObservedAt": "2026-12-07T16:52:08.000Z",
+      "changeUsd": -1.01,
+      "changePct": -1.1,
       "changeAgainst": "2026-12-04",
       "rolledFrom": null,
       "dataSource": "Yahoo Finance (BZG27.NYM)",
@@ -2304,9 +2304,9 @@
     }
   },
   "publication": {
-    "id": "560707b44a367a43@2026-12-06T23:41:23.934Z",
-    "builtAt": "2026-12-06T23:41:23.934Z",
-    "inputHash": "560707b44a367a43",
+    "id": "cd2cff33c861aa6c@2026-12-07T16:56:55.898Z",
+    "builtAt": "2026-12-07T16:56:55.898Z",
+    "inputHash": "cd2cff33c861aa6c",
     "bundles": [
       "live",
       "snapshot",
