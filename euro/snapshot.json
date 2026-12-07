@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-07T16:56:55.898Z",
+  "builtAt": "2026-12-07T23:07:35.344Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-12-07T16:52:38.285Z",
+      "lastUpdated": "2026-12-07T23:03:56.843Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 22,
       "countriesTotal": 27,
@@ -2051,7 +2051,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-07T16:52:44.141Z",
+      "lastUpdated": "2026-12-07T23:04:01.916Z",
       "bulletinDate": "2026-11-30",
       "bulletinDateSource": "excel-serial",
       "dataSource": "EC Weekly Oil Bulletin (2026-11-30)",
@@ -2279,21 +2279,21 @@
       }
     },
     "brent": {
-      "lastUpdated": "2026-12-07T16:52:45.488Z",
-      "fetchedAt": "2026-12-07T16:52:45.488Z",
-      "observedAt": "2026-12-07T16:42:43.000Z",
+      "lastUpdated": "2026-12-07T23:04:03.109Z",
+      "fetchedAt": "2026-12-07T23:04:03.109Z",
+      "observedAt": "2026-12-07T21:59:30.000Z",
       "sessionDate": "2026-12-07",
       "quoteType": "intraday",
       "quoteStatus": "current",
       "provider": "Yahoo Finance (BZG27.NYM)",
-      "priceUsd": 90.62,
-      "priceEur": 83.37,
-      "eurUsd": 1.087,
+      "priceUsd": 89.44,
+      "priceEur": 82.27,
+      "eurUsd": 1.0872,
       "fxStatus": "observed",
       "fxSource": "Yahoo Finance (EURUSD=X)",
-      "fxObservedAt": "2026-12-07T16:52:08.000Z",
-      "changeUsd": -1.01,
-      "changePct": -1.1,
+      "fxObservedAt": "2026-12-07T23:03:10.000Z",
+      "changeUsd": -2.19,
+      "changePct": -2.39,
       "changeAgainst": "2026-12-04",
       "rolledFrom": null,
       "dataSource": "Yahoo Finance (BZG27.NYM)",
@@ -2304,9 +2304,9 @@
     }
   },
   "publication": {
-    "id": "cd2cff33c861aa6c@2026-12-07T16:56:55.898Z",
-    "builtAt": "2026-12-07T16:56:55.898Z",
-    "inputHash": "cd2cff33c861aa6c",
+    "id": "51e1b9152562651e@2026-12-07T23:07:35.344Z",
+    "builtAt": "2026-12-07T23:07:35.344Z",
+    "inputHash": "51e1b9152562651e",
     "bundles": [
       "live",
       "snapshot",
