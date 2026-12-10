@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-09T18:55:22.240Z",
+  "builtAt": "2026-12-10T00:16:55.119Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-12-09T18:51:00.365Z",
+      "lastUpdated": "2026-12-10T00:13:42.650Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 22,
       "countriesTotal": 27,
@@ -2051,7 +2051,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-09T18:51:06.109Z",
+      "lastUpdated": "2026-12-10T00:13:47.174Z",
       "bulletinDate": "2026-12-07",
       "bulletinDateSource": "excel-serial",
       "dataSource": "EC Weekly Oil Bulletin (2026-12-07)",
@@ -2280,35 +2280,36 @@
     },
     "brent": {
       "lastUpdated": "2026-12-09T18:51:07.233Z",
-      "fetchedAt": "2026-12-09T18:51:07.233Z",
-      "observedAt": "2026-12-09T18:40:52.000Z",
-      "sessionDate": "2026-12-09",
-      "quoteType": "intraday",
-      "quoteStatus": "current",
-      "provider": "Yahoo Finance (BZG27.NYM)",
-      "priceUsd": 89.81,
-      "priceEur": 82.61,
+      "fetchedAt": "2026-12-10T00:13:48.275Z",
+      "observedAt": null,
+      "sessionDate": "2026-12-08",
+      "quoteType": "settled",
+      "quoteStatus": "last-available-close",
+      "provider": "brent-history.json (stored settled close)",
+      "priceUsd": 90.75,
+      "priceEur": 83.47,
       "eurUsd": 1.0872,
       "fxStatus": "observed",
       "fxSource": "Yahoo Finance (EURUSD=X)",
       "fxObservedAt": "2026-12-09T00:00:00.000Z",
-      "changeUsd": -0.94,
-      "changePct": -1.04,
-      "changeAgainst": "2026-12-08",
+      "changeUsd": 0.86,
+      "changePct": 0.96,
+      "changeAgainst": "2026-12-07",
       "rolledFrom": null,
-      "dataSource": "Yahoo Finance (BZG27.NYM)",
+      "dataSource": "brent-history.json (stored settled close)",
       "contract": "BZG27.NYM",
       "contractLabel": "February 2027",
       "contractExpiry": "2026-12-31",
       "rejectedQuotes": [
         "continuous BZ=F quoted $87.86 against BZG27.NYM $89.81 (2.2% apart) — BZ=F has rolled into March 2027; the named contract was published"
-      ]
+      ],
+      "staleReason": "Yahoo Finance (BZG27.NYM) returned the 2026-12-08 session while the current session is 2026-12-09 — that is a previous close, not a current quote; the observation on file ($89.81, 2026-12-09) was an intraday tick, not a close, so the 2026-12-08 settled close is shown instead, changed +$0.86 against 2026-12-07"
     }
   },
   "publication": {
-    "id": "a433b9de505356cc@2026-12-09T18:55:22.240Z",
-    "builtAt": "2026-12-09T18:55:22.240Z",
-    "inputHash": "a433b9de505356cc",
+    "id": "67a0408803b5102c@2026-12-10T00:16:55.119Z",
+    "builtAt": "2026-12-10T00:16:55.119Z",
+    "inputHash": "67a0408803b5102c",
     "bundles": [
       "live",
       "snapshot",
