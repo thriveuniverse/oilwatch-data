@@ -2,12 +2,12 @@
   "bundle": "analysis",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-02T08:24:04.024Z",
+  "builtAt": "2026-12-10T14:39:32.180Z",
   "resources": {
     "analysis.structured": {
       "fixture_kind": "live_capable",
       "record": {
-        "snapshot_id": "approved:ba070e0881675082",
+        "snapshot_id": "approved:8025d46590febb3e",
         "effective_vintage": "2026-09",
         "overallStatus": "critical",
         "blocks": [
@@ -522,7 +522,7 @@
                 "claim": {
                   "id": "k5a",
                   "kind": "analytical",
-                  "text": "Denmark is the most expensive petrol market this bulletin period",
+                  "text": "The Netherlands is the most expensive petrol market this bulletin period",
                   "facts": [
                     "ranking.petrol_price"
                   ],
@@ -531,7 +531,7 @@
                       "type": "ranking_equals",
                       "ranking": "petrol_price",
                       "position": 0,
-                      "value": "DK"
+                      "value": "NL"
                     }
                   ],
                   "provenance": [
@@ -574,92 +574,92 @@
         "retired": []
       },
       "snapshot": {
-        "id": "approved:ba070e0881675082",
-        "builtAt": "2026-12-01T10:34:32.374Z",
+        "id": "approved:8025d46590febb3e",
+        "builtAt": "2026-12-10T14:19:31.745Z",
         "facts": {
           "vintage.data_period": {
             "value": "2026-09",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "vintage.data_period_label": {
             "value": "September 2026",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "vintage.lag_months": {
             "value": 3,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "reference.days": {
             "value": 90,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "state.overall": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "eu.petrol.days": {
             "value": 72.7,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "eu.petrol.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "eu.diesel.days": {
             "value": 91.3,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "eu.diesel.status": {
             "value": "watch",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "eu.jet_fuel.days": {
             "value": 63.6,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "eu.jet_fuel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.countries.total": {
             "value": 27,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.countries.reporting": {
             "value": 22,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.countries.assessable": {
             "value": 22,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.countries.partially_assessable": {
             "value": 0,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.countries.withheld_only": {
             "value": 5,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.petrol.total": {
             "value": 27,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.petrol.assessable": {
             "value": 22,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.petrol.withheld": {
             "value": 5,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.petrol.below_reference": {
             "value": 16,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.petrol.critical": {
             "value": 14,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "ranking.petrol.countries_by_days": {
             "value": [
@@ -686,351 +686,351 @@
               "CY",
               "DK"
             ],
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.HR.petrol.days": {
             "value": 42.5,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.HR.petrol.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.HR.petrol.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LU.petrol.days": {
             "value": 37.7,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LU.petrol.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LU.petrol.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LV.petrol.days": {
             "value": 10.9,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LV.petrol.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LV.petrol.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.IT.petrol.days": {
             "value": 53,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.IT.petrol.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.IT.petrol.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.PT.petrol.days": {
             "value": 68.8,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.PT.petrol.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.PT.petrol.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.AT.petrol.days": {
             "value": 58,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.AT.petrol.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.AT.petrol.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.CZ.petrol.days": {
             "value": 73.3,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.CZ.petrol.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.CZ.petrol.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.ES.petrol.days": {
             "value": 72,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.ES.petrol.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.ES.petrol.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.GR.petrol.days": {
             "value": 71.5,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.GR.petrol.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.GR.petrol.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.BG.petrol.days": {
             "value": 79.1,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.BG.petrol.status": {
             "value": "warning",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.BG.petrol.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.HU.petrol.days": {
             "value": 98.1,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.HU.petrol.status": {
             "value": "watch",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.HU.petrol.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SK.petrol.days": {
             "value": 101.3,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SK.petrol.status": {
             "value": "safe",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SK.petrol.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.FR.petrol.days": {
             "value": 67.4,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.FR.petrol.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.FR.petrol.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.BE.petrol.days": {
             "value": 51.7,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.BE.petrol.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.BE.petrol.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.MT.petrol.days": {
             "value": 34.6,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.MT.petrol.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.MT.petrol.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.CY.petrol.days": {
             "value": 112.6,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.CY.petrol.status": {
             "value": "safe",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.CY.petrol.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SE.petrol.days": {
             "value": 84.2,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SE.petrol.status": {
             "value": "warning",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SE.petrol.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.IE.petrol.days": {
             "value": 67.3,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.IE.petrol.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.IE.petrol.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.NL.petrol.days": {
             "value": 72.6,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.NL.petrol.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.NL.petrol.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.DK.petrol.days": {
             "value": 122.5,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.DK.petrol.status": {
             "value": "safe",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.DK.petrol.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.FI.petrol.days": {
             "value": 109.9,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.FI.petrol.status": {
             "value": "safe",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.FI.petrol.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SI.petrol.days": {
             "value": 110.2,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SI.petrol.status": {
             "value": "safe",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SI.petrol.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.EE.petrol.days": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.EE.petrol.status": {
             "value": "unassessed",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.EE.petrol.withheld_reason": {
             "value": "stock-not-reported",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.DE.petrol.days": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.DE.petrol.status": {
             "value": "unassessed",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.DE.petrol.withheld_reason": {
             "value": "stock-not-reported",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LT.petrol.days": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LT.petrol.status": {
             "value": "unassessed",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LT.petrol.withheld_reason": {
             "value": "stock-not-reported",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.PL.petrol.days": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.PL.petrol.status": {
             "value": "unassessed",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.PL.petrol.withheld_reason": {
             "value": "stock-not-reported",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.RO.petrol.days": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.RO.petrol.status": {
             "value": "unassessed",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.RO.petrol.withheld_reason": {
             "value": "stock-not-reported",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.diesel.total": {
             "value": 27,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.diesel.assessable": {
             "value": 22,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.diesel.withheld": {
             "value": 5,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.diesel.below_reference": {
             "value": 14,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.diesel.critical": {
             "value": 10,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "ranking.diesel.countries_by_days": {
             "value": [
@@ -1057,351 +1057,351 @@
               "NL",
               "FI"
             ],
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.HR.diesel.days": {
             "value": 46.8,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.HR.diesel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.HR.diesel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LU.diesel.days": {
             "value": 57.5,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LU.diesel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LU.diesel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LV.diesel.days": {
             "value": 103.6,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LV.diesel.status": {
             "value": "safe",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LV.diesel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.IT.diesel.days": {
             "value": 66.9,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.IT.diesel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.IT.diesel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.PT.diesel.days": {
             "value": 81.7,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.PT.diesel.status": {
             "value": "warning",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.PT.diesel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.AT.diesel.days": {
             "value": 60.4,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.AT.diesel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.AT.diesel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.CZ.diesel.days": {
             "value": 58.9,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.CZ.diesel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.CZ.diesel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.ES.diesel.days": {
             "value": 69.6,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.ES.diesel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.ES.diesel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.GR.diesel.days": {
             "value": 75.1,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.GR.diesel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.GR.diesel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.BG.diesel.days": {
             "value": 76.7,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.BG.diesel.status": {
             "value": "warning",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.BG.diesel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.HU.diesel.days": {
             "value": 57.1,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.HU.diesel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.HU.diesel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SK.diesel.days": {
             "value": 39.1,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SK.diesel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SK.diesel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.FR.diesel.days": {
             "value": 86.8,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.FR.diesel.status": {
             "value": "watch",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.FR.diesel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.BE.diesel.days": {
             "value": 96.5,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.BE.diesel.status": {
             "value": "watch",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.BE.diesel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.MT.diesel.days": {
             "value": 149.6,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.MT.diesel.status": {
             "value": "safe",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.MT.diesel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.CY.diesel.days": {
             "value": 88.8,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.CY.diesel.status": {
             "value": "watch",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.CY.diesel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SE.diesel.days": {
             "value": 75.2,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SE.diesel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SE.diesel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.IE.diesel.days": {
             "value": 103.7,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.IE.diesel.status": {
             "value": "safe",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.IE.diesel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.NL.diesel.days": {
             "value": 184.1,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.NL.diesel.status": {
             "value": "safe",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.NL.diesel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.DK.diesel.days": {
             "value": 110.7,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.DK.diesel.status": {
             "value": "safe",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.DK.diesel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.FI.diesel.days": {
             "value": 223.7,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.FI.diesel.status": {
             "value": "safe",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.FI.diesel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SI.diesel.days": {
             "value": 96.6,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SI.diesel.status": {
             "value": "watch",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SI.diesel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.EE.diesel.days": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.EE.diesel.status": {
             "value": "unassessed",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.EE.diesel.withheld_reason": {
             "value": "stock-not-reported",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.DE.diesel.days": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.DE.diesel.status": {
             "value": "unassessed",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.DE.diesel.withheld_reason": {
             "value": "stock-not-reported",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LT.diesel.days": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LT.diesel.status": {
             "value": "unassessed",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LT.diesel.withheld_reason": {
             "value": "stock-not-reported",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.PL.diesel.days": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.PL.diesel.status": {
             "value": "unassessed",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.PL.diesel.withheld_reason": {
             "value": "stock-not-reported",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.RO.diesel.days": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.RO.diesel.status": {
             "value": "unassessed",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.RO.diesel.withheld_reason": {
             "value": "stock-not-reported",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.jet_fuel.total": {
             "value": 27,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.jet_fuel.assessable": {
             "value": 22,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.jet_fuel.withheld": {
             "value": 5,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.jet_fuel.below_reference": {
             "value": 19,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.jet_fuel.critical": {
             "value": 18,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "ranking.jet_fuel.countries_by_days": {
             "value": [
@@ -1428,335 +1428,335 @@
               "IE",
               "SI"
             ],
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.HR.jet_fuel.days": {
             "value": 11.1,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.HR.jet_fuel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.HR.jet_fuel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LU.jet_fuel.days": {
             "value": 36.2,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LU.jet_fuel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LU.jet_fuel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LV.jet_fuel.days": {
             "value": 26.1,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LV.jet_fuel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LV.jet_fuel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.IT.jet_fuel.days": {
             "value": 45.6,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.IT.jet_fuel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.IT.jet_fuel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.PT.jet_fuel.days": {
             "value": 19.2,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.PT.jet_fuel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.PT.jet_fuel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.AT.jet_fuel.days": {
             "value": 52.1,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.AT.jet_fuel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.AT.jet_fuel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.CZ.jet_fuel.days": {
             "value": 42.4,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.CZ.jet_fuel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.CZ.jet_fuel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.ES.jet_fuel.days": {
             "value": 33,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.ES.jet_fuel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.ES.jet_fuel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.GR.jet_fuel.days": {
             "value": 39,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.GR.jet_fuel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.GR.jet_fuel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.BG.jet_fuel.days": {
             "value": 32.4,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.BG.jet_fuel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.BG.jet_fuel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.HU.jet_fuel.days": {
             "value": 37.5,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.HU.jet_fuel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.HU.jet_fuel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SK.jet_fuel.days": {
             "value": 55.4,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SK.jet_fuel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SK.jet_fuel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.FR.jet_fuel.days": {
             "value": 58.7,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.FR.jet_fuel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.FR.jet_fuel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.BE.jet_fuel.days": {
             "value": 84.2,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.BE.jet_fuel.status": {
             "value": "warning",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.BE.jet_fuel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.MT.jet_fuel.days": {
             "value": 55.6,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.MT.jet_fuel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.MT.jet_fuel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.CY.jet_fuel.days": {
             "value": 52.3,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.CY.jet_fuel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.CY.jet_fuel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SE.jet_fuel.days": {
             "value": 98.3,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SE.jet_fuel.status": {
             "value": "watch",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SE.jet_fuel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.IE.jet_fuel.days": {
             "value": 107.7,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.IE.jet_fuel.status": {
             "value": "safe",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.IE.jet_fuel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.NL.jet_fuel.days": {
             "value": 41.6,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.NL.jet_fuel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.NL.jet_fuel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.DK.jet_fuel.days": {
             "value": 69.2,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.DK.jet_fuel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.DK.jet_fuel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.FI.jet_fuel.days": {
             "value": 37.4,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.FI.jet_fuel.status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.FI.jet_fuel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SI.jet_fuel.days": {
             "value": 365,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SI.jet_fuel.status": {
             "value": "safe",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SI.jet_fuel.withheld_reason": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.EE.jet_fuel.days": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.EE.jet_fuel.status": {
             "value": "unassessed",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.EE.jet_fuel.withheld_reason": {
             "value": "stock-not-reported",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.DE.jet_fuel.days": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.DE.jet_fuel.status": {
             "value": "unassessed",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.DE.jet_fuel.withheld_reason": {
             "value": "stock-not-reported",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LT.jet_fuel.days": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LT.jet_fuel.status": {
             "value": "unassessed",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LT.jet_fuel.withheld_reason": {
             "value": "stock-not-reported",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.PL.jet_fuel.days": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.PL.jet_fuel.status": {
             "value": "unassessed",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.PL.jet_fuel.withheld_reason": {
             "value": "stock-not-reported",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.RO.jet_fuel.days": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.RO.jet_fuel.status": {
             "value": "unassessed",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.RO.jet_fuel.withheld_reason": {
             "value": "stock-not-reported",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "withheld.count": {
             "value": 15,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "withheld.list": {
             "value": [
@@ -1776,231 +1776,231 @@
               "PL jet fuel (stock not reported)",
               "RO jet fuel (stock not reported)"
             ],
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.any_fuel.below_reference": {
             "value": 21,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.any_fuel.critical": {
             "value": 21,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.HR.average_days": {
             "value": 33.5,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.HR.overall_status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LU.average_days": {
             "value": 43.8,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LU.overall_status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LV.average_days": {
             "value": 46.9,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LV.overall_status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.IT.average_days": {
             "value": 55.2,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.IT.overall_status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.PT.average_days": {
             "value": 56.6,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.PT.overall_status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.AT.average_days": {
             "value": 56.8,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.AT.overall_status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.CZ.average_days": {
             "value": 58.2,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.CZ.overall_status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.ES.average_days": {
             "value": 58.2,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.ES.overall_status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.GR.average_days": {
             "value": 61.9,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.GR.overall_status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.BG.average_days": {
             "value": 62.7,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.BG.overall_status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.HU.average_days": {
             "value": 64.2,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.HU.overall_status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SK.average_days": {
             "value": 65.3,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SK.overall_status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.FR.average_days": {
             "value": 71,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.FR.overall_status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.BE.average_days": {
             "value": 77.5,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.BE.overall_status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.MT.average_days": {
             "value": 79.9,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.MT.overall_status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.CY.average_days": {
             "value": 84.6,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.CY.overall_status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SE.average_days": {
             "value": 85.9,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SE.overall_status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.IE.average_days": {
             "value": 92.9,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.IE.overall_status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.NL.average_days": {
             "value": 99.4,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.NL.overall_status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.DK.average_days": {
             "value": 100.8,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.DK.overall_status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.FI.average_days": {
             "value": 123.7,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.FI.overall_status": {
             "value": "critical",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SI.average_days": {
             "value": 190.6,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.SI.overall_status": {
             "value": "watch",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.EE.average_days": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.EE.overall_status": {
             "value": "unassessed",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.DE.average_days": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.DE.overall_status": {
             "value": "unassessed",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LT.average_days": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.LT.overall_status": {
             "value": "unassessed",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.PL.average_days": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.PL.overall_status": {
             "value": "unassessed",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.RO.average_days": {
             "value": null,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "country.RO.overall_status": {
             "value": "unassessed",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "ranking.countries_by_average_days": {
             "value": [
@@ -2027,7 +2027,7 @@
               "FI",
               "SI"
             ],
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "ranking.eu_days_of_cover": {
             "value": [
@@ -2035,7 +2035,7 @@
               "petrol",
               "diesel"
             ],
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "ranking.eu_status_severity": {
             "value": [
@@ -2043,363 +2043,363 @@
               "petrol",
               "diesel"
             ],
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "ranking.eu_unassessed": {
             "value": [],
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.bulletin_date": {
-            "value": "2026-11-23",
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": "2026-12-07",
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.bulletin_date_label": {
-            "value": "23 November 2026",
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": "7 December 2026",
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.eu.petrol": {
-            "value": 1.71,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.685,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.eu.diesel": {
-            "value": 1.969,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.913,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.AT.petrol": {
-            "value": 1.57,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.649,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.AT.diesel": {
-            "value": 1.986,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.991,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.BE.petrol": {
-            "value": 1.723,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.699,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.BE.diesel": {
-            "value": 2.207,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 2.121,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.BG.petrol": {
-            "value": 1.484,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.427,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.BG.diesel": {
-            "value": 1.82,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.758,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.HR.petrol": {
-            "value": 1.615,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.574,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.HR.diesel": {
-            "value": 1.945,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.839,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.CY.petrol": {
-            "value": 1.594,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.504,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.CY.diesel": {
-            "value": 1.963,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.91,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.CZ.petrol": {
-            "value": 1.568,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.542,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.CZ.diesel": {
-            "value": 1.775,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.713,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.DK.petrol": {
-            "value": 2.364,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 2.057,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.DK.diesel": {
-            "value": 2.341,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.967,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.EE.petrol": {
-            "value": 1.709,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.682,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.EE.diesel": {
-            "value": 2.001,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.955,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.FI.petrol": {
-            "value": 2.006,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 2.061,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.FI.diesel": {
-            "value": 2.393,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 2.472,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.FR.petrol": {
-            "value": 2.002,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.96,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.FR.diesel": {
-            "value": 2.098,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 2.01,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.DE.petrol": {
-            "value": 1.964,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.933,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.DE.diesel": {
-            "value": 2.125,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 2.101,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.GR.petrol": {
-            "value": 1.923,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.881,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.GR.diesel": {
-            "value": 1.995,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.909,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.HU.petrol": {
-            "value": 1.555,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.567,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.HU.diesel": {
-            "value": 1.86,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.847,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.IE.petrol": {
-            "value": 1.889,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.772,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.IE.diesel": {
-            "value": 2.07,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.961,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.IT.petrol": {
-            "value": 1.942,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.895,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.IT.diesel": {
-            "value": 2.195,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 2.171,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.LV.petrol": {
-            "value": 1.719,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.685,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.LV.diesel": {
-            "value": 1.967,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.896,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.LT.petrol": {
-            "value": 1.717,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.651,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.LT.diesel": {
-            "value": 2.154,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 2.098,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.LU.petrol": {
-            "value": 1.559,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.604,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.LU.diesel": {
-            "value": 1.904,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.831,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.MT.petrol": {
             "value": 1.34,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.MT.diesel": {
             "value": 1.21,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.NL.petrol": {
-            "value": 2.104,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 2.138,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.NL.diesel": {
-            "value": 2.22,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 2.15,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.PL.petrol": {
-            "value": 1.308,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.328,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.PL.diesel": {
-            "value": 1.626,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.594,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.PT.petrol": {
-            "value": 1.856,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.843,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.PT.diesel": {
-            "value": 2.04,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.98,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.RO.petrol": {
-            "value": 1.694,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.672,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.RO.diesel": {
-            "value": 1.964,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.912,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.SK.petrol": {
-            "value": 1.571,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.533,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.SK.diesel": {
-            "value": 1.854,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.802,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.SI.petrol": {
-            "value": 1.482,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.409,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.SI.diesel": {
-            "value": 1.833,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.709,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.ES.petrol": {
-            "value": 1.56,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.463,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.ES.diesel": {
-            "value": 1.792,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.695,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.SE.petrol": {
-            "value": 1.359,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 1.624,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "prices.country.SE.diesel": {
-            "value": 1.814,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 2.043,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "ranking.petrol_price": {
             "value": [
-              "DK",
               "NL",
               "FI",
+              "DK",
               "FR",
               "DE",
               "IT",
               "GR",
-              "IE",
               "PT",
+              "IE",
               "BE",
               "LV",
-              "LT",
               "EE",
               "RO",
-              "HR",
-              "CY",
-              "SK",
+              "LT",
               "AT",
-              "CZ",
-              "ES",
+              "SE",
               "LU",
+              "HR",
               "HU",
+              "CZ",
+              "SK",
+              "CY",
+              "ES",
               "BG",
               "SI",
-              "SE",
               "MT",
               "PL"
             ],
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.petrol_price.reporting": {
             "value": 27,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "ranking.diesel_price": {
             "value": [
               "FI",
-              "DK",
+              "IT",
               "NL",
               "BE",
-              "IT",
-              "LT",
               "DE",
+              "LT",
+              "SE",
               "FR",
-              "IE",
-              "PT",
-              "EE",
-              "GR",
               "AT",
-              "LV",
+              "PT",
+              "DK",
+              "IE",
+              "EE",
               "RO",
               "CY",
+              "GR",
+              "LV",
+              "HU",
               "HR",
               "LU",
-              "HU",
               "SK",
-              "SI",
               "BG",
-              "SE",
-              "ES",
               "CZ",
+              "SI",
+              "ES",
               "PL",
               "MT"
             ],
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "count.diesel_price.reporting": {
             "value": 27,
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "brent.quote_status": {
             "value": "current",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "brent.quote_type": {
             "value": "intraday",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "brent.provider": {
             "value": "Yahoo Finance (BZG27.NYM)",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "brent.session_date": {
-            "value": "2026-12-01",
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": "2026-12-10",
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "brent.session_date_label": {
-            "value": "1 December 2026",
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": "10 December 2026",
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "brent.observed_at": {
-            "value": "2026-12-01T07:43:15.000Z",
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": "2026-12-10T06:56:09.000Z",
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "brent.price_usd": {
-            "value": 91.99,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 90.08,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "brent.price_eur": {
-            "value": 84.31,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 82.8,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "brent.fx_status": {
             "value": "observed",
-            "snapshot_id": "approved:ba070e0881675082"
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "brent.change_usd": {
-            "value": 0,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 0.38,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "brent.change_pct": {
-            "value": 0,
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": 0.42,
+            "snapshot_id": "approved:8025d46590febb3e"
           },
           "trend.brent_verb": {
-            "value": "was unchanged",
-            "snapshot_id": "approved:ba070e0881675082"
+            "value": "rose",
+            "snapshot_id": "approved:8025d46590febb3e"
           }
         },
         "sources": {
@@ -2411,14 +2411,14 @@
             "note": "stale once the observation month lags the present by more than 5 calendar months (lib/data-contract.ts FRESHNESS.stocks); Eurostat's release date is not in the payload and is not used"
           },
           "prices": {
-            "observedAt": "2026-11-23T00:00:00Z",
+            "observedAt": "2026-12-07T00:00:00Z",
             "cadence": "weekly",
             "maxAgeHours": 240,
             "basis": "bulletinDate — the EC Weekly Oil Bulletin's reference date for the week (bulletinDateSource: excel-serial); NOT its publication date",
             "note": "stale after 10 days (FRESHNESS.prices)"
           },
           "brent": {
-            "observedAt": "2026-12-01T07:43:15.000Z",
+            "observedAt": "2026-12-10T06:56:09.000Z",
             "cadence": "daily",
             "maxAgeHours": 96,
             "basis": "observedAt on the provider's clock (sessionDate when the provider gives no instant); null when the quote is unavailable",
@@ -2426,14 +2426,14 @@
           }
         }
       },
-      "generatedAt": "2026-12-01T10:34:32.374Z",
+      "generatedAt": "2026-12-10T14:19:31.745Z",
       "model": "claude-sonnet-4-6"
     }
   },
   "publication": {
-    "id": "d946a7243a19659d@2026-12-02T08:24:04.024Z",
-    "builtAt": "2026-12-02T08:24:04.024Z",
-    "inputHash": "d946a7243a19659d",
+    "id": "8025d46590febb3e@2026-12-10T14:39:32.180Z",
+    "builtAt": "2026-12-10T14:39:32.180Z",
+    "inputHash": "8025d46590febb3e",
     "bundles": [
       "live",
       "snapshot",
