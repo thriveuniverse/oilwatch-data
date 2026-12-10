@@ -1,12 +1,12 @@
 {
   "bundle": "live",
   "revalidate": 900,
-  "builtAt": "2026-12-10T07:08:39.131Z",
+  "builtAt": "2026-12-10T20:46:01.883Z",
   "resources": {
     "bunker": {
-      "lastUpdated": "2026-12-10T07:06:57.299Z",
-      "brentBasis": 90.08,
-      "brentChange": 0.38,
+      "lastUpdated": "2026-12-10T20:44:33.555Z",
+      "brentBasis": 89.94,
+      "brentChange": 0.24,
       "note": "Estimated from Brent crude benchmark. For exact market prices: Ship & Bunker, Platts.",
       "ports": [
         {
@@ -14,30 +14,30 @@
           "code": "ARA",
           "region": "NW Europe",
           "relevance": "Primary EU/UK supply hub — leading indicator for diesel and gasoil",
-          "vlsfo": 596,
-          "mgo": 716,
-          "vlsfoChange": 2.5,
-          "mgoChange": 2.5
+          "vlsfo": 595,
+          "mgo": 715,
+          "vlsfoChange": 1.6,
+          "mgoChange": 1.6
         },
         {
           "name": "Fujairah",
           "code": "FUJA",
           "region": "Middle East",
           "relevance": "Gulf supply stress indicator — rises under Hormuz/Red Sea disruption",
-          "vlsfo": 611,
-          "mgo": 731,
-          "vlsfoChange": 2.5,
-          "mgoChange": 2.5
+          "vlsfo": 610,
+          "mgo": 730,
+          "vlsfoChange": 1.6,
+          "mgoChange": 1.6
         },
         {
           "name": "Singapore",
           "code": "SING",
           "region": "Asia-Pacific",
           "relevance": "Global benchmark — reflects competition between Asian and EU buyers",
-          "vlsfo": 604,
-          "mgo": 726,
-          "vlsfoChange": 2.5,
-          "mgoChange": 2.5
+          "vlsfo": 603,
+          "mgo": 725,
+          "vlsfoChange": 1.6,
+          "mgoChange": 1.6
         }
       ],
       "provenance": {
@@ -49,7 +49,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-10T07:06:49.057Z",
+      "lastUpdated": "2026-12-10T20:44:26.110Z",
       "dataSource": "DESNZ Weekly Road Fuel Prices (CMA Road Fuel Prices Scheme)",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6b16ce7ab9dd7b976712405d/CSV__2018_-__.csv",
       "latest": {
@@ -336,7 +336,7 @@
       ]
     },
     "crack": {
-      "lastUpdated": "2026-12-10T07:06:53.697Z",
+      "lastUpdated": "2026-12-10T20:44:30.379Z",
       "latestDate": "2026-12-08",
       "crackUsd": 10.43,
       "crackChangeUsd": -4.94,
@@ -838,7 +838,7 @@
       "dataSource": "US Energy Information Administration (EIA), daily spot prices"
     },
     "divergence": {
-      "lastUpdated": "2026-12-10T07:06:54.783Z",
+      "lastUpdated": "2026-12-10T20:44:31.479Z",
       "latestDate": "2026-12-09",
       "windowSessions": 7,
       "spread": 1.53,
@@ -1333,7 +1333,7 @@
       "dataSource": "FRED — Dow Jones Industrial Average (DJIA) & Nasdaq Composite (NASDAQCOM), daily closes"
     },
     "sea-state": {
-      "lastUpdated": "2026-12-10T07:06:56.417Z",
+      "lastUpdated": "2026-12-10T20:44:32.818Z",
       "dataSource": "Open-Meteo Marine + Forecast APIs (sourced from European met agencies)",
       "sourceUrl": "https://open-meteo.com",
       "methodology": "Significant wave height (m), wave period (s), 10m wind speed (m/s). Risk band is the worst of wave/wind classifications (calm / moderate / rough / dangerous), using Douglas-style sea-state and Beaufort wind thresholds.",
@@ -1345,14 +1345,14 @@
           "lat": 26.567,
           "lon": 56.25,
           "context": "~20% of world seaborne oil and LNG normally transits here.",
-          "waveHeightM": 1.74,
-          "wavePeriodS": 5.7,
-          "waveDirectionDeg": 250,
-          "windSpeedMs": 9.01,
-          "windGustsMs": 12,
-          "windDirectionDeg": 251,
+          "waveHeightM": 1.52,
+          "wavePeriodS": 6,
+          "waveDirectionDeg": 251,
+          "windSpeedMs": 9.67,
+          "windGustsMs": 13,
+          "windDirectionDeg": 246,
           "risk": "moderate",
-          "observedAt": "2026-12-10T07:00"
+          "observedAt": "2026-12-10T20:30"
         },
         {
           "id": "bab-el-mandeb",
@@ -1361,14 +1361,14 @@
           "lat": 12.583,
           "lon": 43.333,
           "context": "Red Sea entry; routes for Suez-bound traffic from the Gulf and Asia.",
-          "waveHeightM": 0.8,
-          "wavePeriodS": 4.05,
-          "waveDirectionDeg": 342,
-          "windSpeedMs": 7.38,
-          "windGustsMs": 11.9,
-          "windDirectionDeg": 335,
-          "risk": "moderate",
-          "observedAt": "2026-12-10T07:00"
+          "waveHeightM": 0.32,
+          "wavePeriodS": 4.4,
+          "waveDirectionDeg": 356,
+          "windSpeedMs": 1.6,
+          "windGustsMs": 2.5,
+          "windDirectionDeg": 122,
+          "risk": "calm",
+          "observedAt": "2026-12-10T20:30"
         },
         {
           "id": "suez-approaches",
@@ -1377,14 +1377,14 @@
           "lat": 31.25,
           "lon": 32.3,
           "context": "Northern entry to the Suez Canal; ~10% of seaborne crude.",
-          "waveHeightM": 0.38,
-          "wavePeriodS": 5.05,
-          "waveDirectionDeg": 336,
-          "windSpeedMs": 2.4,
-          "windGustsMs": 4,
-          "windDirectionDeg": 225,
+          "waveHeightM": 0.26,
+          "wavePeriodS": 4.85,
+          "waveDirectionDeg": 340,
+          "windSpeedMs": 1.26,
+          "windGustsMs": 2.3,
+          "windDirectionDeg": 198,
           "risk": "calm",
-          "observedAt": "2026-12-10T07:00"
+          "observedAt": "2026-12-10T20:30"
         },
         {
           "id": "english-channel",
@@ -1393,14 +1393,14 @@
           "lat": 50.95,
           "lon": 1.367,
           "context": "Busiest shipping lane in the world; critical for UK / NW European fuel imports.",
-          "waveHeightM": 1.5,
-          "wavePeriodS": 5.1,
-          "waveDirectionDeg": 245,
-          "windSpeedMs": 12.5,
-          "windGustsMs": 16.9,
-          "windDirectionDeg": 254,
-          "risk": "rough",
-          "observedAt": "2026-12-10T07:00"
+          "waveHeightM": 1.46,
+          "wavePeriodS": 5.65,
+          "waveDirectionDeg": 256,
+          "windSpeedMs": 10.6,
+          "windGustsMs": 13.9,
+          "windDirectionDeg": 296,
+          "risk": "moderate",
+          "observedAt": "2026-12-10T20:30"
         },
         {
           "id": "skagerrak",
@@ -1409,14 +1409,14 @@
           "lat": 57.75,
           "lon": 9,
           "context": "Connects North Sea to Baltic; route for Norwegian and Russian-origin crude.",
-          "waveHeightM": 2.16,
-          "wavePeriodS": 6.75,
-          "waveDirectionDeg": 269,
-          "windSpeedMs": 10.1,
-          "windGustsMs": 14.5,
-          "windDirectionDeg": 318,
+          "waveHeightM": 1.04,
+          "wavePeriodS": 4.9,
+          "waveDirectionDeg": 271,
+          "windSpeedMs": 8.7,
+          "windGustsMs": 12.3,
+          "windDirectionDeg": 309,
           "risk": "moderate",
-          "observedAt": "2026-12-10T07:00"
+          "observedAt": "2026-12-10T20:30"
         },
         {
           "id": "panama-caribbean",
@@ -1426,13 +1426,13 @@
           "lon": -79.917,
           "context": "Atlantic entry to Panama Canal; Pacific–Atlantic arbitrage route.",
           "waveHeightM": 1.48,
-          "wavePeriodS": 7.4,
-          "waveDirectionDeg": 29,
-          "windSpeedMs": 2.47,
-          "windGustsMs": 5.4,
-          "windDirectionDeg": 315,
+          "wavePeriodS": 7.6,
+          "waveDirectionDeg": 25,
+          "windSpeedMs": 4.41,
+          "windGustsMs": 10.4,
+          "windDirectionDeg": 321,
           "risk": "moderate",
-          "observedAt": "2026-12-10T07:00"
+          "observedAt": "2026-12-10T20:30"
         },
         {
           "id": "strait-of-florida",
@@ -1441,25 +1441,25 @@
           "lat": 24.5,
           "lon": -80.5,
           "context": "Gulf of Mexico crude exports route to Atlantic basin.",
-          "waveHeightM": 0.54,
-          "wavePeriodS": 4.2,
-          "waveDirectionDeg": 119,
-          "windSpeedMs": null,
-          "windGustsMs": null,
-          "windDirectionDeg": null,
-          "risk": "calm",
-          "observedAt": "2026-12-10T07:00"
+          "waveHeightM": 0.62,
+          "wavePeriodS": 3.95,
+          "waveDirectionDeg": 166,
+          "windSpeedMs": 6.9,
+          "windGustsMs": 7.7,
+          "windDirectionDeg": 264,
+          "risk": "moderate",
+          "observedAt": "2026-12-10T20:30"
         }
       ]
     },
     "analysis-facts": {
-      "builtAt": "2026-12-10T07:08:39.142Z",
-      "inputHash": "2701303076650094",
+      "builtAt": "2026-12-10T20:46:01.890Z",
+      "inputHash": "091936c5920079de",
       "effectiveVintage": "2026-09",
       "factCount": 41,
       "sources": {
         "brent": {
-          "observedAt": "2026-12-10T06:56:09.000Z",
+          "observedAt": "2026-12-10T20:33:39.000Z",
           "cadence": "daily",
           "maxAgeHours": 96,
           "note": "the provider observation time of the quoted price, or the settlement date of a stored settled close"
@@ -1530,8 +1530,8 @@
         "prices.diesel_above_52w_low": 46.72,
         "brent.session_date": "2026-12-10",
         "brent.session_date_label": "10 December 2026",
-        "brent.price": 90.08,
-        "brent.change_pct": 0.42,
+        "brent.price": 89.94,
+        "brent.change_pct": 0.27,
         "trend.petrol_verb": "fell",
         "trend.diesel_verb": "fell",
         "trend.brent_verb": "was little changed",
