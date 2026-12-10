@@ -1,30 +1,29 @@
 {
   "prefix": "euro",
   "publication": {
-    "id": "8025d46590febb3e@2026-12-10T14:39:32.180Z",
-    "builtAt": "2026-12-10T14:39:32.180Z",
-    "inputHash": "8025d46590febb3e",
+    "id": "3d2db0ee5b86f634@2026-12-10T20:47:58.599Z",
+    "builtAt": "2026-12-10T20:47:58.599Z",
+    "inputHash": "3d2db0ee5b86f634",
     "bundles": [
       "live",
       "snapshot",
-      "history",
-      "analysis"
+      "history"
     ]
   },
   "bundles": {
     "live": {
-      "contentHash": "6360527bb42f6109381c4126ddfe5cfe52c391ea77b55ad7b6af981eb5ed2570",
-      "fileSha256": "d9d953b4ad36d460b7ff0f0b3cbf7c1727240ca8b5a64c9f171cd6f8688bd048",
-      "bytes": 23840,
+      "contentHash": "738d7f33898300f4f8456f54f8aefde22c0a2c6014725e50df4bbd4eeac2c8fe",
+      "fileSha256": "59642cbb88e0ef8ac251690ccf68de10c0ff8229c5be1b4691bcf72e9792b1a1",
+      "bytes": 23823,
       "resources": [
         "analysis-facts"
       ],
       "revalidate": 900
     },
     "snapshot": {
-      "contentHash": "90743b098cdda33c19f654759cb22b81f19aca6b0e7ffba0a756aa057c42305c",
-      "fileSha256": "8071ae01ce43bf7213deb62dbd5681737c0612151b4fd99825d635a42eb4ecd9",
-      "bytes": 82266,
+      "contentHash": "b1fd3fc99ca8e50b8846dc13edc412107089b6e467976a2f9339d2c18dbdd26c",
+      "fileSha256": "729d939e3eeabbfc81a60b34955d800391a361923241b75ed8e9a488ee9abe5e",
+      "bytes": 82096,
       "resources": [
         "stocks",
         "prices",
@@ -33,23 +32,14 @@
       "revalidate": 900
     },
     "history": {
-      "contentHash": "c6cc998ebd6a4b12b4d46ecd6cbd2fa99fd5f367b59864530746414057dbe3bd",
-      "fileSha256": "a756ffb8783edad4c6194ad92b63fbdeadb6cfe26d5ed67deb0976f53149f2e3",
-      "bytes": 127249,
+      "contentHash": "f61e83b791b52d2f65992dd1df41a8a90492c47aedf471a8cc1178f2086a0e49",
+      "fileSha256": "a17e6d7c33ea15fec038d2f80771ccc23182b163577d9a5de3bc8a62aa067b5f",
+      "bytes": 127231,
       "resources": [
         "history",
         "brent-history"
       ],
       "revalidate": 86400
-    },
-    "analysis": {
-      "contentHash": "05691d415fa41bac5fd777638557b02bec7285461482e08fcf5519bdb359d44f",
-      "fileSha256": "b1a12e457af660d386eb6c568c89581c391c2d2c17c026055f597303cb5fce8b",
-      "bytes": 82557,
-      "resources": [
-        "analysis.structured"
-      ],
-      "revalidate": 900
     }
   }
 }
