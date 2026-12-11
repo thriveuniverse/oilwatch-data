@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-11T02:48:29.804Z",
+  "builtAt": "2026-12-11T08:09:23.277Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-12-11T02:45:51.386Z",
+      "lastUpdated": "2026-12-11T08:06:05.911Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 22,
       "countriesTotal": 27,
@@ -2051,7 +2051,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-11T02:45:56.217Z",
+      "lastUpdated": "2026-12-11T08:06:10.732Z",
       "bulletinDate": "2026-12-07",
       "bulletinDateSource": "excel-serial",
       "dataSource": "EC Weekly Oil Bulletin (2026-12-07)",
@@ -2279,34 +2279,36 @@
       }
     },
     "brent": {
-      "lastUpdated": "2026-12-11T02:45:57.795Z",
-      "fetchedAt": "2026-12-11T02:45:57.795Z",
-      "observedAt": null,
-      "sessionDate": "2026-12-10",
-      "quoteType": "settled",
+      "lastUpdated": "2026-12-11T08:06:11.972Z",
+      "fetchedAt": "2026-12-11T08:06:11.972Z",
+      "observedAt": "2026-12-11T07:56:00.000Z",
+      "sessionDate": "2026-12-11",
+      "quoteType": "intraday",
       "quoteStatus": "current",
       "provider": "Yahoo Finance (BZG27.NYM)",
-      "priceUsd": 90.18,
-      "priceEur": 83.66,
-      "eurUsd": 1.0779,
+      "priceUsd": 86.54,
+      "priceEur": 80.01,
+      "eurUsd": 1.0815,
       "fxStatus": "observed",
       "fxSource": "Yahoo Finance (EURUSD=X)",
       "fxObservedAt": "2026-12-11T00:00:00.000Z",
-      "changeUsd": 0.48,
-      "changePct": 0.54,
-      "changeAgainst": "2026-12-09",
+      "changeUsd": -3.64,
+      "changePct": -4.04,
+      "changeAgainst": "2026-12-10",
       "rolledFrom": null,
       "dataSource": "Yahoo Finance (BZG27.NYM)",
       "contract": "BZG27.NYM",
       "contractLabel": "February 2027",
       "contractExpiry": "2026-12-31",
-      "rejectedQuotes": []
+      "rejectedQuotes": [
+        "-4.0% move on Yahoo Finance (BZG27.NYM) confirmed by WTI"
+      ]
     }
   },
   "publication": {
-    "id": "3ea37a72c866f667@2026-12-11T02:48:29.804Z",
-    "builtAt": "2026-12-11T02:48:29.804Z",
-    "inputHash": "3ea37a72c866f667",
+    "id": "6813f3cb19fa85c7@2026-12-11T08:09:23.277Z",
+    "builtAt": "2026-12-11T08:09:23.277Z",
+    "inputHash": "6813f3cb19fa85c7",
     "bundles": [
       "live",
       "snapshot",
