@@ -2,11 +2,11 @@
   "bundle": "live",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-10T20:47:58.599Z",
+  "builtAt": "2026-12-11T02:48:29.804Z",
   "resources": {
     "analysis-facts": {
-      "builtAt": "2026-12-10T20:47:58.599Z",
-      "inputHash": "3d2db0ee5b86f634",
+      "builtAt": "2026-12-11T02:48:29.804Z",
+      "inputHash": "3ea37a72c866f667",
       "effectiveVintage": "2026-09",
       "factCount": 413,
       "sources": {
@@ -25,7 +25,7 @@
           "note": "stale after 10 days (FRESHNESS.prices)"
         },
         "brent": {
-          "observedAt": "2026-12-10T20:33:39.000Z",
+          "observedAt": "2026-12-10T00:00:00Z",
           "cadence": "daily",
           "maxAgeHours": 96,
           "basis": "observedAt on the provider's clock (sessionDate when the provider gives no instant); null when the quote is unavailable",
@@ -607,24 +607,24 @@
         ],
         "count.diesel_price.reporting": 27,
         "brent.quote_status": "current",
-        "brent.quote_type": "intraday",
+        "brent.quote_type": "settled",
         "brent.provider": "Yahoo Finance (BZG27.NYM)",
         "brent.session_date": "2026-12-10",
         "brent.session_date_label": "10 December 2026",
-        "brent.observed_at": "2026-12-10T20:33:39.000Z",
-        "brent.price_usd": 89.94,
-        "brent.price_eur": 83.55,
+        "brent.observed_at": "2026-12-10T00:00:00Z",
+        "brent.price_usd": 90.18,
+        "brent.price_eur": 83.66,
         "brent.fx_status": "observed",
-        "brent.change_usd": 0.24,
-        "brent.change_pct": 0.27,
+        "brent.change_usd": 0.48,
+        "brent.change_pct": 0.54,
         "trend.brent_verb": "rose"
       }
     }
   },
   "publication": {
-    "id": "3d2db0ee5b86f634@2026-12-10T20:47:58.599Z",
-    "builtAt": "2026-12-10T20:47:58.599Z",
-    "inputHash": "3d2db0ee5b86f634",
+    "id": "3ea37a72c866f667@2026-12-11T02:48:29.804Z",
+    "builtAt": "2026-12-11T02:48:29.804Z",
+    "inputHash": "3ea37a72c866f667",
     "bundles": [
       "live",
       "snapshot",
