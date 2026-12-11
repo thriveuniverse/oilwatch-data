@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-11T08:44:03.421Z",
+  "builtAt": "2026-12-11T21:56:46.149Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-12-11T08:39:55.793Z",
+      "lastUpdated": "2026-12-11T21:52:42.283Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 22,
       "countriesTotal": 27,
@@ -2051,7 +2051,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-11T08:40:01.864Z",
+      "lastUpdated": "2026-12-11T21:52:48.272Z",
       "bulletinDate": "2026-12-07",
       "bulletinDateSource": "excel-serial",
       "dataSource": "EC Weekly Oil Bulletin (2026-12-07)",
@@ -2279,21 +2279,21 @@
       }
     },
     "brent": {
-      "lastUpdated": "2026-12-11T08:40:03.226Z",
-      "fetchedAt": "2026-12-11T08:40:03.226Z",
-      "observedAt": "2026-12-11T08:29:59.000Z",
+      "lastUpdated": "2026-12-11T21:52:49.436Z",
+      "fetchedAt": "2026-12-11T21:52:49.436Z",
+      "observedAt": "2026-12-11T21:37:59.000Z",
       "sessionDate": "2026-12-11",
       "quoteType": "intraday",
       "quoteStatus": "current",
       "provider": "Yahoo Finance (BZG27.NYM)",
-      "priceUsd": 85.8,
-      "priceEur": 79.21,
-      "eurUsd": 1.0832,
+      "priceUsd": 84.5,
+      "priceEur": 78.34,
+      "eurUsd": 1.0786,
       "fxStatus": "observed",
       "fxSource": "Yahoo Finance (EURUSD=X)",
       "fxObservedAt": "2026-12-11T00:00:00.000Z",
-      "changeUsd": -4.38,
-      "changePct": -4.86,
+      "changeUsd": -5.68,
+      "changePct": -6.3,
       "changeAgainst": "2026-12-10",
       "rolledFrom": null,
       "dataSource": "Yahoo Finance (BZG27.NYM)",
@@ -2301,14 +2301,15 @@
       "contractLabel": "February 2027",
       "contractExpiry": "2026-12-31",
       "rejectedQuotes": [
-        "-4.9% move on Yahoo Finance (BZG27.NYM) confirmed by WTI"
+        "continuous BZ=F quoted $82.75 against BZG27.NYM $84.50 (2.1% apart) — BZ=F has rolled into March 2027; the named contract was published",
+        "-6.3% move on Yahoo Finance (BZG27.NYM) confirmed by WTI"
       ]
     }
   },
   "publication": {
-    "id": "49727c3bc39575a8@2026-12-11T08:44:03.421Z",
-    "builtAt": "2026-12-11T08:44:03.421Z",
-    "inputHash": "49727c3bc39575a8",
+    "id": "697c90cb84b85726@2026-12-11T21:56:46.149Z",
+    "builtAt": "2026-12-11T21:56:46.149Z",
+    "inputHash": "697c90cb84b85726",
     "bundles": [
       "live",
       "snapshot",
