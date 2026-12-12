@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-12T09:00:14.461Z",
+  "builtAt": "2026-12-12T20:41:21.204Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-12-12T08:57:01.491Z",
+      "lastUpdated": "2026-12-12T20:37:46.042Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 22,
       "countriesTotal": 27,
@@ -2051,7 +2051,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-12T08:57:06.607Z",
+      "lastUpdated": "2026-12-12T20:37:51.049Z",
       "bulletinDate": "2026-12-07",
       "bulletinDateSource": "excel-serial",
       "dataSource": "EC Weekly Oil Bulletin (2026-12-07)",
@@ -2279,8 +2279,8 @@
       }
     },
     "brent": {
-      "lastUpdated": "2026-12-12T08:57:07.432Z",
-      "fetchedAt": "2026-12-12T08:57:07.432Z",
+      "lastUpdated": "2026-12-12T20:37:52.444Z",
+      "fetchedAt": "2026-12-12T20:37:52.444Z",
       "observedAt": "2026-12-11T21:59:58.000Z",
       "sessionDate": "2026-12-11",
       "quoteType": "settled",
@@ -2306,8 +2306,8 @@
     }
   },
   "publication": {
-    "id": "9a9ea27827735527@2026-12-12T09:00:14.461Z",
-    "builtAt": "2026-12-12T09:00:14.461Z",
+    "id": "9a9ea27827735527@2026-12-12T20:41:21.204Z",
+    "builtAt": "2026-12-12T20:41:21.204Z",
     "inputHash": "9a9ea27827735527",
     "bundles": [
       "live",
