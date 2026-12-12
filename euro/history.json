@@ -2,10 +2,10 @@
   "bundle": "history",
   "prefix": "euro",
   "revalidate": 86400,
-  "builtAt": "2026-12-12T02:41:05.113Z",
+  "builtAt": "2026-12-12T09:00:14.461Z",
   "resources": {
     "history": {
-      "lastUpdated": "2026-12-12T02:38:41.156Z",
+      "lastUpdated": "2026-12-12T08:57:03.466Z",
       "periods": [
         "2025-05",
         "2025-06",
@@ -3211,13 +3211,8 @@
       ]
     },
     "brent-history": {
-      "lastUpdated": "2026-12-12T02:38:44.682Z",
+      "lastUpdated": "2026-12-12T08:57:07.433Z",
       "entries": [
-        {
-          "date": "2025-07-10",
-          "priceUsd": 68.64,
-          "priceEur": 58.65
-        },
         {
           "date": "2025-07-11",
           "priceUsd": 70.36,
@@ -5090,14 +5085,20 @@
           "priceUsd": 90.18,
           "priceEur": 83.66,
           "contract": "BZG27.NYM"
+        },
+        {
+          "date": "2026-12-11",
+          "priceUsd": 84.77,
+          "priceEur": 78.77,
+          "contract": "BZG27.NYM"
         }
       ]
     }
   },
   "publication": {
-    "id": "dff7a964ce829b87@2026-12-12T02:41:05.113Z",
-    "builtAt": "2026-12-12T02:41:05.113Z",
-    "inputHash": "dff7a964ce829b87",
+    "id": "9a9ea27827735527@2026-12-12T09:00:14.461Z",
+    "builtAt": "2026-12-12T09:00:14.461Z",
+    "inputHash": "9a9ea27827735527",
     "bundles": [
       "live",
       "snapshot",

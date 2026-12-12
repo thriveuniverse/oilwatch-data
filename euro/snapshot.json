@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-12T02:41:05.113Z",
+  "builtAt": "2026-12-12T09:00:14.461Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-12-12T02:38:39.516Z",
+      "lastUpdated": "2026-12-12T08:57:01.491Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 22,
       "countriesTotal": 27,
@@ -2051,7 +2051,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-12T02:38:43.716Z",
+      "lastUpdated": "2026-12-12T08:57:06.607Z",
       "bulletinDate": "2026-12-07",
       "bulletinDateSource": "excel-serial",
       "dataSource": "EC Weekly Oil Bulletin (2026-12-07)",
@@ -2279,21 +2279,21 @@
       }
     },
     "brent": {
-      "lastUpdated": "2026-12-12T02:38:44.674Z",
-      "fetchedAt": "2026-12-12T02:38:44.674Z",
+      "lastUpdated": "2026-12-12T08:57:07.432Z",
+      "fetchedAt": "2026-12-12T08:57:07.432Z",
       "observedAt": "2026-12-11T21:59:58.000Z",
       "sessionDate": "2026-12-11",
-      "quoteType": "intraday",
+      "quoteType": "settled",
       "quoteStatus": "current",
       "provider": "Yahoo Finance (BZG27.NYM)",
-      "priceUsd": 84.49,
-      "priceEur": 78.51,
+      "priceUsd": 84.77,
+      "priceEur": 78.77,
       "eurUsd": 1.0762,
       "fxStatus": "observed",
       "fxSource": "Yahoo Finance (EURUSD=X)",
       "fxObservedAt": "2026-12-11T00:00:00.000Z",
-      "changeUsd": -5.69,
-      "changePct": -6.31,
+      "changeUsd": -5.41,
+      "changePct": -6,
       "changeAgainst": "2026-12-10",
       "rolledFrom": null,
       "dataSource": "Yahoo Finance (BZG27.NYM)",
@@ -2301,15 +2301,14 @@
       "contractLabel": "February 2027",
       "contractExpiry": "2026-12-31",
       "rejectedQuotes": [
-        "continuous BZ=F quoted $82.74 against BZG27.NYM $84.49 (2.1% apart) — BZ=F has rolled into March 2027; the named contract was published",
-        "-6.3% move on Yahoo Finance (BZG27.NYM) confirmed by WTI"
+        "-6.0% move on Yahoo Finance (BZG27.NYM) confirmed by WTI"
       ]
     }
   },
   "publication": {
-    "id": "dff7a964ce829b87@2026-12-12T02:41:05.113Z",
-    "builtAt": "2026-12-12T02:41:05.113Z",
-    "inputHash": "dff7a964ce829b87",
+    "id": "9a9ea27827735527@2026-12-12T09:00:14.461Z",
+    "builtAt": "2026-12-12T09:00:14.461Z",
+    "inputHash": "9a9ea27827735527",
     "bundles": [
       "live",
       "snapshot",
