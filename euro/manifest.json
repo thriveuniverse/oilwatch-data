@@ -1,9 +1,9 @@
 {
   "prefix": "euro",
   "publication": {
-    "id": "697c90cb84b85726@2026-12-11T21:56:46.149Z",
-    "builtAt": "2026-12-11T21:56:46.149Z",
-    "inputHash": "697c90cb84b85726",
+    "id": "dff7a964ce829b87@2026-12-12T02:41:05.113Z",
+    "builtAt": "2026-12-12T02:41:05.113Z",
+    "inputHash": "dff7a964ce829b87",
     "bundles": [
       "live",
       "snapshot",
@@ -12,18 +12,18 @@
   },
   "bundles": {
     "live": {
-      "contentHash": "eb20804e537fc21e7f32effd7e10c4bcc9ee8a124980166a52755bfa6054d16d",
-      "fileSha256": "efbe81262f63aeb955316f3d576cb9ed72b0efb10d644ceff04593d757a6cc65",
-      "bytes": 23823,
+      "contentHash": "869c87663067f3ec07f6ce8a980e425b01e2b8a7604804cafe1fdc0b8f053e2e",
+      "fileSha256": "e919fcb74ab03474b3058bd5189a98be45a09b86d050b2b59333f177d766301f",
+      "bytes": 23825,
       "resources": [
         "analysis-facts"
       ],
       "revalidate": 900
     },
     "snapshot": {
-      "contentHash": "d42f7abd8b44d73f1ca088696ff59e0faa6a811fea9eb2cb4d5dd21fe5619199",
-      "fileSha256": "2ec301c9ab5c45b3e6c7d86863b0df3e037d50385794b59e6ba0951dc7807059",
-      "bytes": 82317,
+      "contentHash": "812322b5b2bcc31b5cb933b0f286d058e059a83bd7a7d9ba93759bd111b6c9f7",
+      "fileSha256": "d00135a83b882e25a7e7f75beb4aa286a3ac682da2fb792ac9c2784b4e54c897",
+      "bytes": 82319,
       "resources": [
         "stocks",
         "prices",
@@ -32,8 +32,8 @@
       "revalidate": 900
     },
     "history": {
-      "contentHash": "86219f28eb660300c61e1a21eec20d01f5d85bd4e3ddced89e46eb1114fa2865",
-      "fileSha256": "0ca615f8c44d5f4f9213e1f711bff351e321a58119d6f98d2b790fcd6dd5fa1d",
+      "contentHash": "68278c9ed90527f2dabaa971b76776b9905fb25b22a5d16c6de5c29f81738b9c",
+      "fileSha256": "82a439b2e04a3508eb5442440b84e39684ea1d527c2679eefa517c6d48d46c56",
       "bytes": 127266,
       "resources": [
         "history",
