@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-12T20:41:21.204Z",
+  "builtAt": "2026-12-13T01:24:01.333Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-12-12T20:37:46.042Z",
+      "lastUpdated": "2026-12-13T01:20:19.700Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 22,
       "countriesTotal": 27,
@@ -2051,7 +2051,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-12T20:37:51.049Z",
+      "lastUpdated": "2026-12-13T01:20:24.874Z",
       "bulletinDate": "2026-12-07",
       "bulletinDateSource": "excel-serial",
       "dataSource": "EC Weekly Oil Bulletin (2026-12-07)",
@@ -2280,35 +2280,36 @@
     },
     "brent": {
       "lastUpdated": "2026-12-12T20:37:52.444Z",
-      "fetchedAt": "2026-12-12T20:37:52.444Z",
-      "observedAt": "2026-12-11T21:59:58.000Z",
-      "sessionDate": "2026-12-11",
+      "fetchedAt": "2026-12-13T01:20:25.999Z",
+      "observedAt": null,
+      "sessionDate": "2026-12-10",
       "quoteType": "settled",
-      "quoteStatus": "current",
-      "provider": "Yahoo Finance (BZG27.NYM)",
-      "priceUsd": 84.77,
-      "priceEur": 78.77,
+      "quoteStatus": "last-available-close",
+      "provider": "brent-history.json (stored settled close)",
+      "priceUsd": 90.18,
+      "priceEur": 83.79,
       "eurUsd": 1.0762,
       "fxStatus": "observed",
       "fxSource": "Yahoo Finance (EURUSD=X)",
       "fxObservedAt": "2026-12-11T00:00:00.000Z",
-      "changeUsd": -5.41,
-      "changePct": -6,
-      "changeAgainst": "2026-12-10",
+      "changeUsd": 0.48,
+      "changePct": 0.54,
+      "changeAgainst": "2026-12-09",
       "rolledFrom": null,
-      "dataSource": "Yahoo Finance (BZG27.NYM)",
+      "dataSource": "brent-history.json (stored settled close)",
       "contract": "BZG27.NYM",
       "contractLabel": "February 2027",
       "contractExpiry": "2026-12-31",
       "rejectedQuotes": [
         "-6.0% move on Yahoo Finance (BZG27.NYM) confirmed by WTI"
-      ]
+      ],
+      "staleReason": "Yahoo Finance (BZG27.NYM) quote is 27.3h old, beyond the 24h limit; the retained observation ($84.77) was itself -6.0% from the last settled close, so it was discarded in favour of the 2026-12-10 settled close, changed +$0.48 against 2026-12-09"
     }
   },
   "publication": {
-    "id": "9a9ea27827735527@2026-12-12T20:41:21.204Z",
-    "builtAt": "2026-12-12T20:41:21.204Z",
-    "inputHash": "9a9ea27827735527",
+    "id": "3ea37a72c866f667@2026-12-13T01:24:01.333Z",
+    "builtAt": "2026-12-13T01:24:01.333Z",
+    "inputHash": "3ea37a72c866f667",
     "bundles": [
       "live",
       "snapshot",
