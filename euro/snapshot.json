@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-13T07:06:39.143Z",
+  "builtAt": "2026-12-13T19:55:26.521Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-12-13T07:03:32.666Z",
+      "lastUpdated": "2026-12-13T19:51:21.671Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 22,
       "countriesTotal": 27,
@@ -2051,7 +2051,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-13T07:03:37.640Z",
+      "lastUpdated": "2026-12-13T19:51:27.770Z",
       "bulletinDate": "2026-12-07",
       "bulletinDateSource": "excel-serial",
       "dataSource": "EC Weekly Oil Bulletin (2026-12-07)",
@@ -2280,7 +2280,7 @@
     },
     "brent": {
       "lastUpdated": "2026-12-12T20:37:52.444Z",
-      "fetchedAt": "2026-12-13T07:03:38.617Z",
+      "fetchedAt": "2026-12-13T19:51:28.948Z",
       "observedAt": null,
       "sessionDate": "2026-12-11",
       "quoteType": "settled",
@@ -2303,12 +2303,12 @@
       "rejectedQuotes": [
         "-6.0% move on Yahoo Finance (BZG27.NYM) confirmed by WTI"
       ],
-      "staleReason": "Yahoo Finance (BZG27.NYM) returned the 2026-12-11 session while the current session is 2026-12-13 — that is a previous close, not a current quote; the retained observation ($90.18) was itself 6.4% from the last settled close, so it was discarded in favour of the 2026-12-11 settled close, changed $-5.41 against 2026-12-10"
+      "staleReason": "Yahoo Finance (BZG27.NYM) returned the 2026-12-11 session while the current session is 2026-12-13 — that is a previous close, not a current quote"
     }
   },
   "publication": {
-    "id": "9a9ea27827735527@2026-12-13T07:06:39.143Z",
-    "builtAt": "2026-12-13T07:06:39.143Z",
+    "id": "9a9ea27827735527@2026-12-13T19:55:26.521Z",
+    "builtAt": "2026-12-13T19:55:26.521Z",
     "inputHash": "9a9ea27827735527",
     "bundles": [
       "live",
