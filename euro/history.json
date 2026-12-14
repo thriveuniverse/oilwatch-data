@@ -2,10 +2,10 @@
   "bundle": "history",
   "prefix": "euro",
   "revalidate": 86400,
-  "builtAt": "2026-12-14T07:13:30.494Z",
+  "builtAt": "2026-12-14T22:28:23.183Z",
   "resources": {
     "history": {
-      "lastUpdated": "2026-12-14T07:10:29.001Z",
+      "lastUpdated": "2026-12-14T22:21:08.510Z",
       "periods": [
         "2025-05",
         "2025-06",
@@ -1268,9 +1268,9 @@
             },
             {
               "period": "2026-09",
-              "petrolDays": null,
-              "dieselDays": null,
-              "jetDays": null
+              "petrolDays": 63.3,
+              "dieselDays": 93.9,
+              "jetDays": 53.7
             },
             {
               "period": "2026-10",
@@ -2636,8 +2636,8 @@
             },
             {
               "period": "2026-09",
-              "petrolDays": null,
-              "dieselDays": null,
+              "petrolDays": 25.1,
+              "dieselDays": 19.7,
               "jetDays": null
             },
             {
@@ -3204,14 +3204,14 @@
         },
         {
           "period": "2026-09",
-          "petrolDays": 72.7,
-          "dieselDays": 91.3,
-          "jetDays": 63.6
+          "petrolDays": 70.3,
+          "dieselDays": 88.4,
+          "jetDays": 63.2
         }
       ]
     },
     "brent-history": {
-      "lastUpdated": "2026-12-14T07:10:32.523Z",
+      "lastUpdated": "2026-12-14T22:21:13.204Z",
       "entries": [
         {
           "date": "2025-07-11",
@@ -5096,9 +5096,9 @@
     }
   },
   "publication": {
-    "id": "8ae27d6f6d3e8b33@2026-12-14T07:13:30.494Z",
-    "builtAt": "2026-12-14T07:13:30.494Z",
-    "inputHash": "8ae27d6f6d3e8b33",
+    "id": "8f477a3904a77542@2026-12-14T22:28:23.183Z",
+    "builtAt": "2026-12-14T22:28:23.183Z",
+    "inputHash": "8f477a3904a77542",
     "bundles": [
       "live",
       "snapshot",
