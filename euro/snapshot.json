@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-15T12:12:19.568Z",
+  "builtAt": "2026-12-15T13:33:08.193Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-12-15T06:51:15.160Z",
+      "lastUpdated": "2026-12-15T13:28:51.275Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 24,
       "countriesTotal": 27,
@@ -1999,7 +1999,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-15T06:51:22.699Z",
+      "lastUpdated": "2026-12-15T13:28:56.518Z",
       "bulletinDate": "2026-12-07",
       "bulletinDateSource": "excel-serial",
       "dataSource": "EC Weekly Oil Bulletin (2026-12-07)",
@@ -2227,21 +2227,21 @@
       }
     },
     "brent": {
-      "lastUpdated": "2026-12-15T06:51:25.444Z",
-      "fetchedAt": "2026-12-15T06:51:25.444Z",
-      "observedAt": "2026-12-15T06:40:13.000Z",
+      "lastUpdated": "2026-12-15T13:28:57.750Z",
+      "fetchedAt": "2026-12-15T13:28:57.750Z",
+      "observedAt": "2026-12-15T13:17:40.000Z",
       "sessionDate": "2026-12-15",
       "quoteType": "intraday",
       "quoteStatus": "current",
       "provider": "Yahoo Finance (BZG27.NYM)",
-      "priceUsd": 84.96,
-      "priceEur": 79.17,
-      "eurUsd": 1.0731,
+      "priceUsd": 84.01,
+      "priceEur": 78.25,
+      "eurUsd": 1.0737,
       "fxStatus": "observed",
       "fxSource": "Yahoo Finance (EURUSD=X)",
       "fxObservedAt": "2026-12-15T00:00:00.000Z",
-      "changeUsd": 0.18,
-      "changePct": 0.21,
+      "changeUsd": -0.77,
+      "changePct": -0.91,
       "changeAgainst": "2026-12-14",
       "rolledFrom": null,
       "dataSource": "Yahoo Finance (BZG27.NYM)",
@@ -2252,14 +2252,13 @@
     }
   },
   "publication": {
-    "id": "118d3ee9e45ae368@2026-12-15T12:12:19.568Z",
-    "builtAt": "2026-12-15T12:12:19.568Z",
-    "inputHash": "118d3ee9e45ae368",
+    "id": "494f36e5a9faa273@2026-12-15T13:33:08.193Z",
+    "builtAt": "2026-12-15T13:33:08.193Z",
+    "inputHash": "494f36e5a9faa273",
     "bundles": [
       "live",
       "snapshot",
-      "history",
-      "analysis"
+      "history"
     ]
   }
 }
