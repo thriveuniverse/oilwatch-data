@@ -2,10 +2,10 @@
   "bundle": "history",
   "prefix": "euro",
   "revalidate": 86400,
-  "builtAt": "2026-12-15T13:33:08.193Z",
+  "builtAt": "2026-12-16T01:09:13.803Z",
   "resources": {
     "history": {
-      "lastUpdated": "2026-12-15T13:28:53.274Z",
+      "lastUpdated": "2026-12-16T01:02:56.511Z",
       "periods": [
         "2025-05",
         "2025-06",
@@ -5097,9 +5097,9 @@
     }
   },
   "publication": {
-    "id": "494f36e5a9faa273@2026-12-15T13:33:08.193Z",
-    "builtAt": "2026-12-15T13:33:08.193Z",
-    "inputHash": "494f36e5a9faa273",
+    "id": "86733c1eddf93ec9@2026-12-16T01:09:13.803Z",
+    "builtAt": "2026-12-16T01:09:13.803Z",
+    "inputHash": "86733c1eddf93ec9",
     "bundles": [
       "live",
       "snapshot",
