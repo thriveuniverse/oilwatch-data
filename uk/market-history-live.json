@@ -1,7 +1,7 @@
 {
   "bundle": "market-history-live",
   "revalidate": 3600,
-  "builtAt": "2026-12-19T10:39:29.212Z",
+  "builtAt": "2026-12-19T14:55:56.855Z",
   "resources": {
     "bunker-history": {
       "lastUpdated": "2026-12-19T10:37:48.084Z",

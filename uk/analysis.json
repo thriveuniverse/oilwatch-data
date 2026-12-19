@@ -1,14 +1,14 @@
 {
   "bundle": "analysis",
   "revalidate": 900,
-  "builtAt": "2026-11-29T17:29:18.249Z",
+  "builtAt": "2026-12-19T14:55:56.871Z",
   "resources": {
     "analysis.structured": {
       "fixture_kind": "live_capable",
       "record": {
-        "snapshot_id": "2e86905577cb8a62",
-        "effective_vintage": "2026-09",
-        "overallStatus": "warning",
+        "snapshot_id": "b7f98ffbaf19f09a",
+        "effective_vintage": "2026-10",
+        "overallStatus": "critical",
         "blocks": [
           {
             "id": "status_line",
@@ -18,7 +18,7 @@
                 "claim": {
                   "id": "overall_critical_status",
                   "kind": "analytical",
-                  "text": "UK fuel stocks are rated warning overall as of {{vintage.data_period_label}}",
+                  "text": "UK fuel stocks are rated critical overall as of {{vintage.data_period_label}}",
                   "facts": [
                     "state.overall",
                     "vintage.data_period_label"
@@ -27,7 +27,7 @@
                     {
                       "type": "state_equals",
                       "key": "state.overall",
-                      "value": "warning"
+                      "value": "critical"
                     }
                   ],
                   "provenance": [
@@ -80,11 +80,10 @@
                 "claim": {
                   "id": "data_vintage",
                   "kind": "fact",
-                  "text": "Data published on {{vintage.release_date_label}} by DESNZ covers {{vintage.data_period_label}}, {{vintage.lag_phrase}} behind the current date.",
+                  "text": "Data published on {{vintage.release_date_label}} by DESNZ covers {{vintage.data_period_label}}.",
                   "facts": [
                     "vintage.release_date_label",
-                    "vintage.data_period_label",
-                    "vintage.lag_phrase"
+                    "vintage.data_period_label"
                   ],
                   "guards": [],
                   "provenance": [
@@ -117,7 +116,7 @@
                 "claim": {
                   "id": "diesel_critical_fewest_days",
                   "kind": "analytical",
-                  "text": "Diesel now has the fewest days of cover of any tracked product, at {{fuel.diesel.days}} days, while jet fuel carries the most severe rating, warning, at {{fuel.jet_fuel.days}} days.",
+                  "text": "Diesel still has the fewest days of cover of any tracked product, at {{fuel.diesel.days}} days, while jet fuel carries the most severe rating, critical, at {{fuel.jet_fuel.days}} days, and that sets the overall rating.",
                   "facts": [
                     "fuel.diesel.days",
                     "fuel.jet_fuel.status",
@@ -141,7 +140,7 @@
                     {
                       "type": "state_equals",
                       "key": "fuel.jet_fuel.status",
-                      "value": "warning"
+                      "value": "critical"
                     }
                   ],
                   "provenance": [
@@ -155,7 +154,7 @@
                 "claim": {
                   "id": "petrol_warning",
                   "kind": "analytical",
-                  "text": "Petrol and diesel are both rated watch, at {{fuel.petrol.days}} and {{fuel.diesel.days}} days; each rating compares a fuel with its own recent history, not with an absolute level.",
+                  "text": "Petrol is rated watch, at {{fuel.petrol.days}} days, and diesel safe, at {{fuel.diesel.days}} days; each rating compares a fuel with its own recent history, not with an absolute level.",
                   "facts": [
                     "fuel.petrol.status",
                     "fuel.petrol.days",
@@ -171,7 +170,7 @@
                     {
                       "type": "state_equals",
                       "key": "fuel.diesel.status",
-                      "value": "watch"
+                      "value": "safe"
                     }
                   ],
                   "provenance": [
@@ -345,7 +344,7 @@
                 "claim": {
                   "id": "key1_diesel_critical_analytical",
                   "kind": "analytical",
-                  "text": "Jet fuel carries the most severe rating, warning, at {{fuel.jet_fuel.days}} days of cover, while diesel has the fewest days of cover, at {{fuel.diesel.days}}.",
+                  "text": "Jet fuel carries the most severe rating, critical, at {{fuel.jet_fuel.days}} days of cover, while diesel has the fewest days of cover, at {{fuel.diesel.days}}.",
                   "facts": [
                     "fuel.jet_fuel.status",
                     "fuel.jet_fuel.days",
@@ -357,7 +356,7 @@
                     {
                       "type": "state_equals",
                       "key": "fuel.jet_fuel.status",
-                      "value": "warning"
+                      "value": "critical"
                     },
                     {
                       "type": "ranking_equals",
@@ -388,7 +387,7 @@
                 "claim": {
                   "id": "key2_petrol_jet_warning",
                   "kind": "analytical",
-                  "text": "Petrol and diesel are both at watch status, at {{fuel.petrol.days}} and {{fuel.diesel.days}} days of cover, each against its own history.",
+                  "text": "Petrol is at watch status, at {{fuel.petrol.days}} days of cover, and diesel is rated safe, at {{fuel.diesel.days}}, each against its own history.",
                   "facts": [
                     "fuel.petrol.status",
                     "fuel.diesel.status",
@@ -404,7 +403,7 @@
                     {
                       "type": "state_equals",
                       "key": "fuel.diesel.status",
-                      "value": "watch"
+                      "value": "safe"
                     }
                   ],
                   "provenance": [
@@ -513,104 +512,104 @@
         "retired": []
       },
       "snapshot": {
-        "id": "approved:2e86905577cb8a62",
-        "builtAt": "2026-11-29T16:54:51.419Z",
+        "id": "approved:b7f98ffbaf19f09a",
+        "builtAt": "2026-12-19T12:16:18.003Z",
         "facts": {
           "vintage.data_period": {
-            "value": "2026-09",
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": "2026-10",
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "vintage.data_period_label": {
-            "value": "September 2026",
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": "October 2026",
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "vintage.lag_phrase": {
             "value": "about three months",
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "vintage.release_date": {
-            "value": "2026-11-26",
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": "2026-12-17",
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "vintage.release_date_label": {
-            "value": "26 November 2026",
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": "17 December 2026",
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "standing.desnz_q1_2026_stock_mt": {
             "value": 10.2,
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "standing.iea_obligation_days": {
             "value": 67.5,
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "standing.uk_diesel_import_share_pct": {
             "value": 37.7,
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "standing.uk_diesel_import_dependency_pct": {
             "value": 54.4,
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "standing.uk_diesel_nl_be_supply_share_pct": {
             "value": 20.5,
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "state.overall": {
-            "value": "warning",
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": "critical",
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "stocks.average_days": {
-            "value": 24.5,
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": 26.2,
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "fuel.petrol.status": {
             "value": "watch",
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "fuel.petrol.days": {
-            "value": 25.8,
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": 26.5,
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "fuel.petrol.stock_kt": {
-            "value": 875,
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": 921,
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "fuel.diesel.status": {
-            "value": "watch",
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": "safe",
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "fuel.diesel.days": {
-            "value": 21,
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": 22.5,
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "fuel.diesel.stock_kt": {
-            "value": 1416,
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": 1486,
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "fuel.jet_fuel.status": {
-            "value": "warning",
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": "critical",
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "fuel.jet_fuel.days": {
-            "value": 23.7,
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": 23.1,
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "fuel.jet_fuel.stock_kt": {
-            "value": 842,
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": 807,
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "fuel.heating_oil.status": {
             "value": "safe",
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "fuel.heating_oil.days": {
-            "value": 27.6,
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": 32.5,
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "fuel.heating_oil.stock_kt": {
-            "value": 184,
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": 194,
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "ranking.days_of_cover": {
             "value": [
@@ -619,7 +618,7 @@
               "petrol",
               "heating_oil"
             ],
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "ranking.status_severity": {
             "value": [
@@ -628,84 +627,84 @@
               "diesel",
               "heating_oil"
             ],
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "prices.week_ending": {
-            "value": "2026-11-23",
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": "2026-12-14",
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "prices.week_ending_label": {
-            "value": "23 November 2026",
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": "14 December 2026",
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "prices.petrol": {
-            "value": 161.96,
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": 150.6,
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "prices.diesel": {
-            "value": 193.29,
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": 184.74,
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "prices.petrol_below_52w_high": {
-            "value": 13.32,
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": 24.68,
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "prices.diesel_below_52w_high": {
-            "value": 6.75,
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": 15.3,
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "prices.diesel_above_52w_low": {
-            "value": 52.57,
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": 44.02,
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "brent.session_date": {
-            "value": "2026-11-27",
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": "2026-12-18",
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "brent.session_date_label": {
-            "value": "27 November 2026",
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": "18 December 2026",
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "brent.price": {
-            "value": 94.55,
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": 90.02,
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "brent.change_pct": {
-            "value": -0.06,
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "value": 0.4,
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "trend.petrol_verb": {
             "value": "fell",
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "trend.diesel_verb": {
             "value": "fell",
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "trend.brent_verb": {
             "value": "was little changed",
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           },
           "trend.pump_prices_phrase": {
             "value": "both fell",
-            "snapshot_id": "approved:2e86905577cb8a62"
+            "snapshot_id": "approved:b7f98ffbaf19f09a"
           }
         },
         "sources": {
           "brent": {
-            "observedAt": "2026-11-27T19:29:56.000Z",
+            "observedAt": "2026-12-18T21:59:30.000Z",
             "cadence": "daily",
             "maxAgeHours": 96,
             "note": "the provider observation time of the quoted price, or the settlement date of a stored settled close"
           },
           "prices": {
-            "observedAt": "2026-11-23T00:00:00Z",
+            "observedAt": "2026-12-14T00:00:00Z",
             "cadence": "weekly",
             "maxAgeHours": 288,
             "note": "DESNZ weekly pump-price observation (Monday)"
           },
           "stocks": {
-            "observedAt": "2026-11-26T00:00:00Z",
+            "observedAt": "2026-12-17T00:00:00Z",
             "cadence": "monthly",
             "maxAgeHours": 1008,
             "note": "DESNZ Energy Trends release date for the reference month (not the reference month itself)"
@@ -719,16 +718,16 @@
           "standing.uk_diesel_nl_be_supply_share_pct": "2027-07-29"
         }
       },
-      "generatedAt": "2026-11-29T16:54:51.426Z",
+      "generatedAt": "2026-12-19T12:16:18.008Z",
       "model": "claude-sonnet-4-6",
       "review_edits": [
         {
           "claim_id": "overall_critical_status",
           "field": "text",
-          "from": "UK fuel stocks are at a critical overall level as of {{vintage.data_period_label}}",
-          "to": "UK fuel stocks are rated warning overall as of {{vintage.data_period_label}}",
-          "reason": "September 2026 DESNZ data: overall status warning, jet fuel warning, diesel watch with the fewest days, heating-oil cover now seasonal-normal.",
-          "applied_at": "2026-11-29T18:00:00Z"
+          "from": "UK fuel stocks are rated warning overall as of {{vintage.data_period_label}}",
+          "to": "UK fuel stocks are rated critical overall as of {{vintage.data_period_label}}",
+          "reason": "October 2026 DESNZ data (published 17 December): overall and jet fuel warning to critical, diesel watch to safe, petrol still watch.",
+          "applied_at": "2026-12-19T13:00:00Z"
         },
         {
           "claim_id": "overall_critical_status",
@@ -737,85 +736,54 @@
             {
               "type": "state_equals",
               "key": "state.overall",
-              "value": "critical"
+              "value": "warning"
             }
           ],
           "to": [
             {
               "type": "state_equals",
               "key": "state.overall",
-              "value": "warning"
+              "value": "critical"
             }
           ],
-          "reason": "September 2026 DESNZ data: overall status warning, jet fuel warning, diesel watch with the fewest days, heating-oil cover now seasonal-normal.",
-          "applied_at": "2026-11-29T18:00:00Z"
+          "reason": "October 2026 DESNZ data (published 17 December): overall and jet fuel warning to critical, diesel watch to safe, petrol still watch.",
+          "applied_at": "2026-12-19T13:00:00Z"
         },
         {
-          "claim_id": "diesel_most_severe",
+          "claim_id": "data_vintage",
           "field": "text",
-          "from": "with jet fuel the most severely stressed product at {{fuel.jet_fuel.days}} days of cover",
-          "to": "with jet fuel the most severely rated product, at {{fuel.jet_fuel.days}} days of cover",
-          "reason": "September 2026 DESNZ data: overall status warning, jet fuel warning, diesel watch with the fewest days, heating-oil cover now seasonal-normal.",
-          "applied_at": "2026-11-29T18:00:00Z"
+          "from": "Data published on {{vintage.release_date_label}} by DESNZ covers {{vintage.data_period_label}}, {{vintage.lag_phrase}} behind the current date.",
+          "to": "Data published on {{vintage.release_date_label}} by DESNZ covers {{vintage.data_period_label}}.",
+          "reason": "The fixed phrase \"about three months\" overstated the gap for October data in December; the publication date and month already say it.",
+          "applied_at": "2026-12-19T13:00:00Z"
         },
         {
-          "claim_id": "unweighted_average",
-          "field": "text",
-          "from": "The unweighted average days of cover across all four tracked products stands at {{stocks.average_days}} days, a figure that masks significant variation between fuels.",
-          "to": "The unweighted average days of cover across all four tracked products stands at {{stocks.average_days}} days.",
-          "reason": "September 2026 DESNZ data: overall status warning, jet fuel warning, diesel watch with the fewest days, heating-oil cover now seasonal-normal.",
-          "applied_at": "2026-11-29T18:00:00Z"
-        },
-        {
-          "claim_id": "diesel_critical_fewest_days",
-          "field": "text",
-          "from": "Jet fuel carries a critical status and has the fewest days of cover of any tracked product at {{fuel.jet_fuel.days}} days, placing it at the top of both the status-severity and days-of-cover rankings.",
-          "to": "Diesel now has the fewest days of cover of any tracked product, at {{fuel.diesel.days}} days, while jet fuel carries the most severe rating, warning, at {{fuel.jet_fuel.days}} days.",
-          "reason": "September 2026 DESNZ data: overall status warning, jet fuel warning, diesel watch with the fewest days, heating-oil cover now seasonal-normal.",
-          "applied_at": "2026-11-29T18:00:00Z"
-        },
-        {
-          "claim_id": "diesel_critical_fewest_days",
+          "claim_id": "data_vintage",
           "field": "facts",
           "from": [
-            "fuel.jet_fuel.status",
-            "fuel.jet_fuel.days",
-            "ranking.status_severity",
-            "ranking.days_of_cover"
+            "vintage.release_date_label",
+            "vintage.data_period_label",
+            "vintage.lag_phrase"
           ],
           "to": [
-            "fuel.diesel.days",
-            "fuel.jet_fuel.status",
-            "fuel.jet_fuel.days",
-            "ranking.status_severity",
-            "ranking.days_of_cover"
+            "vintage.release_date_label",
+            "vintage.data_period_label"
           ],
-          "reason": "September 2026 DESNZ data: overall status warning, jet fuel warning, diesel watch with the fewest days, heating-oil cover now seasonal-normal.",
-          "applied_at": "2026-11-29T18:00:00Z"
+          "reason": "The fixed phrase \"about three months\" overstated the gap for October data in December; the publication date and month already say it.",
+          "applied_at": "2026-12-19T13:00:00Z"
+        },
+        {
+          "claim_id": "diesel_critical_fewest_days",
+          "field": "text",
+          "from": "Diesel now has the fewest days of cover of any tracked product, at {{fuel.diesel.days}} days, while jet fuel carries the most severe rating, warning, at {{fuel.jet_fuel.days}} days.",
+          "to": "Diesel still has the fewest days of cover of any tracked product, at {{fuel.diesel.days}} days, while jet fuel carries the most severe rating, critical, at {{fuel.jet_fuel.days}} days, and that sets the overall rating.",
+          "reason": "October 2026 DESNZ data (published 17 December): overall and jet fuel warning to critical, diesel watch to safe, petrol still watch.",
+          "applied_at": "2026-12-19T13:00:00Z"
         },
         {
           "claim_id": "diesel_critical_fewest_days",
           "field": "guards",
           "from": [
-            {
-              "type": "ranking_equals",
-              "ranking": "status_severity",
-              "position": 0,
-              "value": "jet_fuel"
-            },
-            {
-              "type": "ranking_equals",
-              "ranking": "days_of_cover",
-              "position": 0,
-              "value": "jet_fuel"
-            },
-            {
-              "type": "state_equals",
-              "key": "fuel.jet_fuel.status",
-              "value": "critical"
-            }
-          ],
-          "to": [
             {
               "type": "ranking_equals",
               "ranking": "days_of_cover",
@@ -834,21 +802,52 @@
               "value": "warning"
             }
           ],
-          "reason": "September 2026 DESNZ data: overall status warning, jet fuel warning, diesel watch with the fewest days, heating-oil cover now seasonal-normal.",
-          "applied_at": "2026-11-29T18:00:00Z"
+          "to": [
+            {
+              "type": "ranking_equals",
+              "ranking": "days_of_cover",
+              "position": 0,
+              "value": "diesel"
+            },
+            {
+              "type": "ranking_equals",
+              "ranking": "status_severity",
+              "position": 0,
+              "value": "jet_fuel"
+            },
+            {
+              "type": "state_equals",
+              "key": "fuel.jet_fuel.status",
+              "value": "critical"
+            }
+          ],
+          "reason": "October 2026 DESNZ data (published 17 December): overall and jet fuel warning to critical, diesel watch to safe, petrol still watch.",
+          "applied_at": "2026-12-19T13:00:00Z"
         },
         {
           "claim_id": "petrol_warning",
           "field": "text",
-          "from": "Petrol is rated watch at {{fuel.petrol.days}} days, and diesel is rated safe at {{fuel.diesel.days}} days; each rating compares a fuel with its own recent history, not with an absolute level.",
-          "to": "Petrol and diesel are both rated watch, at {{fuel.petrol.days}} and {{fuel.diesel.days}} days; each rating compares a fuel with its own recent history, not with an absolute level.",
-          "reason": "September 2026 DESNZ data: overall status warning, jet fuel warning, diesel watch with the fewest days, heating-oil cover now seasonal-normal.",
-          "applied_at": "2026-11-29T18:00:00Z"
+          "from": "Petrol and diesel are both rated watch, at {{fuel.petrol.days}} and {{fuel.diesel.days}} days; each rating compares a fuel with its own recent history, not with an absolute level.",
+          "to": "Petrol is rated watch, at {{fuel.petrol.days}} days, and diesel safe, at {{fuel.diesel.days}} days; each rating compares a fuel with its own recent history, not with an absolute level.",
+          "reason": "October 2026 DESNZ data (published 17 December): overall and jet fuel warning to critical, diesel watch to safe, petrol still watch.",
+          "applied_at": "2026-12-19T13:00:00Z"
         },
         {
           "claim_id": "petrol_warning",
           "field": "guards",
           "from": [
+            {
+              "type": "state_equals",
+              "key": "fuel.petrol.status",
+              "value": "watch"
+            },
+            {
+              "type": "state_equals",
+              "key": "fuel.diesel.status",
+              "value": "watch"
+            }
+          ],
+          "to": [
             {
               "type": "state_equals",
               "key": "fuel.petrol.status",
@@ -860,79 +859,21 @@
               "value": "safe"
             }
           ],
-          "to": [
-            {
-              "type": "state_equals",
-              "key": "fuel.petrol.status",
-              "value": "watch"
-            },
-            {
-              "type": "state_equals",
-              "key": "fuel.diesel.status",
-              "value": "watch"
-            }
-          ],
-          "reason": "September 2026 DESNZ data: overall status warning, jet fuel warning, diesel watch with the fewest days, heating-oil cover now seasonal-normal.",
-          "applied_at": "2026-11-29T18:00:00Z"
-        },
-        {
-          "claim_id": "heating_oil_safe",
-          "field": "text",
-          "from": "Heating oil is also rated safe, at {{fuel.heating_oil.days}} days of cover, though its stock volume of {{fuel.heating_oil.stock_kt}} kt is the smallest of the four products; its long cover reflects low seasonal consumption relative to stock held rather than large absolute volumes.",
-          "to": "Heating oil is rated safe, at {{fuel.heating_oil.days}} days of cover, though its stock volume of {{fuel.heating_oil.stock_kt}} kt is the smallest of the four products.",
-          "reason": "September 2026 DESNZ data: overall status warning, jet fuel warning, diesel watch with the fewest days, heating-oil cover now seasonal-normal.",
-          "applied_at": "2026-11-29T18:00:00Z"
+          "reason": "October 2026 DESNZ data (published 17 December): overall and jet fuel warning to critical, diesel watch to safe, petrol still watch.",
+          "applied_at": "2026-12-19T13:00:00Z"
         },
         {
           "claim_id": "key1_diesel_critical_analytical",
           "field": "text",
-          "from": "Jet fuel status is critical: at {{fuel.jet_fuel.days}} days of cover, it is the most severely rated and most tightly supplied product in the monitored basket.",
-          "to": "Jet fuel carries the most severe rating, warning, at {{fuel.jet_fuel.days}} days of cover, while diesel has the fewest days of cover, at {{fuel.diesel.days}}.",
-          "reason": "September 2026 DESNZ data: overall status warning, jet fuel warning, diesel watch with the fewest days, heating-oil cover now seasonal-normal.",
-          "applied_at": "2026-11-29T18:00:00Z"
-        },
-        {
-          "claim_id": "key1_diesel_critical_analytical",
-          "field": "facts",
-          "from": [
-            "fuel.jet_fuel.status",
-            "fuel.jet_fuel.days",
-            "ranking.status_severity",
-            "ranking.days_of_cover"
-          ],
-          "to": [
-            "fuel.jet_fuel.status",
-            "fuel.jet_fuel.days",
-            "fuel.diesel.days",
-            "ranking.status_severity",
-            "ranking.days_of_cover"
-          ],
-          "reason": "September 2026 DESNZ data: overall status warning, jet fuel warning, diesel watch with the fewest days, heating-oil cover now seasonal-normal.",
-          "applied_at": "2026-11-29T18:00:00Z"
+          "from": "Jet fuel carries the most severe rating, warning, at {{fuel.jet_fuel.days}} days of cover, while diesel has the fewest days of cover, at {{fuel.diesel.days}}.",
+          "to": "Jet fuel carries the most severe rating, critical, at {{fuel.jet_fuel.days}} days of cover, while diesel has the fewest days of cover, at {{fuel.diesel.days}}.",
+          "reason": "October 2026 DESNZ data (published 17 December): overall and jet fuel warning to critical, diesel watch to safe, petrol still watch.",
+          "applied_at": "2026-12-19T13:00:00Z"
         },
         {
           "claim_id": "key1_diesel_critical_analytical",
           "field": "guards",
           "from": [
-            {
-              "type": "state_equals",
-              "key": "fuel.jet_fuel.status",
-              "value": "critical"
-            },
-            {
-              "type": "ranking_equals",
-              "ranking": "status_severity",
-              "position": 0,
-              "value": "jet_fuel"
-            },
-            {
-              "type": "ranking_equals",
-              "ranking": "days_of_cover",
-              "position": 0,
-              "value": "jet_fuel"
-            }
-          ],
-          "to": [
             {
               "type": "state_equals",
               "key": "fuel.jet_fuel.status",
@@ -951,16 +892,35 @@
               "value": "diesel"
             }
           ],
-          "reason": "September 2026 DESNZ data: overall status warning, jet fuel warning, diesel watch with the fewest days, heating-oil cover now seasonal-normal.",
-          "applied_at": "2026-11-29T18:00:00Z"
+          "to": [
+            {
+              "type": "state_equals",
+              "key": "fuel.jet_fuel.status",
+              "value": "critical"
+            },
+            {
+              "type": "ranking_equals",
+              "ranking": "status_severity",
+              "position": 0,
+              "value": "jet_fuel"
+            },
+            {
+              "type": "ranking_equals",
+              "ranking": "days_of_cover",
+              "position": 0,
+              "value": "diesel"
+            }
+          ],
+          "reason": "October 2026 DESNZ data (published 17 December): overall and jet fuel warning to critical, diesel watch to safe, petrol still watch.",
+          "applied_at": "2026-12-19T13:00:00Z"
         },
         {
           "claim_id": "key2_petrol_jet_warning",
           "field": "text",
-          "from": "Petrol is at watch status at {{fuel.petrol.days}} days of cover, while diesel reads safe at {{fuel.diesel.days}} days against its own history.",
-          "to": "Petrol and diesel are both at watch status, at {{fuel.petrol.days}} and {{fuel.diesel.days}} days of cover, each against its own history.",
-          "reason": "September 2026 DESNZ data: overall status warning, jet fuel warning, diesel watch with the fewest days, heating-oil cover now seasonal-normal.",
-          "applied_at": "2026-11-29T18:00:00Z"
+          "from": "Petrol and diesel are both at watch status, at {{fuel.petrol.days}} and {{fuel.diesel.days}} days of cover, each against its own history.",
+          "to": "Petrol is at watch status, at {{fuel.petrol.days}} days of cover, and diesel is rated safe, at {{fuel.diesel.days}}, each against its own history.",
+          "reason": "October 2026 DESNZ data (published 17 December): overall and jet fuel warning to critical, diesel watch to safe, petrol still watch.",
+          "applied_at": "2026-12-19T13:00:00Z"
         },
         {
           "claim_id": "key2_petrol_jet_warning",
@@ -974,7 +934,7 @@
             {
               "type": "state_equals",
               "key": "fuel.diesel.status",
-              "value": "safe"
+              "value": "watch"
             }
           ],
           "to": [
@@ -986,11 +946,11 @@
             {
               "type": "state_equals",
               "key": "fuel.diesel.status",
-              "value": "watch"
+              "value": "safe"
             }
           ],
-          "reason": "September 2026 DESNZ data: overall status warning, jet fuel warning, diesel watch with the fewest days, heating-oil cover now seasonal-normal.",
-          "applied_at": "2026-11-29T18:00:00Z"
+          "reason": "October 2026 DESNZ data (published 17 December): overall and jet fuel warning to critical, diesel watch to safe, petrol still watch.",
+          "applied_at": "2026-12-19T13:00:00Z"
         }
       ]
     }

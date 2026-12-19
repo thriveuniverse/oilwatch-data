@@ -1,7 +1,7 @@
 {
   "bundle": "live",
   "revalidate": 900,
-  "builtAt": "2026-12-19T10:39:29.177Z",
+  "builtAt": "2026-12-19T14:55:56.828Z",
   "resources": {
     "bunker": {
       "lastUpdated": "2026-12-19T10:37:48.069Z",
@@ -1453,7 +1453,7 @@
       ]
     },
     "analysis-facts": {
-      "builtAt": "2026-12-19T10:39:29.186Z",
+      "builtAt": "2026-12-19T14:55:56.845Z",
       "inputHash": "b7f98ffbaf19f09a",
       "effectiveVintage": "2026-10",
       "factCount": 41,
@@ -1471,7 +1471,7 @@
           "note": "DESNZ weekly pump-price observation (Monday)"
         },
         "stocks": {
-          "observedAt": "2026-12-31T00:00:00Z",
+          "observedAt": "2026-12-17T00:00:00Z",
           "cadence": "monthly",
           "maxAgeHours": 1008,
           "note": "DESNZ Energy Trends release date for the reference month (not the reference month itself)"
@@ -1488,8 +1488,8 @@
         "vintage.data_period": "2026-10",
         "vintage.data_period_label": "October 2026",
         "vintage.lag_phrase": "about three months",
-        "vintage.release_date": "2026-12-31",
-        "vintage.release_date_label": "31 December 2026",
+        "vintage.release_date": "2026-12-17",
+        "vintage.release_date_label": "17 December 2026",
         "standing.desnz_q1_2026_stock_mt": 10.2,
         "standing.iea_obligation_days": 67.5,
         "standing.uk_diesel_import_share_pct": 37.7,
