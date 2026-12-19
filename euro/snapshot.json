@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-19T15:07:27.774Z",
+  "builtAt": "2026-12-19T20:33:53.884Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-12-19T15:04:43.722Z",
+      "lastUpdated": "2026-12-19T20:30:47.691Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 24,
       "countriesTotal": 27,
@@ -1999,7 +1999,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-19T15:04:48.417Z",
+      "lastUpdated": "2026-12-19T20:30:51.993Z",
       "bulletinDate": "2026-12-14",
       "bulletinDateSource": "excel-text",
       "dataSource": "EC Weekly Oil Bulletin (2026-12-14)",
@@ -2227,8 +2227,8 @@
       }
     },
     "brent": {
-      "lastUpdated": "2026-12-19T15:04:49.315Z",
-      "fetchedAt": "2026-12-19T15:04:49.315Z",
+      "lastUpdated": "2026-12-19T20:30:53.219Z",
+      "fetchedAt": "2026-12-19T20:30:53.219Z",
       "observedAt": "2026-12-18T21:59:30.000Z",
       "sessionDate": "2026-12-18",
       "quoteType": "settled",
@@ -2239,7 +2239,7 @@
       "eurUsd": 1.0669,
       "fxStatus": "observed",
       "fxSource": "Yahoo Finance (EURUSD=X)",
-      "fxObservedAt": "2026-12-19T05:34:42.000Z",
+      "fxObservedAt": "2026-12-19T05:35:08.000Z",
       "changeUsd": 0.36,
       "changePct": 0.4,
       "changeAgainst": "2026-12-17",
@@ -2252,8 +2252,8 @@
     }
   },
   "publication": {
-    "id": "4c745207ea572cc3@2026-12-19T15:07:27.774Z",
-    "builtAt": "2026-12-19T15:07:27.774Z",
+    "id": "4c745207ea572cc3@2026-12-19T20:33:53.884Z",
+    "builtAt": "2026-12-19T20:33:53.884Z",
     "inputHash": "4c745207ea572cc3",
     "bundles": [
       "live",
