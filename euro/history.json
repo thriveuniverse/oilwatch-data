@@ -2,10 +2,10 @@
   "bundle": "history",
   "prefix": "euro",
   "revalidate": 86400,
-  "builtAt": "2026-12-16T08:13:32.373Z",
+  "builtAt": "2026-12-19T15:07:27.774Z",
   "resources": {
     "history": {
-      "lastUpdated": "2026-12-16T08:09:35.301Z",
+      "lastUpdated": "2026-12-19T15:04:45.793Z",
       "periods": [
         "2025-05",
         "2025-06",
@@ -3211,23 +3211,8 @@
       ]
     },
     "brent-history": {
-      "lastUpdated": "2026-12-16T08:09:39.397Z",
+      "lastUpdated": "2026-12-19T15:04:49.319Z",
       "entries": [
-        {
-          "date": "2025-07-15",
-          "priceUsd": 68.71,
-          "priceEur": 59.2
-        },
-        {
-          "date": "2025-07-16",
-          "priceUsd": 68.52,
-          "priceEur": 58.89
-        },
-        {
-          "date": "2025-07-17",
-          "priceUsd": 69.52,
-          "priceEur": 59.85
-        },
         {
           "date": "2025-07-18",
           "priceUsd": 69.28,
@@ -5093,14 +5078,32 @@
           "priceUsd": 83.17,
           "priceEur": 77.41,
           "contract": "BZG27.NYM"
+        },
+        {
+          "date": "2026-12-16",
+          "priceUsd": 86.18,
+          "priceEur": 80.78,
+          "contract": "BZG27.NYM"
+        },
+        {
+          "date": "2026-12-17",
+          "priceUsd": 89.66,
+          "priceEur": 84.04,
+          "contract": "BZG27.NYM"
+        },
+        {
+          "date": "2026-12-18",
+          "priceUsd": 90.02,
+          "priceEur": 84.38,
+          "contract": "BZG27.NYM"
         }
       ]
     }
   },
   "publication": {
-    "id": "11cb30fd8c12c835@2026-12-16T08:13:32.373Z",
-    "builtAt": "2026-12-16T08:13:32.373Z",
-    "inputHash": "11cb30fd8c12c835",
+    "id": "4c745207ea572cc3@2026-12-19T15:07:27.774Z",
+    "builtAt": "2026-12-19T15:07:27.774Z",
+    "inputHash": "4c745207ea572cc3",
     "bundles": [
       "live",
       "snapshot",
