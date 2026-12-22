@@ -1,10 +1,10 @@
 {
   "bundle": "market-history-live",
   "revalidate": 3600,
-  "builtAt": "2026-12-22T12:38:11.839Z",
+  "builtAt": "2026-12-22T16:57:21.111Z",
   "resources": {
     "bunker-history": {
-      "lastUpdated": "2026-12-22T12:33:11.135Z",
+      "lastUpdated": "2026-12-22T16:55:31.288Z",
       "entries": [
         {
           "date": "2026-04-17",
@@ -3928,18 +3928,18 @@
         },
         {
           "date": "2026-12-22",
-          "brentBasis": 92.1,
+          "brentBasis": 93.33,
           "rotterdam": {
-            "vlsfo": 609,
-            "mgo": 729
+            "vlsfo": 617,
+            "mgo": 737
           },
           "fujairah": {
-            "vlsfo": 624,
-            "mgo": 744
+            "vlsfo": 632,
+            "mgo": 752
           },
           "singapore": {
-            "vlsfo": 617,
-            "mgo": 739
+            "vlsfo": 625,
+            "mgo": 747
           }
         }
       ],
