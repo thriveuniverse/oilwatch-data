@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-23T16:47:42.765Z",
+  "builtAt": "2026-12-23T22:15:01.443Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-12-23T16:45:08.690Z",
+      "lastUpdated": "2026-12-23T22:10:58.240Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 24,
       "countriesTotal": 27,
@@ -1999,96 +1999,96 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-23T16:45:13.045Z",
-      "bulletinDate": "2026-12-14",
+      "lastUpdated": "2026-12-23T22:11:03.952Z",
+      "bulletinDate": "2026-12-21",
       "bulletinDateSource": "excel-text",
-      "dataSource": "EC Weekly Oil Bulletin (2026-12-14)",
+      "dataSource": "EC Weekly Oil Bulletin (2026-12-21)",
       "countries": [
         {
           "countryCode": "AT",
           "countryName": "Austria",
-          "petrolPrice": 1.635,
-          "dieselPrice": 1.91,
+          "petrolPrice": 1.636,
+          "dieselPrice": 1.893,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
         {
           "countryCode": "BE",
           "countryName": "Belgium",
-          "petrolPrice": 1.703,
-          "dieselPrice": 2.041,
+          "petrolPrice": 1.692,
+          "dieselPrice": 1.981,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
         {
           "countryCode": "BG",
           "countryName": "Bulgaria",
-          "petrolPrice": 1.412,
-          "dieselPrice": 1.726,
+          "petrolPrice": 1.404,
+          "dieselPrice": 1.668,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
         {
           "countryCode": "HR",
           "countryName": "Croatia",
-          "petrolPrice": 1.603,
-          "dieselPrice": 1.874,
+          "petrolPrice": 1.615,
+          "dieselPrice": 1.825,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
         {
           "countryCode": "CY",
           "countryName": "Cyprus",
-          "petrolPrice": 1.475,
-          "dieselPrice": 1.867,
+          "petrolPrice": 1.459,
+          "dieselPrice": 1.818,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
         {
           "countryCode": "CZ",
           "countryName": "Czechia",
-          "petrolPrice": 1.541,
-          "dieselPrice": 1.64,
+          "petrolPrice": 1.527,
+          "dieselPrice": 1.593,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
         {
           "countryCode": "DK",
           "countryName": "Denmark",
-          "petrolPrice": 2.029,
-          "dieselPrice": 1.879,
+          "petrolPrice": 2.056,
+          "dieselPrice": 1.92,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
         {
           "countryCode": "EE",
           "countryName": "Estonia",
-          "petrolPrice": 1.636,
-          "dieselPrice": 1.87,
+          "petrolPrice": 1.633,
+          "dieselPrice": 1.822,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
         {
           "countryCode": "FI",
           "countryName": "Finland",
-          "petrolPrice": 1.914,
-          "dieselPrice": 2.268,
+          "petrolPrice": 2.073,
+          "dieselPrice": 2.447,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
         {
           "countryCode": "FR",
           "countryName": "France",
-          "petrolPrice": 1.954,
-          "dieselPrice": 1.962,
+          "petrolPrice": 1.934,
+          "dieselPrice": 1.892,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
         {
           "countryCode": "DE",
           "countryName": "Germany",
-          "petrolPrice": 1.925,
-          "dieselPrice": 2.08,
+          "petrolPrice": 1.904,
+          "dieselPrice": 2.078,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
@@ -2096,7 +2096,7 @@
           "countryCode": "GR",
           "countryName": "Greece",
           "petrolPrice": 1.882,
-          "dieselPrice": 1.848,
+          "dieselPrice": 1.798,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
@@ -2104,47 +2104,47 @@
           "countryCode": "HU",
           "countryName": "Hungary",
           "petrolPrice": 1.574,
-          "dieselPrice": 1.807,
+          "dieselPrice": 1.791,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
         {
           "countryCode": "IE",
           "countryName": "Ireland",
-          "petrolPrice": 1.73,
-          "dieselPrice": 1.917,
+          "petrolPrice": 1.689,
+          "dieselPrice": 1.867,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
         {
           "countryCode": "IT",
           "countryName": "Italy",
-          "petrolPrice": 1.881,
-          "dieselPrice": 2.157,
+          "petrolPrice": 1.868,
+          "dieselPrice": 2.132,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
         {
           "countryCode": "LV",
           "countryName": "Latvia",
-          "petrolPrice": 1.655,
-          "dieselPrice": 1.856,
+          "petrolPrice": 1.644,
+          "dieselPrice": 1.824,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
         {
           "countryCode": "LT",
           "countryName": "Lithuania",
-          "petrolPrice": 1.669,
-          "dieselPrice": 2.078,
+          "petrolPrice": 1.65,
+          "dieselPrice": 2.037,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
         {
           "countryCode": "LU",
           "countryName": "Luxembourg",
-          "petrolPrice": 1.591,
-          "dieselPrice": 1.748,
+          "petrolPrice": 1.558,
+          "dieselPrice": 1.745,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
@@ -2159,15 +2159,15 @@
         {
           "countryCode": "NL",
           "countryName": "Netherlands",
-          "petrolPrice": 2.082,
-          "dieselPrice": 2.048,
+          "petrolPrice": 2.088,
+          "dieselPrice": 2.049,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
         {
           "countryCode": "PL",
           "countryName": "Poland",
-          "petrolPrice": 1.303,
+          "petrolPrice": 1.311,
           "dieselPrice": 1.516,
           "petrolChangePct": null,
           "dieselChangePct": null
@@ -2175,8 +2175,8 @@
         {
           "countryCode": "PT",
           "countryName": "Portugal",
-          "petrolPrice": 1.837,
-          "dieselPrice": 1.923,
+          "petrolPrice": 1.832,
+          "dieselPrice": 1.906,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
@@ -2184,64 +2184,64 @@
           "countryCode": "RO",
           "countryName": "Romania",
           "petrolPrice": 1.672,
-          "dieselPrice": 1.848,
+          "dieselPrice": 1.9,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
         {
           "countryCode": "SK",
           "countryName": "Slovakia",
-          "petrolPrice": 1.542,
-          "dieselPrice": 1.761,
+          "petrolPrice": 1.543,
+          "dieselPrice": 1.718,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
         {
           "countryCode": "SI",
           "countryName": "Slovenia",
-          "petrolPrice": 1.412,
-          "dieselPrice": 1.677,
+          "petrolPrice": 1.465,
+          "dieselPrice": 1.683,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
         {
           "countryCode": "ES",
           "countryName": "Spain",
-          "petrolPrice": 1.445,
-          "dieselPrice": 1.66,
+          "petrolPrice": 1.428,
+          "dieselPrice": 1.606,
           "petrolChangePct": null,
           "dieselChangePct": null
         },
         {
           "countryCode": "SE",
           "countryName": "Sweden",
-          "petrolPrice": 1.613,
-          "dieselPrice": 1.958,
+          "petrolPrice": 1.622,
+          "dieselPrice": 1.998,
           "petrolChangePct": null,
           "dieselChangePct": null
         }
       ],
       "euAverage": {
-        "petrolPrice": 1.669,
-        "dieselPrice": 1.857
+        "petrolPrice": 1.67,
+        "dieselPrice": 1.841
       }
     },
     "brent": {
-      "lastUpdated": "2026-12-23T16:45:14.197Z",
-      "fetchedAt": "2026-12-23T16:45:14.197Z",
-      "observedAt": "2026-12-23T16:34:56.000Z",
+      "lastUpdated": "2026-12-23T22:11:05.322Z",
+      "fetchedAt": "2026-12-23T22:11:05.322Z",
+      "observedAt": "2026-12-23T21:56:00.000Z",
       "sessionDate": "2026-12-23",
       "quoteType": "intraday",
       "quoteStatus": "current",
       "provider": "Yahoo Finance (BZG27.NYM)",
-      "priceUsd": 90.95,
-      "priceEur": 85.19,
-      "eurUsd": 1.0676,
+      "priceUsd": 90.39,
+      "priceEur": 84.63,
+      "eurUsd": 1.068,
       "fxStatus": "observed",
       "fxSource": "Yahoo Finance (EURUSD=X)",
       "fxObservedAt": "2026-12-23T00:00:00.000Z",
-      "changeUsd": -2.95,
-      "changePct": -3.14,
+      "changeUsd": -3.51,
+      "changePct": -3.74,
       "changeAgainst": "2026-12-22",
       "rolledFrom": null,
       "dataSource": "Yahoo Finance (BZG27.NYM)",
@@ -2249,14 +2249,14 @@
       "contractLabel": "February 2027",
       "contractExpiry": "2026-12-31",
       "rejectedQuotes": [
-        "continuous BZ=F quoted $88.53 against BZG27.NYM $90.95 (2.7% apart) — BZ=F has rolled into March 2027; the named contract was published"
+        "continuous BZ=F quoted $88.30 against BZG27.NYM $90.39 (2.3% apart) — BZ=F has rolled into March 2027; the named contract was published"
       ]
     }
   },
   "publication": {
-    "id": "258495e776ba2ee8@2026-12-23T16:47:42.765Z",
-    "builtAt": "2026-12-23T16:47:42.765Z",
-    "inputHash": "258495e776ba2ee8",
+    "id": "e8a3ca9e08aaa84d@2026-12-23T22:15:01.443Z",
+    "builtAt": "2026-12-23T22:15:01.443Z",
+    "inputHash": "e8a3ca9e08aaa84d",
     "bundles": [
       "live",
       "snapshot",
