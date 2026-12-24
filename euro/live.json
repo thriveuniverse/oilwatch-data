@@ -2,11 +2,11 @@
   "bundle": "live",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-24T16:42:44.596Z",
+  "builtAt": "2026-12-24T21:24:44.908Z",
   "resources": {
     "analysis-facts": {
-      "builtAt": "2026-12-24T16:42:44.596Z",
-      "inputHash": "3db138c312c3937d",
+      "builtAt": "2026-12-24T21:24:44.908Z",
+      "inputHash": "6020633e2e7277f7",
       "effectiveVintage": "2026-09",
       "factCount": 413,
       "sources": {
@@ -25,7 +25,7 @@
           "note": "stale after 10 days (FRESHNESS.prices)"
         },
         "brent": {
-          "observedAt": "2026-12-24T16:29:12.000Z",
+          "observedAt": "2026-12-24T18:39:22.000Z",
           "cadence": "daily",
           "maxAgeHours": 96,
           "basis": "observedAt on the provider's clock (sessionDate when the provider gives no instant); null when the quote is unavailable",
@@ -609,24 +609,24 @@
         ],
         "count.diesel_price.reporting": 27,
         "brent.quote_status": "current",
-        "brent.quote_type": "intraday",
+        "brent.quote_type": "settled",
         "brent.provider": "Yahoo Finance (BZG27.NYM)",
         "brent.session_date": "2026-12-24",
         "brent.session_date_label": "24 December 2026",
-        "brent.observed_at": "2026-12-24T16:29:12.000Z",
-        "brent.price_usd": 90.43,
-        "brent.price_eur": 84.45,
+        "brent.observed_at": "2026-12-24T18:39:22.000Z",
+        "brent.price_usd": 90.8,
+        "brent.price_eur": 84.8,
         "brent.fx_status": "observed",
-        "brent.change_usd": -0.22,
-        "brent.change_pct": -0.24,
-        "trend.brent_verb": "fell"
+        "brent.change_usd": 0.15,
+        "brent.change_pct": 0.17,
+        "trend.brent_verb": "rose"
       }
     }
   },
   "publication": {
-    "id": "3db138c312c3937d@2026-12-24T16:42:44.596Z",
-    "builtAt": "2026-12-24T16:42:44.596Z",
-    "inputHash": "3db138c312c3937d",
+    "id": "6020633e2e7277f7@2026-12-24T21:24:44.908Z",
+    "builtAt": "2026-12-24T21:24:44.908Z",
+    "inputHash": "6020633e2e7277f7",
     "bundles": [
       "live",
       "snapshot",
