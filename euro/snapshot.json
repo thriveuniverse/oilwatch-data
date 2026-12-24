@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-24T21:24:44.908Z",
+  "builtAt": "2026-12-24T22:15:38.310Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-12-24T21:20:35.034Z",
+      "lastUpdated": "2026-12-24T22:11:24.731Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 24,
       "countriesTotal": 27,
@@ -1999,7 +1999,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-24T21:20:40.548Z",
+      "lastUpdated": "2026-12-24T22:11:30.803Z",
       "bulletinDate": "2026-12-21",
       "bulletinDateSource": "excel-text",
       "dataSource": "EC Weekly Oil Bulletin (2026-12-21)",
@@ -2227,16 +2227,16 @@
       }
     },
     "brent": {
-      "lastUpdated": "2026-12-24T21:20:41.915Z",
-      "fetchedAt": "2026-12-24T21:20:41.915Z",
+      "lastUpdated": "2026-12-24T22:11:32.018Z",
+      "fetchedAt": "2026-12-24T22:11:32.018Z",
       "observedAt": "2026-12-24T18:39:22.000Z",
       "sessionDate": "2026-12-24",
       "quoteType": "settled",
       "quoteStatus": "current",
       "provider": "Yahoo Finance (BZG27.NYM)",
       "priceUsd": 90.8,
-      "priceEur": 84.8,
-      "eurUsd": 1.0708,
+      "priceEur": 84.86,
+      "eurUsd": 1.07,
       "fxStatus": "observed",
       "fxSource": "Yahoo Finance (EURUSD=X)",
       "fxObservedAt": "2026-12-24T00:00:00.000Z",
@@ -2254,8 +2254,8 @@
     }
   },
   "publication": {
-    "id": "6020633e2e7277f7@2026-12-24T21:24:44.908Z",
-    "builtAt": "2026-12-24T21:24:44.908Z",
+    "id": "6020633e2e7277f7@2026-12-24T22:15:38.310Z",
+    "builtAt": "2026-12-24T22:15:38.310Z",
     "inputHash": "6020633e2e7277f7",
     "bundles": [
       "live",
