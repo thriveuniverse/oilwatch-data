@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-25T16:46:31.830Z",
+  "builtAt": "2026-12-25T22:14:22.721Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-12-25T16:42:41.164Z",
+      "lastUpdated": "2026-12-25T22:10:51.931Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 24,
       "countriesTotal": 27,
@@ -1999,7 +1999,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-25T16:42:46.895Z",
+      "lastUpdated": "2026-12-25T22:10:57.694Z",
       "bulletinDate": "2026-12-21",
       "bulletinDateSource": "excel-text",
       "dataSource": "EC Weekly Oil Bulletin (2026-12-21)",
@@ -2228,11 +2228,11 @@
     },
     "brent": {
       "lastUpdated": "2026-12-25T16:42:48.200Z",
-      "fetchedAt": "2026-12-25T16:42:48.200Z",
+      "fetchedAt": "2026-12-25T22:10:58.706Z",
       "observedAt": "2026-12-24T18:39:22.000Z",
       "sessionDate": "2026-12-24",
       "quoteType": "settled",
-      "quoteStatus": "current",
+      "quoteStatus": "last-available-close",
       "provider": "Yahoo Finance (BZG27.NYM)",
       "priceUsd": 90.8,
       "priceEur": 84.73,
@@ -2248,12 +2248,13 @@
       "contract": "BZG27.NYM",
       "contractLabel": "February 2027",
       "contractExpiry": "2026-12-31",
-      "rejectedQuotes": []
+      "rejectedQuotes": [],
+      "staleReason": "Yahoo Finance (BZG27.NYM) quote is 27.5h old, beyond the 24h limit"
     }
   },
   "publication": {
-    "id": "6020633e2e7277f7@2026-12-25T16:46:31.830Z",
-    "builtAt": "2026-12-25T16:46:31.830Z",
+    "id": "6020633e2e7277f7@2026-12-25T22:14:22.721Z",
+    "builtAt": "2026-12-25T22:14:22.721Z",
     "inputHash": "6020633e2e7277f7",
     "bundles": [
       "live",
