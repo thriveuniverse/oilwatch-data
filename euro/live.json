@@ -2,10 +2,10 @@
   "bundle": "live",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-26T11:40:49.685Z",
+  "builtAt": "2026-12-26T15:50:09.849Z",
   "resources": {
     "analysis-facts": {
-      "builtAt": "2026-12-26T11:40:49.685Z",
+      "builtAt": "2026-12-26T15:50:09.849Z",
       "inputHash": "6020633e2e7277f7",
       "effectiveVintage": "2026-09",
       "factCount": 413,
@@ -624,8 +624,8 @@
     }
   },
   "publication": {
-    "id": "6020633e2e7277f7@2026-12-26T11:40:49.685Z",
-    "builtAt": "2026-12-26T11:40:49.685Z",
+    "id": "6020633e2e7277f7@2026-12-26T15:50:09.849Z",
+    "builtAt": "2026-12-26T15:50:09.849Z",
     "inputHash": "6020633e2e7277f7",
     "bundles": [
       "live",
