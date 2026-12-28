@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-28T14:13:41.204Z",
+  "builtAt": "2026-12-28T20:19:23.642Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-12-28T14:06:10.576Z",
+      "lastUpdated": "2026-12-28T20:11:44.807Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 24,
       "countriesTotal": 27,
@@ -1999,7 +1999,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-28T14:06:15.198Z",
+      "lastUpdated": "2026-12-28T20:11:49.906Z",
       "bulletinDate": "2026-12-21",
       "bulletinDateSource": "excel-text",
       "dataSource": "EC Weekly Oil Bulletin (2026-12-21)",
@@ -2227,21 +2227,21 @@
       }
     },
     "brent": {
-      "lastUpdated": "2026-12-28T14:06:16.317Z",
-      "fetchedAt": "2026-12-28T14:06:16.317Z",
-      "observedAt": "2026-12-28T13:53:04.000Z",
+      "lastUpdated": "2026-12-28T20:11:51.132Z",
+      "fetchedAt": "2026-12-28T20:11:51.132Z",
+      "observedAt": "2026-12-28T19:58:26.000Z",
       "sessionDate": "2026-12-28",
       "quoteType": "intraday",
       "quoteStatus": "current",
       "provider": "Yahoo Finance (BZG27.NYM)",
-      "priceUsd": 91.17,
-      "priceEur": 85.39,
-      "eurUsd": 1.0677,
+      "priceUsd": 90.15,
+      "priceEur": 84.47,
+      "eurUsd": 1.0672,
       "fxStatus": "observed",
       "fxSource": "Yahoo Finance (EURUSD=X)",
-      "fxObservedAt": "2026-12-28T14:05:41.000Z",
-      "changeUsd": 0.37,
-      "changePct": 0.41,
+      "fxObservedAt": "2026-12-28T20:11:44.000Z",
+      "changeUsd": -0.65,
+      "changePct": -0.72,
       "changeAgainst": "2026-12-24",
       "rolledFrom": null,
       "dataSource": "Yahoo Finance (BZG27.NYM)",
@@ -2249,14 +2249,14 @@
       "contractLabel": "February 2027",
       "contractExpiry": "2026-12-31",
       "rejectedQuotes": [
-        "continuous BZ=F quoted $88.75 against BZG27.NYM $91.17 (2.7% apart) — BZ=F has rolled into March 2027; the named contract was published"
+        "continuous BZ=F quoted $88.04 against BZG27.NYM $90.15 (2.3% apart) — BZ=F has rolled into March 2027; the named contract was published"
       ]
     }
   },
   "publication": {
-    "id": "a422b5782d8b464c@2026-12-28T14:13:41.204Z",
-    "builtAt": "2026-12-28T14:13:41.204Z",
-    "inputHash": "a422b5782d8b464c",
+    "id": "aebc6e79f370fa47@2026-12-28T20:19:23.642Z",
+    "builtAt": "2026-12-28T20:19:23.642Z",
+    "inputHash": "aebc6e79f370fa47",
     "bundles": [
       "live",
       "snapshot",
