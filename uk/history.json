@@ -1,10 +1,10 @@
 {
   "bundle": "history",
   "revalidate": 86400,
-  "builtAt": "2026-12-29T17:27:27.120Z",
+  "builtAt": "2026-12-29T22:17:25.251Z",
   "resources": {
     "brent-history": {
-      "lastUpdated": "2026-12-29T17:22:24.835Z",
+      "lastUpdated": "2026-12-29T22:15:32.965Z",
       "entries": [
         {
           "date": "2025-07-25",
@@ -1901,7 +1901,7 @@
       "sourceUrl": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=D",
       "unit": "USD per barrel",
       "frequency": "daily",
-      "lastUpdated": "2026-12-29T17:22:26.336Z",
+      "lastUpdated": "2026-12-29T22:15:34.575Z",
       "firstDate": "1987-05-20",
       "lastDate": "2026-12-22",
       "count": 9157,
