@@ -2,11 +2,11 @@
   "bundle": "live",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-29T01:22:33.919Z",
+  "builtAt": "2026-12-29T13:30:53.990Z",
   "resources": {
     "analysis-facts": {
-      "builtAt": "2026-12-29T01:22:33.919Z",
-      "inputHash": "aebc6e79f370fa47",
+      "builtAt": "2026-12-29T13:30:53.990Z",
+      "inputHash": "4c9ba767e364b38b",
       "effectiveVintage": "2026-09",
       "factCount": 413,
       "sources": {
@@ -25,7 +25,7 @@
           "note": "stale after 10 days (FRESHNESS.prices)"
         },
         "brent": {
-          "observedAt": "2026-12-28T00:00:00Z",
+          "observedAt": "2026-12-29T13:15:16.000Z",
           "cadence": "daily",
           "maxAgeHours": 96,
           "basis": "observedAt on the provider's clock (sessionDate when the provider gives no instant); null when the quote is unavailable",
@@ -609,24 +609,24 @@
         ],
         "count.diesel_price.reporting": 27,
         "brent.quote_status": "current",
-        "brent.quote_type": "settled",
+        "brent.quote_type": "intraday",
         "brent.provider": "Yahoo Finance (BZG27.NYM)",
-        "brent.session_date": "2026-12-28",
-        "brent.session_date_label": "28 December 2026",
-        "brent.observed_at": "2026-12-28T00:00:00Z",
-        "brent.price_usd": 90.15,
-        "brent.price_eur": 84.43,
+        "brent.session_date": "2026-12-29",
+        "brent.session_date_label": "29 December 2026",
+        "brent.observed_at": "2026-12-29T13:15:16.000Z",
+        "brent.price_usd": 89.9,
+        "brent.price_eur": 84.25,
         "brent.fx_status": "observed",
-        "brent.change_usd": -0.65,
-        "brent.change_pct": -0.72,
+        "brent.change_usd": -0.25,
+        "brent.change_pct": -0.28,
         "trend.brent_verb": "fell"
       }
     }
   },
   "publication": {
-    "id": "aebc6e79f370fa47@2026-12-29T01:22:33.919Z",
-    "builtAt": "2026-12-29T01:22:33.919Z",
-    "inputHash": "aebc6e79f370fa47",
+    "id": "4c9ba767e364b38b@2026-12-29T13:30:53.990Z",
+    "builtAt": "2026-12-29T13:30:53.990Z",
+    "inputHash": "4c9ba767e364b38b",
     "bundles": [
       "live",
       "snapshot",
