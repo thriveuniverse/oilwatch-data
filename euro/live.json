@@ -2,10 +2,10 @@
   "bundle": "live",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-28T20:19:23.642Z",
+  "builtAt": "2026-12-29T01:22:33.919Z",
   "resources": {
     "analysis-facts": {
-      "builtAt": "2026-12-28T20:19:23.642Z",
+      "builtAt": "2026-12-29T01:22:33.919Z",
       "inputHash": "aebc6e79f370fa47",
       "effectiveVintage": "2026-09",
       "factCount": 413,
@@ -25,7 +25,7 @@
           "note": "stale after 10 days (FRESHNESS.prices)"
         },
         "brent": {
-          "observedAt": "2026-12-28T19:58:26.000Z",
+          "observedAt": "2026-12-28T00:00:00Z",
           "cadence": "daily",
           "maxAgeHours": 96,
           "basis": "observedAt on the provider's clock (sessionDate when the provider gives no instant); null when the quote is unavailable",
@@ -609,13 +609,13 @@
         ],
         "count.diesel_price.reporting": 27,
         "brent.quote_status": "current",
-        "brent.quote_type": "intraday",
+        "brent.quote_type": "settled",
         "brent.provider": "Yahoo Finance (BZG27.NYM)",
         "brent.session_date": "2026-12-28",
         "brent.session_date_label": "28 December 2026",
-        "brent.observed_at": "2026-12-28T19:58:26.000Z",
+        "brent.observed_at": "2026-12-28T00:00:00Z",
         "brent.price_usd": 90.15,
-        "brent.price_eur": 84.47,
+        "brent.price_eur": 84.43,
         "brent.fx_status": "observed",
         "brent.change_usd": -0.65,
         "brent.change_pct": -0.72,
@@ -624,8 +624,8 @@
     }
   },
   "publication": {
-    "id": "aebc6e79f370fa47@2026-12-28T20:19:23.642Z",
-    "builtAt": "2026-12-28T20:19:23.642Z",
+    "id": "aebc6e79f370fa47@2026-12-29T01:22:33.919Z",
+    "builtAt": "2026-12-29T01:22:33.919Z",
     "inputHash": "aebc6e79f370fa47",
     "bundles": [
       "live",

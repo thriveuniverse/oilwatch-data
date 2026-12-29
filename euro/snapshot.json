@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-28T20:19:23.642Z",
+  "builtAt": "2026-12-29T01:22:33.919Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-12-28T20:11:44.807Z",
+      "lastUpdated": "2026-12-29T01:15:24.106Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 24,
       "countriesTotal": 27,
@@ -1999,7 +1999,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-28T20:11:49.906Z",
+      "lastUpdated": "2026-12-29T01:15:29.633Z",
       "bulletinDate": "2026-12-21",
       "bulletinDateSource": "excel-text",
       "dataSource": "EC Weekly Oil Bulletin (2026-12-21)",
@@ -2227,19 +2227,19 @@
       }
     },
     "brent": {
-      "lastUpdated": "2026-12-28T20:11:51.132Z",
-      "fetchedAt": "2026-12-28T20:11:51.132Z",
-      "observedAt": "2026-12-28T19:58:26.000Z",
+      "lastUpdated": "2026-12-29T01:15:31.014Z",
+      "fetchedAt": "2026-12-29T01:15:31.014Z",
+      "observedAt": null,
       "sessionDate": "2026-12-28",
-      "quoteType": "intraday",
+      "quoteType": "settled",
       "quoteStatus": "current",
       "provider": "Yahoo Finance (BZG27.NYM)",
       "priceUsd": 90.15,
-      "priceEur": 84.47,
-      "eurUsd": 1.0672,
+      "priceEur": 84.43,
+      "eurUsd": 1.0677,
       "fxStatus": "observed",
       "fxSource": "Yahoo Finance (EURUSD=X)",
-      "fxObservedAt": "2026-12-28T20:11:44.000Z",
+      "fxObservedAt": "2026-12-29T00:00:00.000Z",
       "changeUsd": -0.65,
       "changePct": -0.72,
       "changeAgainst": "2026-12-24",
@@ -2249,13 +2249,13 @@
       "contractLabel": "February 2027",
       "contractExpiry": "2026-12-31",
       "rejectedQuotes": [
-        "continuous BZ=F quoted $88.04 against BZG27.NYM $90.15 (2.3% apart) — BZ=F has rolled into March 2027; the named contract was published"
+        "continuous BZ=F quoted $88.47 against BZG27.NYM $90.65 (2.4% apart) — BZ=F has rolled into March 2027; the named contract was published"
       ]
     }
   },
   "publication": {
-    "id": "aebc6e79f370fa47@2026-12-28T20:19:23.642Z",
-    "builtAt": "2026-12-28T20:19:23.642Z",
+    "id": "aebc6e79f370fa47@2026-12-29T01:22:33.919Z",
+    "builtAt": "2026-12-29T01:22:33.919Z",
     "inputHash": "aebc6e79f370fa47",
     "bundles": [
       "live",
