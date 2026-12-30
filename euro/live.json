@@ -2,11 +2,11 @@
   "bundle": "live",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-29T22:54:21.109Z",
+  "builtAt": "2026-12-30T12:48:07.531Z",
   "resources": {
     "analysis-facts": {
-      "builtAt": "2026-12-29T22:54:21.109Z",
-      "inputHash": "3a8986bace09ab5d",
+      "builtAt": "2026-12-30T12:48:07.531Z",
+      "inputHash": "bd2eabffa4f61391",
       "effectiveVintage": "2026-09",
       "factCount": 413,
       "sources": {
@@ -25,7 +25,7 @@
           "note": "stale after 10 days (FRESHNESS.prices)"
         },
         "brent": {
-          "observedAt": "2026-12-29T20:50:35.000Z",
+          "observedAt": "2026-12-30T12:13:33.000Z",
           "cadence": "daily",
           "maxAgeHours": 96,
           "basis": "observedAt on the provider's clock (sessionDate when the provider gives no instant); null when the quote is unavailable",
@@ -611,22 +611,22 @@
         "brent.quote_status": "current",
         "brent.quote_type": "intraday",
         "brent.provider": "Yahoo Finance (BZG27.NYM)",
-        "brent.session_date": "2026-12-29",
-        "brent.session_date_label": "29 December 2026",
-        "brent.observed_at": "2026-12-29T20:50:35.000Z",
-        "brent.price_usd": 88.98,
-        "brent.price_eur": 83.72,
+        "brent.session_date": "2026-12-30",
+        "brent.session_date_label": "30 December 2026",
+        "brent.observed_at": "2026-12-30T12:13:33.000Z",
+        "brent.price_usd": 87.13,
+        "brent.price_eur": 82.11,
         "brent.fx_status": "observed",
-        "brent.change_usd": -1.17,
-        "brent.change_pct": -1.3,
+        "brent.change_usd": -2.24,
+        "brent.change_pct": -2.51,
         "trend.brent_verb": "fell"
       }
     }
   },
   "publication": {
-    "id": "3a8986bace09ab5d@2026-12-29T22:54:21.109Z",
-    "builtAt": "2026-12-29T22:54:21.109Z",
-    "inputHash": "3a8986bace09ab5d",
+    "id": "bd2eabffa4f61391@2026-12-30T12:48:07.531Z",
+    "builtAt": "2026-12-30T12:48:07.531Z",
+    "inputHash": "bd2eabffa4f61391",
     "bundles": [
       "live",
       "snapshot",
