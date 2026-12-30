@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-30T12:48:07.531Z",
+  "builtAt": "2026-12-30T17:13:43.525Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-12-30T12:44:30.241Z",
+      "lastUpdated": "2026-12-30T17:10:29.539Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 24,
       "countriesTotal": 27,
@@ -1999,7 +1999,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-30T12:44:35.943Z",
+      "lastUpdated": "2026-12-30T17:10:33.810Z",
       "bulletinDate": "2026-12-21",
       "bulletinDateSource": "excel-text",
       "dataSource": "EC Weekly Oil Bulletin (2026-12-21)",
@@ -2227,21 +2227,21 @@
       }
     },
     "brent": {
-      "lastUpdated": "2026-12-30T12:44:36.887Z",
-      "fetchedAt": "2026-12-30T12:44:36.887Z",
-      "observedAt": "2026-12-30T12:13:33.000Z",
+      "lastUpdated": "2026-12-30T17:10:34.902Z",
+      "fetchedAt": "2026-12-30T17:10:34.902Z",
+      "observedAt": "2026-12-30T15:54:57.000Z",
       "sessionDate": "2026-12-30",
       "quoteType": "intraday",
       "quoteStatus": "current",
       "provider": "Yahoo Finance (BZG27.NYM)",
-      "priceUsd": 87.13,
-      "priceEur": 82.11,
-      "eurUsd": 1.0611,
+      "priceUsd": 87.15,
+      "priceEur": 82.23,
+      "eurUsd": 1.0599,
       "fxStatus": "observed",
       "fxSource": "Yahoo Finance (EURUSD=X)",
       "fxObservedAt": "2026-12-30T00:00:00.000Z",
-      "changeUsd": -2.24,
-      "changePct": -2.51,
+      "changeUsd": -2.22,
+      "changePct": -2.48,
       "changeAgainst": "2026-12-29",
       "rolledFrom": null,
       "dataSource": "Yahoo Finance (BZG27.NYM)",
@@ -2249,14 +2249,14 @@
       "contractLabel": "February 2027",
       "contractExpiry": "2026-12-31",
       "rejectedQuotes": [
-        "continuous BZ=F quoted $85.10 against BZG27.NYM $87.13 (2.3% apart) — BZ=F has rolled into March 2027; the named contract was published"
+        "continuous BZ=F quoted $84.88 against BZG27.NYM $87.15 (2.6% apart) — BZ=F has rolled into March 2027; the named contract was published"
       ]
     }
   },
   "publication": {
-    "id": "bd2eabffa4f61391@2026-12-30T12:48:07.531Z",
-    "builtAt": "2026-12-30T12:48:07.531Z",
-    "inputHash": "bd2eabffa4f61391",
+    "id": "4b8c036c593bdc11@2026-12-30T17:13:43.525Z",
+    "builtAt": "2026-12-30T17:13:43.525Z",
+    "inputHash": "4b8c036c593bdc11",
     "bundles": [
       "live",
       "snapshot",
