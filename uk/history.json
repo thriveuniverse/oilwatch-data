@@ -1,10 +1,10 @@
 {
   "bundle": "history",
   "revalidate": 86400,
-  "builtAt": "2026-12-30T17:08:52.269Z",
+  "builtAt": "2026-12-30T22:58:44.749Z",
   "resources": {
     "brent-history": {
-      "lastUpdated": "2026-12-30T17:06:34.620Z",
+      "lastUpdated": "2026-12-30T22:57:36.842Z",
       "entries": [
         {
           "date": "2025-07-28",
@@ -1902,10 +1902,10 @@
       "sourceUrl": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=D",
       "unit": "USD per barrel",
       "frequency": "daily",
-      "lastUpdated": "2026-12-30T17:06:36.041Z",
+      "lastUpdated": "2026-12-30T22:57:38.208Z",
       "firstDate": "1987-05-20",
-      "lastDate": "2026-12-22",
-      "count": 9157,
+      "lastDate": "2026-12-29",
+      "count": 9160,
       "allTimeHigh": {
         "date": "2008-07-03",
         "priceUsd": 143.95
@@ -38542,6 +38542,18 @@
         {
           "date": "2026-12-22",
           "priceUsd": 93.05
+        },
+        {
+          "date": "2026-12-23",
+          "priceUsd": 90.23
+        },
+        {
+          "date": "2026-12-24",
+          "priceUsd": 90.11
+        },
+        {
+          "date": "2026-12-29",
+          "priceUsd": 88.09
         }
       ]
     }
