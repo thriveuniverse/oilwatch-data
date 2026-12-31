@@ -2,10 +2,10 @@
   "bundle": "snapshot",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-31T13:02:53.265Z",
+  "builtAt": "2026-12-31T17:26:46.445Z",
   "resources": {
     "stocks": {
-      "lastUpdated": "2026-12-31T12:59:21.666Z",
+      "lastUpdated": "2026-12-31T17:23:07.633Z",
       "dataPeriod": "2026-09",
       "countriesReporting": 24,
       "countriesTotal": 27,
@@ -1999,7 +1999,7 @@
       }
     },
     "prices": {
-      "lastUpdated": "2026-12-31T12:59:26.414Z",
+      "lastUpdated": "2026-12-31T17:23:13.097Z",
       "bulletinDate": "2026-12-28",
       "bulletinDateSource": "excel-text",
       "dataSource": "EC Weekly Oil Bulletin (2026-12-28)",
@@ -2228,7 +2228,7 @@
     },
     "brent": {
       "lastUpdated": "2026-12-30T22:57:05.911Z",
-      "fetchedAt": "2026-12-31T12:59:27.450Z",
+      "fetchedAt": "2026-12-31T17:23:14.539Z",
       "observedAt": null,
       "sessionDate": "2026-12-29",
       "quoteType": "settled",
@@ -2249,12 +2249,12 @@
       "contractLabel": "February 2027",
       "contractExpiry": "2026-12-31",
       "rejectedQuotes": [],
-      "staleReason": "Yahoo Finance (BZG27.NYM) returned the 2026-12-30 session while the current session is 2026-12-31 — that is a previous close, not a current quote; the observation on file ($86.98, 2026-12-30) was an intraday tick, not a close, so the 2026-12-29 settled close is shown instead, changed $-0.78 against 2026-12-28"
+      "staleReason": "Yahoo Finance (BZG27.NYM) returned the 2026-12-30 session while the current session is 2026-12-31 — that is a previous close, not a current quote"
     }
   },
   "publication": {
-    "id": "cbfdcf86771cec52@2026-12-31T13:02:53.265Z",
-    "builtAt": "2026-12-31T13:02:53.265Z",
+    "id": "cbfdcf86771cec52@2026-12-31T17:26:46.445Z",
+    "builtAt": "2026-12-31T17:26:46.445Z",
     "inputHash": "cbfdcf86771cec52",
     "bundles": [
       "live",
