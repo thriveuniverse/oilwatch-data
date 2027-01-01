@@ -2,10 +2,10 @@
   "bundle": "live",
   "prefix": "euro",
   "revalidate": 900,
-  "builtAt": "2026-12-31T22:53:25.910Z",
+  "builtAt": "2027-01-01T22:55:11.557Z",
   "resources": {
     "analysis-facts": {
-      "builtAt": "2026-12-31T22:53:25.910Z",
+      "builtAt": "2027-01-01T22:55:11.557Z",
       "inputHash": "cbfdcf86771cec52",
       "effectiveVintage": "2026-09",
       "factCount": 413,
@@ -35,7 +35,7 @@
       "facts": {
         "vintage.data_period": "2026-09",
         "vintage.data_period_label": "September 2026",
-        "vintage.lag_months": 3,
+        "vintage.lag_months": 4,
         "reference.days": 90,
         "state.overall": "critical",
         "eu.petrol.days": 70.3,
@@ -624,8 +624,8 @@
     }
   },
   "publication": {
-    "id": "cbfdcf86771cec52@2026-12-31T22:53:25.910Z",
-    "builtAt": "2026-12-31T22:53:25.910Z",
+    "id": "cbfdcf86771cec52@2027-01-01T22:55:11.557Z",
+    "builtAt": "2027-01-01T22:55:11.557Z",
     "inputHash": "cbfdcf86771cec52",
     "bundles": [
       "live",
